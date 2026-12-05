@@ -1,0 +1,21 @@
+{
+  "name": "sweden-pm-shorts",
+  "version": "1.0.0",
+  "description": "Professional Current Affairs YouTube Shorts Video: Ulf Kristersson Re-elected as Sweden's Prime Minister",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts SwedenPMShorts output/video_silent.mp4 --codec=h264 --props=props.silent.json --concurrency=6 && python scripts/mux_audio.py",
+    "render:thumb": "remotion still src/index.ts Thumbnail output/thumbnail.png --frame=0"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}

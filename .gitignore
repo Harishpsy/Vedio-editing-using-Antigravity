@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Remotion & Build Outputs
+dist/
+.remotion/
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Intermediate & Rendered Media
+output/*.mp4
+output/*.wav
+output/*.mp3
+output/*.png
+public/assets/audio/seg_*
+
+# Logs & Environment
+*.log
+.env
+.env.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
