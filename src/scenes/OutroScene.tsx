@@ -48,7 +48,7 @@ export const OutroScene: React.FC = () => {
       }}
     >
       <AnimatedBackdrop opacity={0.18} zoomFrom={1.0} zoomTo={1.04} />
-      <TopBroadcastBar category="Exam Prep" sceneLabel="APEX ACADEMY" />
+      <TopBroadcastBar category="Exam Prep" sceneLabel="CURRENT AFFAIRS" />
 
       <div
         style={{

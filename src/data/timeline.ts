@@ -36,7 +36,7 @@ export const TIMELINE = {
       "endSec": 10.644,
       "startFrame": 133,
       "endFrame": 319,
-      "speechDur": 5.338
+      "speechDur": 5.333
     },
     "parliamentary": {
       "id": "parliamentary",
@@ -68,7 +68,7 @@ export const TIMELINE = {
       "endSec": 49.469,
       "startFrame": 1274,
       "endFrame": 1484,
-      "speechDur": 6.144
+      "speechDur": 6.151
     },
     "outro": {
       "id": "outro",
@@ -76,7 +76,7 @@ export const TIMELINE = {
       "endSec": 54.469,
       "startFrame": 1484,
       "endFrame": 1635,
-      "speechDur": 3.794
+      "speechDur": 3.598
     }
   },
   "subtitles": [
@@ -105,7 +105,7 @@ export const TIMELINE = {
     },
     {
       "startSec": 4.444,
-      "endSec": 7.01,
+      "endSec": 7.007,
       "startFrame": 133,
       "endFrame": 210,
       "text": "Moderate Party leader Ulf Kristersson",
@@ -115,8 +115,8 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 7.01,
-      "endSec": 9.783,
+      "startSec": 7.007,
+      "endSec": 9.778,
       "startFrame": 210,
       "endFrame": 293,
       "text": "served his first term from 2022 to 2026.",
@@ -235,7 +235,7 @@ export const TIMELINE = {
     },
     {
       "startSec": 42.469,
-      "endSec": 45.762,
+      "endSec": 45.766,
       "startFrame": 1274,
       "endFrame": 1373,
       "text": "Static GK: Sweden's Monarch is King Carl XVI Gustaf,",
@@ -245,10 +245,10 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 45.762,
-      "endSec": 48.613,
+      "startSec": 45.766,
+      "endSec": 48.62,
       "startFrame": 1373,
-      "endFrame": 1458,
+      "endFrame": 1459,
       "text": "Capital: Stockholm | Currency: Swedish Krona.",
       "highlights": [
         "Stockholm",
@@ -257,22 +257,22 @@ export const TIMELINE = {
     },
     {
       "startSec": 49.469,
-      "endSec": 50.966,
+      "endSec": 50.889,
       "startFrame": 1484,
-      "endFrame": 1529,
+      "endFrame": 1527,
       "text": "Stay updated. Stay exam ready!",
       "highlights": [
         "exam ready"
       ]
     },
     {
-      "startSec": 50.966,
-      "endSec": 53.263,
-      "startFrame": 1529,
-      "endFrame": 1598,
-      "text": "Follow Apex Academy for daily current affairs.",
+      "startSec": 50.889,
+      "endSec": 53.067,
+      "startFrame": 1527,
+      "endFrame": 1592,
+      "text": "Follow CareersCloud for daily current affairs.",
       "highlights": [
-        "Apex Academy",
+        "CareersCloud",
         "current affairs"
       ]
     }

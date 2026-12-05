@@ -1,5 +1,5 @@
 import React from "react";
-import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 
 export const BRAND = {
   colors: {
@@ -26,7 +26,7 @@ export const BRAND = {
     left: 64,
     right: 90,
   },
-  platformName: "APEX ACADEMY",
+  platformName: "CareersCloud",
 };
 
 export const GoldDivider: React.FC<{
@@ -203,9 +203,16 @@ export const SwedenEmblemSVG: React.FC<{ size?: number }> = ({ size = 76 }) => (
   </svg>
 );
 
-export const ApexAcademyLogo: React.FC<{ size?: number }> = ({ size = 120 }) => {
+export const ApexAcademyLogo: React.FC<{
+  size?: number;
+  variant?: "dark" | "light";
+}> = ({ size = 140, variant = "dark" }) => {
   const frame = useCurrentFrame();
-  const pulse = interpolate(Math.sin(frame * 0.08), [-1, 1], [0.96, 1.04]);
+  const pulse = interpolate(Math.sin(frame * 0.08), [-1, 1], [0.98, 1.02]);
+  const logoSrc =
+    variant === "dark"
+      ? staticFile("assets/images/Final Logo Svg white (1).svg")
+      : staticFile("assets/images/official_logo.svg");
 
   return (
     <div
@@ -213,46 +220,28 @@ export const ApexAcademyLogo: React.FC<{ size?: number }> = ({ size = 120 }) => 
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
-        gap: 16,
       }}
     >
       <div
         style={{
-          width: size,
-          height: size,
-          borderRadius: 28,
-          background: `linear-gradient(135deg, ${BRAND.colors.royalBlue} 0%, ${BRAND.colors.navy} 100%)`,
-          border: `3px solid ${BRAND.colors.gold}`,
+          width: size * 4.4,
+          height: size * 1.9,
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          boxShadow: `0 16px 40px rgba(0,0,0,0.45), 0 0 30px rgba(214, 173, 67, 0.25)`,
           transform: `scale(${pulse})`,
         }}
       >
-        <svg width={size * 0.62} height={size * 0.62} viewBox="0 0 64 64">
-          <path
-            d="M32 6 L56 54 H44 L32 28 L20 54 H8 Z"
-            fill={BRAND.colors.white}
-          />
-          <path
-            d="M24 42 H40 L36 50 H28 Z"
-            fill={BRAND.colors.gold}
-          />
-          <circle cx="32" cy="14" r="3.5" fill={BRAND.colors.goldLight} />
-        </svg>
-      </div>
-      <div
-        style={{
-          fontFamily: BRAND.fonts.heading,
-          fontSize: 44,
-          fontWeight: 800,
-          letterSpacing: 4,
-          color: BRAND.colors.white,
-          textShadow: "0 4px 16px rgba(0,0,0,0.45)",
-        }}
-      >
-        APEX <span style={{ color: BRAND.colors.gold }}>ACADEMY</span>
+        <img
+          src={logoSrc}
+          alt="CareersCloud Official Logo"
+          style={{
+            width: "100%",
+            height: "100%",
+            objectFit: "contain",
+            filter: "drop-shadow(0 8px 22px rgba(0, 0, 0, 0.55))",
+          }}
+        />
       </div>
     </div>
   );

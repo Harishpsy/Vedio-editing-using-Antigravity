@@ -82,10 +82,10 @@ SCENES = [
     {
         "id": "outro",
         "min_sec": 5.0,
-        "text": "Stay exam ready! Follow Apex Academy for daily current affairs.",
+        "text": "Stay exam ready! Follow CareersCloud for daily current affairs.",
         "cues": [
             ("Stay updated. Stay exam ready!", ["exam ready"]),
-            ("Follow Apex Academy for daily current affairs.", ["Apex Academy", "current affairs"]),
+            ("Follow CareersCloud for daily current affairs.", ["CareersCloud", "current affairs"]),
         ],
     },
 ]

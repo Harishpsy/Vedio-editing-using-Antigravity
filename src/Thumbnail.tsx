@@ -163,14 +163,23 @@ export const Thumbnail: React.FC = () => {
         {/* Bottom Brand */}
         <div
           style={{
-            fontFamily: BRAND.fonts.heading,
-            fontSize: 30,
-            fontWeight: 800,
-            letterSpacing: 3,
-            color: BRAND.colors.goldLight,
+            width: 440,
+            height: 150,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
           }}
         >
-          APEX ACADEMY
+          <img
+            src={staticFile("assets/images/Final Logo Svg white (1).svg")}
+            alt="CareersCloud Official Logo"
+            style={{
+              width: "100%",
+              height: "100%",
+              objectFit: "contain",
+              filter: "drop-shadow(0 8px 22px rgba(0, 0, 0, 0.55))",
+            }}
+          />
         </div>
       </div>
     </AbsoluteFill>
