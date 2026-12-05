@@ -81,7 +81,7 @@ export const ParliamentaryScene: React.FC = () => {
           style={{
             textAlign: "center",
             opacity: headerSpring,
-            transform: `translateY(${(1 - headerSpring) * 20}px)`,
+            transform: `translateY(${Math.round((1 - headerSpring) * 20)}px)`,
           }}
         >
           <div
@@ -214,7 +214,7 @@ export const ParliamentaryScene: React.FC = () => {
                     borderRadius: 16,
                     padding: "18px 22px",
                     opacity: prog,
-                    transform: `translateY(${(1 - prog) * 18}px)`,
+                    transform: `translateY(${Math.round((1 - prog) * 18)}px)`,
                   }}
                 >
                   <div
@@ -257,7 +257,6 @@ export const ParliamentaryScene: React.FC = () => {
             padding: "20px 28px",
             boxShadow: "0 16px 36px rgba(0,0,0,0.45)",
             opacity: ruleSpring,
-            transform: `scale(${interpolate(ruleSpring, [0, 1], [0.94, 1])})`,
           }}
         >
           <div

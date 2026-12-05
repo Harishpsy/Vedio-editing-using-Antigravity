@@ -1,20 +1,20 @@
-import React from "react";
+import React, { createContext, useContext } from "react";
 import { interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { BRAND_COLORS, ThemeColors } from "../theme/dynamicPalette";
+
+const ThemeContext = createContext<ThemeColors>(BRAND_COLORS);
+
+export const ThemeProvider: React.FC<{
+  colors: ThemeColors;
+  children: React.ReactNode;
+}> = ({ colors, children }) => (
+  <ThemeContext.Provider value={colors}>{children}</ThemeContext.Provider>
+);
+
+export const useThemeColors = (): ThemeColors => useContext(ThemeContext);
 
 export const BRAND = {
-  colors: {
-    navy: "#082B59",
-    navyDeep: "#041836",
-    royalBlue: "#1456A0",
-    gold: "#D6AD43",
-    goldLight: "#F0CE75",
-    white: "#FFFFFF",
-    charcoal: "#20242B",
-    burgundy: "#8E2638",
-    panelBg: "rgba(8, 30, 66, 0.88)",
-    cardWhite: "rgba(255, 255, 255, 0.96)",
-    mutedText: "#CBD5E1",
-  },
+  colors: BRAND_COLORS,
   fonts: {
     heading: "'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif",
     body: "'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif",
@@ -36,6 +36,7 @@ export const GoldDivider: React.FC<{
 }> = ({ width = "100%", delay = 0, style }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const colors = useThemeColors();
   const prog = spring({
     frame: Math.max(0, frame - delay),
     fps,
@@ -47,7 +48,7 @@ export const GoldDivider: React.FC<{
       style={{
         width,
         height: 3,
-        background: `linear-gradient(90deg, transparent 0%, ${BRAND.colors.gold} 20%, ${BRAND.colors.goldLight} 50%, ${BRAND.colors.gold} 80%, transparent 100%)`,
+        background: `linear-gradient(90deg, transparent 0%, ${colors.gold} 20%, ${colors.goldLight} 50%, ${colors.gold} 80%, transparent 100%)`,
         transform: `scaleX(${prog})`,
         transformOrigin: "left center",
         borderRadius: 2,
@@ -61,6 +62,7 @@ export const TopBroadcastBar: React.FC<{
   category: string;
   sceneLabel?: string;
 }> = ({ category, sceneLabel }) => {
+  const colors = useThemeColors();
   return (
     <div
       style={{
@@ -79,8 +81,8 @@ export const TopBroadcastBar: React.FC<{
           display: "flex",
           alignItems: "center",
           gap: 12,
-          background: "rgba(8, 43, 89, 0.86)",
-          border: `1.5px solid ${BRAND.colors.gold}`,
+          background: colors.panelBg,
+          border: `1.5px solid ${colors.gold}`,
           borderRadius: 999,
           padding: "10px 22px",
           boxShadow: "0 6px 20px rgba(0,0,0,0.35)",
@@ -91,13 +93,13 @@ export const TopBroadcastBar: React.FC<{
             width: 10,
             height: 10,
             borderRadius: "50%",
-            backgroundColor: BRAND.colors.gold,
-            boxShadow: `0 0 10px ${BRAND.colors.gold}`,
+            backgroundColor: colors.gold,
+            boxShadow: `0 0 10px ${colors.gold}`,
           }}
         />
         <span
           style={{
-            color: BRAND.colors.white,
+            color: colors.white,
             fontFamily: BRAND.fonts.heading,
             fontSize: 20,
             fontWeight: 700,
@@ -112,13 +114,13 @@ export const TopBroadcastBar: React.FC<{
       {sceneLabel && (
         <div
           style={{
-            color: BRAND.colors.goldLight,
+            color: colors.goldLight,
             fontFamily: BRAND.fonts.heading,
             fontSize: 19,
             fontWeight: 600,
             letterSpacing: 1.4,
-            background: "rgba(4, 24, 54, 0.78)",
-            border: "1px solid rgba(214, 173, 67, 0.45)",
+            background: colors.overlayTop,
+            border: `1px solid ${colors.gold}73`,
             borderRadius: 999,
             padding: "9px 18px",
           }}
@@ -207,8 +209,6 @@ export const ApexAcademyLogo: React.FC<{
   size?: number;
   variant?: "dark" | "light";
 }> = ({ size = 140, variant = "dark" }) => {
-  const frame = useCurrentFrame();
-  const pulse = interpolate(Math.sin(frame * 0.08), [-1, 1], [0.98, 1.02]);
   const logoSrc =
     variant === "dark"
       ? staticFile("assets/images/Final Logo Svg white (1).svg")
@@ -229,7 +229,6 @@ export const ApexAcademyLogo: React.FC<{
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          transform: `scale(${pulse})`,
         }}
       >
         <img
@@ -255,6 +254,7 @@ export const AnimatedBackdrop: React.FC<{
 }> = ({ imageSrc, opacity = 0.24, zoomFrom = 1.0, zoomTo = 1.08 }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
+  const colors = useThemeColors();
   const scale = interpolate(frame, [0, durationInFrames], [zoomFrom, zoomTo], {
     extrapolateRight: "clamp",
   });
@@ -264,7 +264,7 @@ export const AnimatedBackdrop: React.FC<{
       style={{
         position: "absolute",
         inset: 0,
-        background: `radial-gradient(circle at 50% 25%, ${BRAND.colors.royalBlue} 0%, ${BRAND.colors.navy} 55%, ${BRAND.colors.navyDeep} 100%)`,
+        background: `radial-gradient(circle at 50% 25%, ${colors.royalBlue} 0%, ${colors.navy} 55%, ${colors.navyDeep} 100%)`,
         overflow: "hidden",
       }}
     >
@@ -288,8 +288,7 @@ export const AnimatedBackdrop: React.FC<{
         style={{
           position: "absolute",
           inset: 0,
-          background:
-            "linear-gradient(180deg, rgba(4,24,54,0.82) 0%, rgba(8,43,89,0.58) 45%, rgba(4,24,54,0.92) 100%)",
+          background: `linear-gradient(180deg, ${colors.overlayTop} 0%, ${colors.overlayMid} 45%, ${colors.overlayBottom} 100%)`,
         }}
       />
       {/* Subtle corporate grid overlay */}
@@ -297,8 +296,7 @@ export const AnimatedBackdrop: React.FC<{
         style={{
           position: "absolute",
           inset: 0,
-          backgroundImage:
-            "linear-gradient(rgba(214,173,67,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(214,173,67,0.04) 1px, transparent 1px)",
+          backgroundImage: `linear-gradient(${colors.gridColor} 1px, transparent 1px), linear-gradient(90deg, ${colors.gridColor} 1px, transparent 1px)`,
           backgroundSize: "60px 60px",
           pointerEvents: "none",
         }}

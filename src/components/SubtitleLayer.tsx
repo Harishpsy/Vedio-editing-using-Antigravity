@@ -28,11 +28,13 @@ export const SubtitleLayer: React.FC = () => {
     { extrapolateLeft: "clamp" }
   );
   const opacity = Math.min(fadeIn, fadeOut);
-  const translateY = interpolate(
-    frame,
-    [activeCue.startFrame, activeCue.startFrame + 5],
-    [10, 0],
-    { extrapolateRight: "clamp" }
+  const translateY = Math.round(
+    interpolate(
+      frame,
+      [activeCue.startFrame, activeCue.startFrame + 5],
+      [10, 0],
+      { extrapolateRight: "clamp" }
+    )
   );
 
   const renderHighlightedText = (text: string, highlights: readonly string[]) => {
@@ -77,14 +79,13 @@ export const SubtitleLayer: React.FC = () => {
     >
       <div
         style={{
-          background: "rgba(4, 18, 42, 0.86)",
+          background: "rgba(4, 18, 42, 0.92)",
           border: "1.5px solid rgba(214, 173, 67, 0.45)",
           borderRadius: 16,
           padding: "14px 26px",
           maxWidth: 920,
           textAlign: "center",
           boxShadow: "0 10px 30px rgba(0, 0, 0, 0.55)",
-          backdropFilter: "blur(6px)",
         }}
       >
         <p
@@ -96,7 +97,7 @@ export const SubtitleLayer: React.FC = () => {
             fontWeight: 700,
             lineHeight: 1.32,
             letterSpacing: 0.3,
-            textShadow: "0 2px 6px rgba(0,0,0,0.8)",
+            textShadow: "0 1px 2px rgba(0,0,0,0.75)",
           }}
         >
           {renderHighlightedText(activeCue.text, activeCue.highlights)}

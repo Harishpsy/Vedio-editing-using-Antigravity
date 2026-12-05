@@ -10,11 +10,7 @@ import {
 
 export const IntroScene: React.FC = () => {
   const frame = useCurrentFrame();
-  const { fps, durationInFrames } = useVideoConfig();
-
-  const cameraScale = interpolate(frame, [0, durationInFrames], [1.0, 1.06], {
-    extrapolateRight: "clamp",
-  });
+  const { fps } = useVideoConfig();
 
   const mapReveal = spring({
     frame,
@@ -64,7 +60,6 @@ export const IntroScene: React.FC = () => {
         style={{
           position: "absolute",
           inset: 0,
-          transform: `scale(${cameraScale})`,
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
@@ -85,7 +80,7 @@ export const IntroScene: React.FC = () => {
             boxShadow: "0 20px 50px rgba(0, 0, 0, 0.45)",
             overflow: "hidden",
             opacity: mapReveal,
-            transform: `translateY(${(1 - mapReveal) * 24}px)`,
+            transform: `translateY(${Math.round((1 - mapReveal) * 24)}px)`,
           }}
         >
           <svg
@@ -234,7 +229,7 @@ export const IntroScene: React.FC = () => {
             width: "100%",
             textAlign: "center",
             opacity: headlineReveal,
-            transform: `translateY(${(1 - headlineReveal) * 35}px)`,
+            transform: `translateY(${Math.round((1 - headlineReveal) * 35)}px)`,
           }}
         >
           <div
@@ -246,7 +241,7 @@ export const IntroScene: React.FC = () => {
               letterSpacing: 1.2,
               color: BRAND.colors.white,
               textTransform: "uppercase",
-              textShadow: "0 6px 24px rgba(0,0,0,0.6)",
+              textShadow: "0 2px 6px rgba(0,0,0,0.55)",
             }}
           >
             SWEDEN&apos;S PRIME
@@ -274,7 +269,7 @@ export const IntroScene: React.FC = () => {
         <div
           style={{
             opacity: subReveal,
-            transform: `translateY(${(1 - subReveal) * 20}px)`,
+            transform: `translateY(${Math.round((1 - subReveal) * 20)}px)`,
             background: "rgba(8, 30, 66, 0.85)",
             border: "1.5px solid rgba(214, 173, 67, 0.5)",
             borderRadius: 18,

@@ -75,7 +75,7 @@ export const OutroScene: React.FC = () => {
             color: BRAND.colors.white,
             letterSpacing: 1.6,
             opacity: cardSpring,
-            transform: `translateY(${(1 - cardSpring) * 20}px)`,
+            transform: `translateY(${Math.round((1 - cardSpring) * 20)}px)`,
           }}
         >
           IMPORTANT FOR COMPETITIVE EXAMS
@@ -90,7 +90,7 @@ export const OutroScene: React.FC = () => {
             color: BRAND.colors.white,
             lineHeight: 1.2,
             opacity: cardSpring,
-            transform: `translateY(${(1 - cardSpring) * 24}px)`,
+            transform: `translateY(${Math.round((1 - cardSpring) * 24)}px)`,
           }}
         >
           Stay Updated.
@@ -103,7 +103,6 @@ export const OutroScene: React.FC = () => {
         <div
           style={{
             opacity: logoSpring,
-            transform: `scale(${interpolate(logoSpring, [0, 1], [0.88, 1])})`,
           }}
         >
           <ApexAcademyLogo size={140} />
@@ -118,7 +117,7 @@ export const OutroScene: React.FC = () => {
             padding: "22px 38px",
             boxShadow: "0 16px 40px rgba(0,0,0,0.45)",
             opacity: ctaSpring,
-            transform: `translateY(${(1 - ctaSpring) * 22}px)`,
+            transform: `translateY(${Math.round((1 - ctaSpring) * 22)}px)`,
           }}
         >
           <div

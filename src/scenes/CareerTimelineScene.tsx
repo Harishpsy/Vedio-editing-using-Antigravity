@@ -141,7 +141,7 @@ export const CareerTimelineScene: React.FC = () => {
                   padding: "18px 26px",
                   boxShadow: "0 12px 30px rgba(0,0,0,0.4)",
                   opacity: prog,
-                  transform: `translateX(${(1 - prog) * 36}px)`,
+                  transform: `translateX(${Math.round((1 - prog) * 36)}px)`,
                 }}
               >
                 {/* Timeline Dot */}

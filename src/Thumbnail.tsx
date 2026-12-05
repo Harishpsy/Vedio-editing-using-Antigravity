@@ -5,11 +5,24 @@ import {
   BRAND,
   SwedishFlagSVG,
   SwedenEmblemSVG,
+  ThemeProvider,
 } from "./components/BrandIdentity";
+import { resolveThemeColors, ThemeMode } from "./theme/dynamicPalette";
 
-export const Thumbnail: React.FC = () => {
+export const Thumbnail: React.FC<{
+  themeMode?: ThemeMode;
+  themeSeed?: string;
+}> = ({ themeMode = "brand", themeSeed = "sweden-pm-2026" }) => {
+  const colors = resolveThemeColors(themeMode, themeSeed);
   return (
-    <AbsoluteFill style={{ backgroundColor: BRAND.colors.navyDeep }}>
+    <ThemeProvider colors={colors}>
+      <AbsoluteFill
+        style={{
+          backgroundColor: colors.navyDeep,
+          WebkitFontSmoothing: "antialiased",
+          textRendering: "geometricPrecision",
+        }}
+      >
       <AnimatedBackdrop
         imageSrc={staticFile("assets/images/riksdag_building.jpg")}
         opacity={0.28}
@@ -182,6 +195,7 @@ export const Thumbnail: React.FC = () => {
           />
         </div>
       </div>
-    </AbsoluteFill>
+      </AbsoluteFill>
+    </ThemeProvider>
   );
 };

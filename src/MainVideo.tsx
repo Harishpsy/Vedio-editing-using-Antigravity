@@ -1,7 +1,8 @@
 import React from "react";
 import { AbsoluteFill, interpolate, Sequence, useCurrentFrame, useVideoConfig } from "remotion";
 import { TIMELINE } from "./data/timeline";
-import { BRAND } from "./components/BrandIdentity";
+import { ThemeProvider } from "./components/BrandIdentity";
+import { resolveThemeColors, ThemeMode } from "./theme/dynamicPalette";
 import { SubtitleLayer } from "./components/SubtitleLayer";
 import { BackgroundMusic } from "./components/BackgroundMusic";
 import { IntroScene } from "./scenes/IntroScene";
@@ -12,11 +13,20 @@ import { CareerTimelineScene } from "./scenes/CareerTimelineScene";
 import { SwedenStaticGKScene } from "./scenes/SwedenStaticGKScene";
 import { OutroScene } from "./scenes/OutroScene";
 
-export const MainVideo: React.FC<{ includeAudio?: boolean }> = ({
+export interface MainVideoProps {
+  includeAudio?: boolean;
+  themeMode?: ThemeMode;
+  themeSeed?: string;
+}
+
+export const MainVideo: React.FC<MainVideoProps> = ({
   includeAudio = true,
+  themeMode = "brand",
+  themeSeed = "sweden-pm-2026",
 }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
+  const colors = resolveThemeColors(themeMode, themeSeed);
   const progress = interpolate(frame, [0, durationInFrames], [0, 100], {
     extrapolateRight: "clamp",
   });
@@ -24,8 +34,15 @@ export const MainVideo: React.FC<{ includeAudio?: boolean }> = ({
   const { scenes } = TIMELINE;
 
   return (
-    <AbsoluteFill style={{ backgroundColor: BRAND.colors.navyDeep }}>
-      {includeAudio && <BackgroundMusic />}
+    <ThemeProvider colors={colors}>
+      <AbsoluteFill
+        style={{
+          backgroundColor: colors.navyDeep,
+          WebkitFontSmoothing: "antialiased",
+          textRendering: "geometricPrecision",
+        }}
+      >
+        {includeAudio && <BackgroundMusic />}
 
       <Sequence
         from={scenes.intro.startFrame}
@@ -88,10 +105,11 @@ export const MainVideo: React.FC<{ includeAudio?: boolean }> = ({
           left: 0,
           width: `${progress}%`,
           height: 6,
-          background: `linear-gradient(90deg, ${BRAND.colors.gold} 0%, ${BRAND.colors.goldLight} 100%)`,
+          background: `linear-gradient(90deg, ${colors.gold} 0%, ${colors.goldLight} 100%)`,
           zIndex: 50,
         }}
       />
-    </AbsoluteFill>
+      </AbsoluteFill>
+    </ThemeProvider>
   );
 };

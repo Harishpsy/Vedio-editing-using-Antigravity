@@ -1,5 +1,5 @@
 import React from "react";
-import { interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import {
   AnimatedBackdrop,
   BRAND,
@@ -85,9 +85,8 @@ export const ProfileScene: React.FC = () => {
             borderRadius: 28,
             overflow: "hidden",
             border: `3px solid ${BRAND.colors.gold}`,
-            boxShadow: "0 24px 60px rgba(0,0,0,0.55)",
-            transform: `scale(${interpolate(photoSpring, [0, 1], [0.9, 1])})`,
-            opacity: photoSpring,
+            boxShadow: "0 10px 28px rgba(4, 24, 54, 0.3)",
+            opacity: photoSpring >= 0.999 ? 1 : photoSpring,
           }}
         >
           <img
@@ -143,9 +142,12 @@ export const ProfileScene: React.FC = () => {
             border: `2px solid rgba(214, 173, 67, 0.6)`,
             borderRadius: 24,
             padding: "26px 34px",
-            boxShadow: "0 20px 50px rgba(0, 0, 0, 0.5)",
-            opacity: cardSpring,
-            transform: `translateY(${(1 - cardSpring) * 32}px)`,
+            boxShadow: "0 8px 20px rgba(4, 24, 54, 0.22)",
+            opacity: cardSpring >= 0.999 ? 1 : cardSpring,
+            transform:
+              cardSpring >= 0.999
+                ? "none"
+                : `translateY(${Math.round((1 - cardSpring) * 32)}px)`,
           }}
         >
           {items.map((item, idx) => {
@@ -162,8 +164,11 @@ export const ProfileScene: React.FC = () => {
                     justifyContent: "space-between",
                     alignItems: "center",
                     padding: "13px 0",
-                    opacity: rowProg,
-                    transform: `translateX(${(1 - rowProg) * 24}px)`,
+                    opacity: rowProg >= 0.999 ? 1 : rowProg,
+                    transform:
+                      rowProg >= 0.999
+                        ? "none"
+                        : `translateX(${Math.round((1 - rowProg) * 24)}px)`,
                   }}
                 >
                   <span

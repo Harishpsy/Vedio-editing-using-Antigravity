@@ -1,5 +1,5 @@
 import React from "react";
-import { interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import {
   AnimatedBackdrop,
   BRAND,
@@ -115,7 +115,7 @@ export const SwedenStaticGKScene: React.FC = () => {
             gap: 24,
             marginBottom: 24,
             opacity: headerSpring,
-            transform: `translateY(${(1 - headerSpring) * 20}px)`,
+            transform: `translateY(${Math.round((1 - headerSpring) * 20)}px)`,
           }}
         >
           <SwedishFlagSVG width={120} height={75} waving />
@@ -165,11 +165,7 @@ export const SwedenStaticGKScene: React.FC = () => {
                   padding: "30px 34px",
                   boxShadow: "0 20px 48px rgba(0,0,0,0.5)",
                   opacity: prog,
-                  transform: `translateY(${(1 - prog) * 30}px) scale(${interpolate(
-                    prog,
-                    [0, 1],
-                    [0.95, 1]
-                  )})`,
+                  transform: `translateY(${Math.round((1 - prog) * 30)}px)`,
                 }}
               >
                 <div

@@ -89,9 +89,8 @@ export const CoalitionScene: React.FC = () => {
             border: `2px solid ${BRAND.colors.gold}`,
             borderRadius: 22,
             padding: "18px 34px",
-            boxShadow: "0 16px 40px rgba(0,0,0,0.45)",
-            transform: `scale(${hubSpring})`,
-            opacity: hubSpring,
+            boxShadow: "0 8px 20px rgba(4, 24, 54, 0.25)",
+            opacity: hubSpring >= 0.999 ? 1 : hubSpring,
           }}
         >
           <SwedenEmblemSVG size={68} />
@@ -160,13 +159,12 @@ export const CoalitionScene: React.FC = () => {
                   borderTop: `6px solid ${p.color}`,
                   borderRadius: 20,
                   padding: "26px 24px",
-                  boxShadow: "0 16px 36px rgba(0,0,0,0.4)",
-                  opacity: prog,
-                  transform: `translateY(${(1 - prog) * 28}px) scale(${interpolate(
-                    prog,
-                    [0, 1],
-                    [0.94, 1]
-                  )})`,
+                  boxShadow: "0 8px 20px rgba(4, 24, 54, 0.22)",
+                  opacity: prog >= 0.999 ? 1 : prog,
+                  transform:
+                    prog >= 0.999
+                      ? "none"
+                      : `translateY(${Math.round((1 - prog) * 28)}px)`,
                 }}
               >
                 <div
@@ -207,9 +205,12 @@ export const CoalitionScene: React.FC = () => {
             border: `2px solid ${BRAND.colors.gold}`,
             borderRadius: 22,
             padding: "26px 34px",
-            boxShadow: "0 20px 44px rgba(0,0,0,0.5)",
-            opacity: dateSpring,
-            transform: `translateY(${(1 - dateSpring) * 26}px)`,
+            boxShadow: "0 8px 22px rgba(4, 24, 54, 0.25)",
+            opacity: dateSpring >= 0.999 ? 1 : dateSpring,
+            transform:
+              dateSpring >= 0.999
+                ? "none"
+                : `translateY(${Math.round((1 - dateSpring) * 26)}px)`,
             display: "flex",
             flexDirection: "column",
             gap: 10,
