@@ -16,9 +16,17 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 os.makedirs(DATA_DIR, exist_ok=True)
 
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
+os.environ["PATH"] = os.path.dirname(FFMPEG) + os.pathsep + os.environ.get("PATH", "")
+os.environ.setdefault("HF_HOME", r"E:\.hf_cache")
+REF_VOICE = os.path.join(AUDIO_DIR, "reference_voice_10s.wav")
+REF_TEXT = (
+    "approved 92.1 million dollar loan on 2nd december for urban infrastructure in nagaland "
+    "the total project cost is 114.4 million dollars it will benefit over 4.5."
+)
 VOICE = "en-IN-PrabhatNeural"
 RATE = "+6%"
 FPS = 30
+_F5_MODEL = None
 
 SCENES = [
     {
@@ -96,11 +104,15 @@ def get_audio_duration(path: str) -> float:
         return w.getnframes() / float(w.getframerate())
 
 
-def convert_to_wav(src_mp3: str, dst_wav: str):
+def convert_to_wav(src_audio: str, dst_wav: str, tempo: float = 1.25):
+    af = (
+        f"silenceremove=start_periods=1:start_threshold=-42dB,"
+        f"atempo={tempo},highpass=f=85,acompressor=threshold=-18dB:ratio=3:attack=5:release=80"
+    )
     subprocess.run(
         [
-            FFMPEG, "-y", "-i", src_mp3,
-            "-af", "silenceremove=start_periods=1:start_threshold=-42dB:stop_periods=-1:stop_threshold=-42dB:stop_duration=0.14,atempo=1.25,highpass=f=85,acompressor=threshold=-18dB:ratio=3:attack=5:release=80",
+            FFMPEG, "-y", "-i", src_audio,
+            "-af", af,
             "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", dst_wav,
         ],
         check=True,
@@ -109,12 +121,63 @@ def convert_to_wav(src_mp3: str, dst_wav: str):
     )
 
 
+def get_f5_model():
+    global _F5_MODEL
+    if _F5_MODEL is None:
+        import torch
+        import torchaudio
+        import soundfile as sf
+
+        def _sf_load(uri, *args, **kwargs):
+            data, sr = sf.read(str(uri), dtype="float32", always_2d=True)
+            return torch.from_numpy(data.T.copy()), sr
+
+        torchaudio.load = _sf_load
+        from f5_tts.api import F5TTS
+        _F5_MODEL = F5TTS(model="F5TTS_v1_Base", device="cpu")
+    return _F5_MODEL
+
+
+def normalize_wav_rms(wav_path: str, target_rms: float = 0.052):
+    with wave.open(wav_path, "rb") as w:
+        sr = w.getframerate()
+        pcm = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float64) / 32768.0
+    rms = float(np.sqrt(np.mean(pcm ** 2))) or 1.0
+    scaled = pcm * (target_rms / rms)
+    peak = float(np.max(np.abs(scaled)))
+    if peak > 0.92:
+        scaled = scaled * (0.92 / peak)
+    out_pcm = np.int16(np.clip(scaled, -1.0, 1.0) * 32767)
+    with wave.open(wav_path, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(out_pcm.tobytes())
+
+
 def synth_scene(scene: dict, idx: int):
-    mp3_path = os.path.join(AUDIO_DIR, f"seg_{idx}_{scene['id']}.mp3")
     wav_path = os.path.join(AUDIO_DIR, f"seg_{idx}_{scene['id']}.wav")
-    tts = gTTS(text=scene["text"], lang="en", tld="co.in", slow=False)
-    tts.save(mp3_path)
-    convert_to_wav(mp3_path, wav_path)
+    if os.path.exists(REF_VOICE):
+        raw_wav = os.path.join(AUDIO_DIR, f"seg_{idx}_{scene['id']}_raw.wav")
+        model = get_f5_model()
+        model.infer(
+            ref_file=REF_VOICE,
+            ref_text=REF_TEXT,
+            gen_text=scene["text"],
+            nfe_step=24,
+            speed=0.92,
+            seed=42,
+            file_wave=raw_wav,
+        )
+        convert_to_wav(raw_wav, wav_path, tempo=1.0)
+        if os.path.exists(raw_wav):
+            os.remove(raw_wav)
+    else:
+        mp3_path = os.path.join(AUDIO_DIR, f"seg_{idx}_{scene['id']}.mp3")
+        tts = gTTS(text=scene["text"], lang="en", tld="co.in", slow=False)
+        tts.save(mp3_path)
+        convert_to_wav(mp3_path, wav_path, tempo=1.25)
+    normalize_wav_rms(wav_path, target_rms=0.052)
     dur = get_audio_duration(wav_path)
     return wav_path, dur
 

@@ -1,5 +1,5 @@
 import React, { createContext, useContext } from "react";
-import { interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { BRAND_COLORS, ThemeColors } from "../theme/dynamicPalette";
 
 const ThemeContext = createContext<ThemeColors>(BRAND_COLORS);
@@ -231,7 +231,7 @@ export const ApexAcademyLogo: React.FC<{
           justifyContent: "center",
         }}
       >
-        <img
+        <Img
           src={logoSrc}
           alt="CareersCloud Official Logo"
           style={{
@@ -269,7 +269,7 @@ export const AnimatedBackdrop: React.FC<{
       }}
     >
       {imageSrc && (
-        <img
+        <Img
           src={imageSrc}
           alt=""
           style={{

@@ -19,72 +19,72 @@ export interface SceneTiming {
 
 export const TIMELINE = {
   "fps": 30,
-  "totalFrames": 1635,
-  "totalSeconds": 54.47,
+  "totalFrames": 1533,
+  "totalSeconds": 51.07,
   "scenes": {
     "intro": {
       "id": "intro",
       "startSec": 0.0,
-      "endSec": 4.444,
+      "endSec": 4.876,
       "startFrame": 0,
-      "endFrame": 133,
-      "speechDur": 3.964
+      "endFrame": 146,
+      "speechDur": 4.396
     },
     "profile": {
       "id": "profile",
-      "startSec": 4.294,
-      "endSec": 10.644,
-      "startFrame": 133,
-      "endFrame": 319,
-      "speechDur": 5.333
+      "startSec": 4.726,
+      "endSec": 11.076,
+      "startFrame": 146,
+      "endFrame": 332,
+      "speechDur": 4.589
     },
     "parliamentary": {
       "id": "parliamentary",
-      "startSec": 10.494,
-      "endSec": 25.288,
-      "startFrame": 319,
-      "endFrame": 759,
-      "speechDur": 14.364
+      "startSec": 10.926,
+      "endSec": 21.653,
+      "startFrame": 332,
+      "endFrame": 650,
+      "speechDur": 10.296
     },
     "coalition": {
       "id": "coalition",
-      "startSec": 25.138,
-      "endSec": 34.166,
-      "startFrame": 759,
-      "endFrame": 1025,
-      "speechDur": 8.597
+      "startSec": 21.503,
+      "endSec": 30.42,
+      "startFrame": 650,
+      "endFrame": 913,
+      "speechDur": 8.487
     },
     "career": {
       "id": "career",
-      "startSec": 34.016,
-      "endSec": 42.469,
-      "startFrame": 1025,
-      "endFrame": 1274,
-      "speechDur": 8.023
+      "startSec": 30.27,
+      "endSec": 38.983,
+      "startFrame": 913,
+      "endFrame": 1169,
+      "speechDur": 8.283
     },
     "sweden_gk": {
       "id": "sweden_gk",
-      "startSec": 42.319,
-      "endSec": 49.469,
-      "startFrame": 1274,
-      "endFrame": 1484,
-      "speechDur": 6.151
+      "startSec": 38.833,
+      "endSec": 45.983,
+      "startFrame": 1169,
+      "endFrame": 1379,
+      "speechDur": 6.085
     },
     "outro": {
       "id": "outro",
-      "startSec": 49.319,
-      "endSec": 54.469,
-      "startFrame": 1484,
-      "endFrame": 1635,
-      "speechDur": 3.598
+      "startSec": 45.833,
+      "endSec": 51.071,
+      "startFrame": 1379,
+      "endFrame": 1533,
+      "speechDur": 3.888
     }
   },
   "subtitles": [
     {
       "startSec": 0.2,
-      "endSec": 2.209,
+      "endSec": 2.428,
       "startFrame": 6,
-      "endFrame": 66,
+      "endFrame": 73,
       "text": "Sweden has re-elected Ulf Kristersson",
       "highlights": [
         "Sweden",
@@ -93,10 +93,10 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 2.209,
-      "endSec": 4.164,
-      "startFrame": 66,
-      "endFrame": 125,
+      "startSec": 2.428,
+      "endSec": 4.596,
+      "startFrame": 73,
+      "endFrame": 138,
       "text": "as Prime Minister for a second term!",
       "highlights": [
         "Prime Minister",
@@ -104,10 +104,10 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 4.444,
-      "endSec": 7.007,
-      "startFrame": 133,
-      "endFrame": 210,
+      "startSec": 4.876,
+      "endSec": 7.082,
+      "startFrame": 146,
+      "endFrame": 212,
       "text": "Moderate Party leader Ulf Kristersson",
       "highlights": [
         "Moderate Party",
@@ -115,20 +115,20 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 7.007,
-      "endSec": 9.778,
-      "startFrame": 210,
-      "endFrame": 293,
+      "startSec": 7.082,
+      "endSec": 9.466,
+      "startFrame": 212,
+      "endFrame": 284,
       "text": "served his first term from 2022 to 2026.",
       "highlights": [
         "2022 to 2026"
       ]
     },
     {
-      "startSec": 10.644,
-      "endSec": 14.748,
-      "startFrame": 319,
-      "endFrame": 442,
+      "startSec": 11.076,
+      "endSec": 14.018,
+      "startFrame": 332,
+      "endFrame": 421,
       "text": "13 September 2026 Election \u2014 Riksdag Vote:",
       "highlights": [
         "13 September 2026",
@@ -136,10 +136,10 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 14.748,
-      "endSec": 17.387,
-      "startFrame": 442,
-      "endFrame": 522,
+      "startSec": 14.018,
+      "endSec": 15.909,
+      "startFrame": 421,
+      "endFrame": 477,
       "text": "127 in favour, 158 against,",
       "highlights": [
         "127",
@@ -147,10 +147,10 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 17.387,
-      "endSec": 20.025,
-      "startFrame": 522,
-      "endFrame": 601,
+      "startSec": 15.909,
+      "endSec": 17.8,
+      "startFrame": 477,
+      "endFrame": 534,
       "text": "63 abstained, and 1 absent.",
       "highlights": [
         "63",
@@ -158,10 +158,10 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 20.025,
-      "endSec": 25.008,
-      "startFrame": 601,
-      "endFrame": 750,
+      "startSec": 17.8,
+      "endSec": 21.373,
+      "startFrame": 534,
+      "endFrame": 641,
       "text": "Under the 175-vote rejection rule, he was approved.",
       "highlights": [
         "175-vote",
@@ -169,10 +169,10 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 25.288,
-      "endSec": 28.082,
-      "startFrame": 759,
-      "endFrame": 842,
+      "startSec": 21.653,
+      "endSec": 24.411,
+      "startFrame": 650,
+      "endFrame": 732,
       "text": "Four-party coalition: Moderate, Centre,",
       "highlights": [
         "Four-party coalition",
@@ -181,10 +181,10 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 28.082,
-      "endSec": 30.877,
-      "startFrame": 842,
-      "endFrame": 926,
+      "startSec": 24.411,
+      "endSec": 27.169,
+      "startFrame": 732,
+      "endFrame": 815,
       "text": "Christian Democrats, and Liberal Party.",
       "highlights": [
         "Christian Democrats",
@@ -192,10 +192,10 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 30.877,
-      "endSec": 33.886,
-      "startFrame": 926,
-      "endFrame": 1017,
+      "startSec": 27.169,
+      "endSec": 30.14,
+      "startFrame": 815,
+      "endFrame": 904,
       "text": "Formal change: 4 December 2026, Stockholm.",
       "highlights": [
         "4 December 2026",
@@ -203,20 +203,20 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 34.166,
-      "endSec": 36.438,
-      "startFrame": 1025,
-      "endFrame": 1093,
+      "startSec": 30.42,
+      "endSec": 32.765,
+      "startFrame": 913,
+      "endFrame": 983,
       "text": "Party leader since October 2017.",
       "highlights": [
         "October 2017"
       ]
     },
     {
-      "startSec": 36.438,
-      "endSec": 39.846,
-      "startFrame": 1093,
-      "endFrame": 1195,
+      "startSec": 32.765,
+      "endSec": 36.284,
+      "startFrame": 983,
+      "endFrame": 1089,
       "text": "Youth League Chairman, MP, Stockholm Vice Mayor,",
       "highlights": [
         "Youth League Chairman",
@@ -224,20 +224,20 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 39.846,
-      "endSec": 42.189,
-      "startFrame": 1195,
-      "endFrame": 1266,
+      "startSec": 36.284,
+      "endSec": 38.703,
+      "startFrame": 1089,
+      "endFrame": 1161,
       "text": "and Minister for Social Security.",
       "highlights": [
         "Minister for Social Security"
       ]
     },
     {
-      "startSec": 42.469,
-      "endSec": 45.766,
-      "startFrame": 1274,
-      "endFrame": 1373,
+      "startSec": 38.983,
+      "endSec": 42.245,
+      "startFrame": 1169,
+      "endFrame": 1267,
       "text": "Static GK: Sweden's Monarch is King Carl XVI Gustaf,",
       "highlights": [
         "Static GK",
@@ -245,10 +245,10 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 45.766,
-      "endSec": 48.62,
-      "startFrame": 1373,
-      "endFrame": 1459,
+      "startSec": 42.245,
+      "endSec": 45.068,
+      "startFrame": 1267,
+      "endFrame": 1352,
       "text": "Capital: Stockholm | Currency: Swedish Krona.",
       "highlights": [
         "Stockholm",
@@ -256,20 +256,20 @@ export const TIMELINE = {
       ]
     },
     {
-      "startSec": 49.469,
-      "endSec": 50.889,
-      "startFrame": 1484,
-      "endFrame": 1527,
+      "startSec": 45.983,
+      "endSec": 47.517,
+      "startFrame": 1379,
+      "endFrame": 1426,
       "text": "Stay updated. Stay exam ready!",
       "highlights": [
         "exam ready"
       ]
     },
     {
-      "startSec": 50.889,
-      "endSec": 53.067,
-      "startFrame": 1527,
-      "endFrame": 1592,
+      "startSec": 47.517,
+      "endSec": 49.871,
+      "startFrame": 1426,
+      "endFrame": 1496,
       "text": "Follow CareersCloud for daily current affairs.",
       "highlights": [
         "CareersCloud",

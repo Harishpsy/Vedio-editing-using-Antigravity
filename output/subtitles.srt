@@ -1,72 +1,72 @@
 1
-00:00:00,200 --> 00:00:02,209
+00:00:00,200 --> 00:00:02,428
 Sweden has re-elected Ulf Kristersson
 
 2
-00:00:02,209 --> 00:00:04,164
+00:00:02,428 --> 00:00:04,596
 as Prime Minister for a second term!
 
 3
-00:00:04,444 --> 00:00:07,007
+00:00:04,876 --> 00:00:07,082
 Moderate Party leader Ulf Kristersson
 
 4
-00:00:07,007 --> 00:00:09,778
+00:00:07,082 --> 00:00:09,466
 served his first term from 2022 to 2026.
 
 5
-00:00:10,644 --> 00:00:14,748
+00:00:11,076 --> 00:00:14,018
 13 September 2026 Election — Riksdag Vote:
 
 6
-00:00:14,748 --> 00:00:17,387
+00:00:14,018 --> 00:00:15,909
 127 in favour, 158 against,
 
 7
-00:00:17,387 --> 00:00:20,025
+00:00:15,909 --> 00:00:17,800
 63 abstained, and 1 absent.
 
 8
-00:00:20,025 --> 00:00:25,008
+00:00:17,800 --> 00:00:21,373
 Under the 175-vote rejection rule, he was approved.
 
 9
-00:00:25,288 --> 00:00:28,082
+00:00:21,653 --> 00:00:24,411
 Four-party coalition: Moderate, Centre,
 
 10
-00:00:28,082 --> 00:00:30,877
+00:00:24,411 --> 00:00:27,169
 Christian Democrats, and Liberal Party.
 
 11
-00:00:30,877 --> 00:00:33,886
+00:00:27,169 --> 00:00:30,140
 Formal change: 4 December 2026, Stockholm.
 
 12
-00:00:34,166 --> 00:00:36,438
+00:00:30,420 --> 00:00:32,765
 Party leader since October 2017.
 
 13
-00:00:36,438 --> 00:00:39,846
+00:00:32,765 --> 00:00:36,284
 Youth League Chairman, MP, Stockholm Vice Mayor,
 
 14
-00:00:39,846 --> 00:00:42,189
+00:00:36,284 --> 00:00:38,703
 and Minister for Social Security.
 
 15
-00:00:42,469 --> 00:00:45,766
+00:00:38,983 --> 00:00:42,245
 Static GK: Sweden's Monarch is King Carl XVI Gustaf,
 
 16
-00:00:45,766 --> 00:00:48,620
+00:00:42,245 --> 00:00:45,068
 Capital: Stockholm | Currency: Swedish Krona.
 
 17
-00:00:49,469 --> 00:00:50,889
+00:00:45,983 --> 00:00:47,517
 Stay updated. Stay exam ready!
 
 18
-00:00:50,889 --> 00:00:53,067
+00:00:47,517 --> 00:00:49,871
 Follow CareersCloud for daily current affairs.
 

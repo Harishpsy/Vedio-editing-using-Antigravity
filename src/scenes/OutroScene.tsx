@@ -1,5 +1,5 @@
 import React from "react";
-import { interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { ApexAcademyLogo, BRAND } from "../components/BrandIdentity";
 
 const CornerRibbons: React.FC<{ progress: number }> = ({ progress }) => {
@@ -172,7 +172,7 @@ const StudyCenterpiece: React.FC<{ floatOffset: number; glowPulse: number }> = (
     />
 
     {/* 3D-lit Editorial Centerpiece Illustration (Transparent PNG) */}
-    <img
+    <Img
       src={staticFile("assets/images/outro_centerpiece.png")}
       alt="Current Affairs Globe & Study Materials"
       style={{
