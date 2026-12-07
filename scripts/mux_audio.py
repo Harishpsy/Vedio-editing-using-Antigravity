@@ -8,7 +8,7 @@ import imageio_ffmpeg
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUDIO_DIR = os.path.join(ROOT, "public", "assets", "audio")
-OUTPUT_DIR = os.path.join(ROOT, "output")
+OUTPUT_DIR = os.path.join(ROOT, "output", "sweden-pm-shorts")
 TIMELINE_TS = os.path.join(ROOT, "src", "data", "timeline.ts")
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 

@@ -9,7 +9,7 @@ import imageio_ffmpeg
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUDIO_DIR = os.path.join(ROOT, "public", "assets", "audio")
-OUTPUT_DIR = os.path.join(ROOT, "output")
+OUTPUT_DIR = os.path.join(ROOT, "output", "sweden-pm-shorts")
 DATA_DIR = os.path.join(ROOT, "src", "data")
 os.makedirs(AUDIO_DIR, exist_ok=True)
 os.makedirs(OUTPUT_DIR, exist_ok=True)

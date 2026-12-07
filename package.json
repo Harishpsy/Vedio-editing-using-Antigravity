@@ -4,8 +4,10 @@
   "description": "Professional Current Affairs YouTube Shorts Video: Ulf Kristersson Re-elected as Sweden's Prime Minister",
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts SwedenPMShorts output/video_silent.mp4 --codec=h264 --image-format=png --pixel-format=yuv420p --crf=14 --props=props.silent.json --concurrency=6 && python scripts/mux_audio.py",
-    "render:thumb": "remotion still src/index.ts Thumbnail output/thumbnail.png --frame=0"
+    "render": "remotion render src/index.ts SwedenPMShorts output/sweden-pm-shorts/video_silent.mp4 --codec=h264 --image-format=png --pixel-format=yuv420p --crf=14 --props=props.silent.json --concurrency=6 && python scripts/mux_audio.py",
+    "render:sweden": "remotion render src/index.ts SwedenPMShorts output/sweden-pm-shorts/video_silent.mp4 --codec=h264 --image-format=png --pixel-format=yuv420p --crf=14 --props=props.silent.json --concurrency=6 && python scripts/mux_audio.py",
+    "render:soil": "remotion render src/index.ts WorldSoilDayReel output/world-soil-day-2026/world_soil_day_silent.mp4 --codec=h264 --image-format=png --pixel-format=yuv420p --crf=14 --concurrency=6 && python scripts/mux_soil_audio.py",
+    "render:thumb": "remotion still src/index.ts Thumbnail output/sweden-pm-shorts/thumbnail.png --frame=0"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.0",
