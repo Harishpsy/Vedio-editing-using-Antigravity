@@ -18,6 +18,14 @@ os.makedirs(DATA_DIR, exist_ok=True)
 
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 os.environ["PATH"] = os.path.dirname(FFMPEG) + os.pathsep + os.environ.get("PATH", "")
+os.environ.setdefault("HF_HOME", r"E:\.hf_cache")
+
+REF_VOICE = os.path.join(ROOT, "voices", "shashmitha", "shashmitha_ref_10s.wav")
+REF_TEXT = (
+    "Hello aspirants, we are having a banking awareness course which is a one-stop "
+    "solution for the banking awareness as it covers both current and static banking."
+)
+_F5_MODEL = None
 
 FPS = 30
 SR = 44100
@@ -149,6 +157,23 @@ def normalize_wav_rms(wav_path: str, target_rms: float = 0.062):
         w.writeframes(out_pcm.tobytes())
 
 
+def get_f5_model():
+    global _F5_MODEL
+    if _F5_MODEL is None:
+        import torch
+        import torchaudio
+        import soundfile as sf
+
+        def _sf_load(uri, *args, **kwargs):
+            data, sr = sf.read(str(uri), dtype="float32", always_2d=True)
+            return torch.from_numpy(data.T.copy()), sr
+
+        torchaudio.load = _sf_load
+        from f5_tts.api import F5TTS
+        _F5_MODEL = F5TTS(model="F5TTS_v1_Base", device="cpu")
+    return _F5_MODEL
+
+
 async def _edge_tts_save(text: str, out_mp3: str, voice: str = "en-IN-PrabhatNeural", rate: str = "-5%"):
     comm = edge_tts.Communicate(text, voice=voice, rate=rate)
     await comm.save(out_mp3)
@@ -156,23 +181,33 @@ async def _edge_tts_save(text: str, out_mp3: str, voice: str = "en-IN-PrabhatNeu
 
 def synth_scene(scene: dict, idx: int):
     wav_path = os.path.join(AUDIO_DIR, f"seg60_{idx}_{scene['id']}.wav")
-    mp3_path = os.path.join(AUDIO_DIR, f"seg60_{idx}_{scene['id']}.mp3")
+    raw_wav = os.path.join(AUDIO_DIR, f"seg60_{idx}_{scene['id']}_f5raw.wav")
     slot_dur = scene["end_sec"] - scene["start_sec"]
     max_speech_dur = slot_dur - scene["lead_in"] - scene["tail_pad"]
 
-    try:
+    if os.path.exists(REF_VOICE):
+        model = get_f5_model()
+        model.infer(
+            ref_file=REF_VOICE,
+            ref_text=REF_TEXT,
+            gen_text=scene["text"],
+            nfe_step=24,
+            speed=0.96,
+            seed=42,
+            file_wave=raw_wav,
+        )
+        convert_to_wav(raw_wav, wav_path, tempo=1.0)
+        dur = get_audio_duration(wav_path)
+        if dur > max_speech_dur:
+            scale = min(1.08, (dur / max_speech_dur) * 1.01)
+            convert_to_wav(raw_wav, wav_path, tempo=scale)
+            dur = get_audio_duration(wav_path)
+        if os.path.exists(raw_wav):
+            os.remove(raw_wav)
+    else:
+        mp3_path = os.path.join(AUDIO_DIR, f"seg60_{idx}_{scene['id']}.mp3")
         asyncio.run(_edge_tts_save(scene["text"], mp3_path, voice="en-IN-PrabhatNeural", rate="-5%"))
         convert_to_wav(mp3_path, wav_path, tempo=1.0)
-    except Exception as e:
-        print(f"edge-tts fallback to gTTS for {scene['id']}: {e}")
-        tts = gTTS(text=scene["text"], lang="en", tld="co.in", slow=False)
-        tts.save(mp3_path)
-        convert_to_wav(mp3_path, wav_path, tempo=1.0)
-
-    dur = get_audio_duration(wav_path)
-    if dur > max_speech_dur:
-        scale = min(1.06, (dur / max_speech_dur) * 1.01)
-        convert_to_wav(mp3_path, wav_path, tempo=scale)
         dur = get_audio_duration(wav_path)
 
     normalize_wav_rms(wav_path, target_rms=0.062)

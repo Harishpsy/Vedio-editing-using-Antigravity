@@ -1,0 +1,13 @@
+{
+  "name": "Shashmitha",
+  "language": "en-IN",
+  "model": "F5TTS_v1_Base",
+  "ref_file": "shashmitha_ref_10s.wav",
+  "raw_file": "shashmitha_raw.wav",
+  "ref_text": "Hello aspirants, we are having a banking awareness course which is a one-stop solution for the banking awareness as it covers both current and static banking.",
+  "recommended_params": {
+    "nfe_step": 24,
+    "speed": 0.96,
+    "seed": 42
+  }
+}

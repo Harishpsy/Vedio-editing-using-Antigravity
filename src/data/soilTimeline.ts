@@ -29,7 +29,7 @@ export const SOIL_TIMELINE = {
       "endSec": 10.5,
       "startFrame": 0,
       "endFrame": 315,
-      "speechDur": 9.613
+      "speechDur": 6.608
     },
     "scene2": {
       "id": "scene2",
@@ -37,7 +37,7 @@ export const SOIL_TIMELINE = {
       "endSec": 19.5,
       "startFrame": 315,
       "endFrame": 585,
-      "speechDur": 8.279
+      "speechDur": 5.258
     },
     "scene3": {
       "id": "scene3",
@@ -45,7 +45,7 @@ export const SOIL_TIMELINE = {
       "endSec": 29.0,
       "startFrame": 585,
       "endFrame": 870,
-      "speechDur": 8.768
+      "speechDur": 6.102
     },
     "scene4": {
       "id": "scene4",
@@ -53,7 +53,7 @@ export const SOIL_TIMELINE = {
       "endSec": 41.0,
       "startFrame": 870,
       "endFrame": 1230,
-      "speechDur": 10.018,
+      "speechDur": 8.61,
       "splitFrame": 180
     },
     "scene5": {
@@ -62,7 +62,7 @@ export const SOIL_TIMELINE = {
       "endSec": 50.0,
       "startFrame": 1230,
       "endFrame": 1500,
-      "speechDur": 8.255
+      "speechDur": 5.342
     },
     "scene6": {
       "id": "scene6",
@@ -70,15 +70,15 @@ export const SOIL_TIMELINE = {
       "endSec": 60.0,
       "startFrame": 1500,
       "endFrame": 1800,
-      "speechDur": 8.731
+      "speechDur": 7.02
     }
   },
   "subtitles": [
     {
       "startSec": 0.35,
-      "endSec": 4.127,
+      "endSec": 2.946,
       "startFrame": 10,
-      "endFrame": 124,
+      "endFrame": 88,
       "text": "World Soil Day 2026, observed on December 5,",
       "highlights": [
         "World Soil Day 2026",
@@ -86,10 +86,10 @@ export const SOIL_TIMELINE = {
       ]
     },
     {
-      "startSec": 4.127,
-      "endSec": 9.963,
-      "startFrame": 124,
-      "endFrame": 299,
+      "startSec": 2.946,
+      "endSec": 6.958,
+      "startFrame": 88,
+      "endFrame": 209,
       "text": "highlights the theme: Tackle soil compaction, boost food production.",
       "highlights": [
         "soil compaction",
@@ -98,9 +98,9 @@ export const SOIL_TIMELINE = {
     },
     {
       "startSec": 10.8,
-      "endSec": 16.35,
+      "endSec": 14.325,
       "startFrame": 324,
-      "endFrame": 490,
+      "endFrame": 430,
       "text": "Proposed by the International Union of Soil Sciences and FAO,",
       "highlights": [
         "International Union of Soil Sciences",
@@ -108,10 +108,10 @@ export const SOIL_TIMELINE = {
       ]
     },
     {
-      "startSec": 16.35,
-      "endSec": 19.079,
-      "startFrame": 490,
-      "endFrame": 572,
+      "startSec": 14.325,
+      "endSec": 16.058,
+      "startFrame": 430,
+      "endFrame": 482,
       "text": "it was first observed in 2014.",
       "highlights": [
         "2014"
@@ -119,9 +119,9 @@ export const SOIL_TIMELINE = {
     },
     {
       "startSec": 19.8,
-      "endSec": 25.248,
+      "endSec": 23.591,
       "startFrame": 594,
-      "endFrame": 757,
+      "endFrame": 708,
       "text": "The 2026 global celebration features an international conference",
       "highlights": [
         "2026 global celebration",
@@ -129,10 +129,10 @@ export const SOIL_TIMELINE = {
       ]
     },
     {
-      "startSec": 25.248,
-      "endSec": 28.568,
-      "startFrame": 757,
-      "endFrame": 857,
+      "startSec": 23.591,
+      "endSec": 25.902,
+      "startFrame": 708,
+      "endFrame": 777,
       "text": "in Tashkent, Uzbekistan, on December 3.",
       "highlights": [
         "Tashkent, Uzbekistan",
@@ -141,9 +141,9 @@ export const SOIL_TIMELINE = {
     },
     {
       "startSec": 29.35,
-      "endSec": 33.979,
+      "endSec": 33.328,
       "startFrame": 880,
-      "endFrame": 1019,
+      "endFrame": 1000,
       "text": "The King Bhumibol Award goes to the Indian Society of Soil Science,",
       "highlights": [
         "King Bhumibol Award",
@@ -151,10 +151,10 @@ export const SOIL_TIMELINE = {
       ]
     },
     {
-      "startSec": 33.979,
-      "endSec": 39.368,
-      "startFrame": 1019,
-      "endFrame": 1181,
+      "startSec": 33.328,
+      "endSec": 37.96,
+      "startFrame": 1000,
+      "endFrame": 1139,
       "text": "while the Glinka Prize recognizes Professor Lazizakhon Gafurova of Uzbekistan.",
       "highlights": [
         "Glinka Prize",
@@ -164,9 +164,9 @@ export const SOIL_TIMELINE = {
     },
     {
       "startSec": 41.3,
-      "endSec": 45.876,
+      "endSec": 44.262,
       "startFrame": 1239,
-      "endFrame": 1376,
+      "endFrame": 1328,
       "text": "FAO, headquartered in Rome, was established in 1945",
       "highlights": [
         "FAO",
@@ -175,10 +175,10 @@ export const SOIL_TIMELINE = {
       ]
     },
     {
-      "startSec": 45.876,
-      "endSec": 49.555,
-      "startFrame": 1376,
-      "endFrame": 1487,
+      "startSec": 44.262,
+      "endSec": 46.642,
+      "startFrame": 1328,
+      "endFrame": 1399,
       "text": "and is led by Director-General QU Dongyu.",
       "highlights": [
         "QU Dongyu"
@@ -186,9 +186,9 @@ export const SOIL_TIMELINE = {
     },
     {
       "startSec": 50.3,
-      "endSec": 54.447,
+      "endSec": 53.635,
       "startFrame": 1509,
-      "endFrame": 1633,
+      "endFrame": 1609,
       "text": "Healthy soil means healthy food and a sustainable future.",
       "highlights": [
         "Healthy soil",
@@ -197,10 +197,10 @@ export const SOIL_TIMELINE = {
       ]
     },
     {
-      "startSec": 54.447,
-      "endSec": 59.031,
-      "startFrame": 1633,
-      "endFrame": 1771,
+      "startSec": 53.635,
+      "endSec": 57.32,
+      "startFrame": 1609,
+      "endFrame": 1720,
       "text": "Follow CareersCloud for more important current affairs updates!",
       "highlights": [
         "CareersCloud",
