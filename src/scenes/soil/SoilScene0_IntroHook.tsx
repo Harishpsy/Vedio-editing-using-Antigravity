@@ -7,34 +7,52 @@ export const SoilScene0_IntroHook: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  const logoProg = spring({
+  const bgScale = interpolate(frame, [0, 105], [1.2, 1.06], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const auroraShift = interpolate(frame, [0, 105], [-80, 90]);
+
+  const pillProg = spring({
     frame,
     fps,
-    config: { damping: 14, stiffness: 115 },
+    config: { damping: 16, stiffness: 130 },
   });
-  const badgeProg = spring({
+  const lineW = interpolate(frame, [8, 36], [0, 100], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const word1Prog = spring({
     frame: Math.max(0, frame - 12),
     fps,
     config: { damping: 15, stiffness: 120 },
   });
-  const titleProg = spring({
-    frame: Math.max(0, frame - 24),
+  const yearProg = spring({
+    frame: Math.max(0, frame - 22),
     fps,
     config: { damping: 14, stiffness: 110 },
   });
+  const subProg = spring({
+    frame: Math.max(0, frame - 34),
+    fps,
+    config: { damping: 16, stiffness: 120 },
+  });
 
-  const ringRot = interpolate(frame, [0, 105], [0, 90]);
-  const sweepX = interpolate(frame, [16, 70], [-240, 1120], {
+  const sweepX = interpolate(frame, [14, 72], [-280, 1140], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
 
-  // Smooth zoom-dive transition into Scene 1's falling soil
-  const exitZoom = interpolate(frame, [86, 105], [1, 1.24], {
+  // Modern zoom-through + blur transition into Scene 1
+  const exitZoom = interpolate(frame, [85, 105], [1, 1.28], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
-  const exitOpacity = interpolate(frame, [90, 105], [1, 0], {
+  const exitBlur = interpolate(frame, [88, 105], [0, 12], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const exitOpacity = interpolate(frame, [88, 105], [1, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
@@ -42,14 +60,41 @@ export const SoilScene0_IntroHook: React.FC = () => {
   return (
     <AbsoluteFill
       style={{
-        background: `radial-gradient(circle at 50% 38%, #1E5E38 0%, #0F291A 45%, ${SOIL_COLORS.earthDark} 100%)`,
+        backgroundColor: "#0A0D0B",
         transform: `scale(${exitZoom})`,
+        filter: exitBlur > 0.2 ? `blur(${exitBlur}px)` : undefined,
         opacity: exitOpacity,
         overflow: "hidden",
       }}
     >
-      <ParticleField3D mode="ambient" count={32} />
+      {/* Photorealistic Macro Earth Texture (softly graded) */}
+      <AbsoluteFill style={{ transform: `scale(${bgScale})`, opacity: 0.36 }}>
+        <Img
+          src={staticFile("assets/images/soil/macro_soil_roots.jpg")}
+          style={{ width: "100%", height: "100%", objectFit: "cover", filter: "blur(5px)" }}
+        />
+      </AbsoluteFill>
 
+      {/* Modern Dynamic Aurora Mesh Glow */}
+      <AbsoluteFill
+        style={{
+          background: `radial-gradient(circle at ${50 + auroraShift * 0.15}% 28%, rgba(46, 139, 87, 0.42) 0%, transparent 54%), radial-gradient(circle at ${48 - auroraShift * 0.12}% 74%, rgba(214, 173, 67, 0.28) 0%, transparent 52%)`,
+        }}
+      />
+
+      {/* Subtle Modern Editorial Grid Lines */}
+      <AbsoluteFill
+        style={{
+          backgroundImage:
+            "linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px)",
+          backgroundSize: "90px 90px",
+          opacity: 0.55,
+        }}
+      />
+
+      <ParticleField3D mode="ambient" count={24} />
+
+      {/* Center Editorial Composition */}
       <div
         style={{
           position: "absolute",
@@ -61,111 +106,146 @@ export const SoilScene0_IntroHook: React.FC = () => {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          gap: 32,
           textAlign: "center",
         }}
       >
-        {/* Rotating Golden Orbital Rings + CareersCloud Logo */}
+        {/* Frosted Glass Brand Pill */}
         <div
           style={{
             position: "relative",
-            width: 340,
-            height: 340,
+            overflow: "hidden",
             display: "flex",
             alignItems: "center",
-            justifyContent: "center",
-            transform: `scale(${0.78 + logoProg * 0.22})`,
-            opacity: logoProg,
+            gap: 20,
+            padding: "16px 34px",
+            borderRadius: 999,
+            background: "rgba(255, 255, 255, 0.07)",
+            border: "1px solid rgba(255, 255, 255, 0.18)",
+            backdropFilter: "blur(18px)",
+            boxShadow: "0 18px 48px rgba(0, 0, 0, 0.45)",
+            transform: `translateY(${(1 - pillProg) * -26}px) scale(${0.92 + pillProg * 0.08})`,
+            opacity: pillProg,
+            marginBottom: 48,
           }}
         >
           <div
             style={{
               position: "absolute",
-              inset: 0,
-              borderRadius: "50%",
-              border: `2.5px dashed ${SOIL_COLORS.goldLight}`,
-              transform: `rotate(${ringRot}deg)`,
-              opacity: 0.75,
+              top: 0,
+              left: sweepX - 240,
+              width: 110,
+              height: "100%",
+              background:
+                "linear-gradient(90deg, transparent, rgba(255,255,255,0.22), transparent)",
+              transform: "skewX(-22deg)",
             }}
+          />
+          <Img
+            src={staticFile("assets/images/Final Logo Svg white (1).svg")}
+            style={{ width: 140, height: 42, objectFit: "contain" }}
           />
           <div
             style={{
-              position: "absolute",
-              inset: 18,
-              borderRadius: "50%",
-              border: `2px solid rgba(107, 203, 95, 0.55)`,
-              transform: `rotate(${-ringRot * 1.4}deg)`,
+              width: 1.5,
+              height: 28,
+              background: "rgba(255, 255, 255, 0.28)",
             }}
           />
-          <div
+          <span
             style={{
-              width: 268,
-              height: 268,
-              borderRadius: "50%",
-              background: "rgba(18, 12, 8, 0.88)",
-              border: `3px solid ${SOIL_COLORS.gold}`,
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              padding: 28,
-              boxShadow: "0 0 60px rgba(214, 173, 67, 0.42)",
-              overflow: "hidden",
-              position: "relative",
+              fontFamily: SOIL_FONTS.heading,
+              fontSize: 20,
+              fontWeight: 800,
+              letterSpacing: 3.5,
+              color: SOIL_COLORS.goldLight,
             }}
           >
-            <Img
-              src={staticFile("assets/images/Final Logo Svg white (1).svg")}
-              style={{ width: "100%", height: "100%", objectFit: "contain" }}
-            />
-            <div
-              style={{
-                position: "absolute",
-                top: -20,
-                left: sweepX - 380,
-                width: 90,
-                height: 320,
-                background:
-                  "linear-gradient(90deg, transparent, rgba(255,255,255,0.28), transparent)",
-                transform: "rotate(22deg)",
-              }}
-            />
+            CURRENT AFFAIRS
+          </span>
+        </div>
+
+        {/* Hairline Expanding Rule */}
+        <div
+          style={{
+            width: `${lineW * 0.68}%`,
+            height: 2,
+            background: `linear-gradient(90deg, transparent, ${SOIL_COLORS.goldLight}, transparent)`,
+            marginBottom: 34,
+            opacity: 0.75,
+          }}
+        />
+
+        {/* Masked Kinetic Title */}
+        <div style={{ overflow: "hidden", paddingBottom: 8 }}>
+          <div
+            style={{
+              fontFamily: SOIL_FONTS.heading,
+              fontSize: 84,
+              fontWeight: 900,
+              letterSpacing: -1.5,
+              lineHeight: 1.02,
+              color: "#FFFFFF",
+              transform: `translateY(${(1 - word1Prog) * 110}px)`,
+              opacity: word1Prog,
+              textShadow: "0 12px 40px rgba(0,0,0,0.6)",
+            }}
+          >
+            WORLD SOIL DAY
           </div>
         </div>
 
-        {/* Badge */}
-        <div
-          style={{
-            transform: `translateY(${(1 - badgeProg) * 24}px)`,
-            opacity: badgeProg,
-            padding: "10px 30px",
-            borderRadius: 999,
-            background: "rgba(214, 173, 67, 0.18)",
-            border: `1.5px solid ${SOIL_COLORS.goldLight}`,
-            fontFamily: SOIL_FONTS.heading,
-            fontSize: 24,
-            fontWeight: 900,
-            letterSpacing: 3.5,
-            color: SOIL_COLORS.goldLight,
-          }}
-        >
-          CAREERSCLOUD • CURRENT AFFAIRS
+        {/* Massive Gradient Year Numeral */}
+        <div style={{ overflow: "hidden", marginTop: 6 }}>
+          <div
+            style={{
+              fontFamily: SOIL_FONTS.heading,
+              fontSize: 148,
+              fontWeight: 900,
+              letterSpacing: 4,
+              lineHeight: 0.96,
+              background: `linear-gradient(135deg, ${SOIL_COLORS.goldLight} 0%, #FFFFFF 48%, ${SOIL_COLORS.greenSprout} 100%)`,
+              WebkitBackgroundClip: "text",
+              WebkitTextFillColor: "transparent",
+              transform: `translateY(${(1 - yearProg) * 140}px) scale(${0.88 + yearProg * 0.12})`,
+              opacity: yearProg,
+              filter: "drop-shadow(0 14px 32px rgba(0,0,0,0.65))",
+            }}
+          >
+            2026
+          </div>
         </div>
 
-        {/* Hook Title */}
+        {/* Minimal Modern Metadata Tag */}
         <div
           style={{
-            transform: `translateY(${(1 - titleProg) * 36}px) scale(${0.88 + titleProg * 0.12})`,
-            opacity: titleProg,
-            fontFamily: SOIL_FONTS.heading,
-            fontSize: 64,
-            fontWeight: 900,
-            lineHeight: 1.12,
-            color: SOIL_COLORS.cream,
-            textShadow: "0 10px 34px rgba(0,0,0,0.75)",
+            marginTop: 34,
+            display: "flex",
+            alignItems: "center",
+            gap: 16,
+            transform: `translateY(${(1 - subProg) * 24}px)`,
+            opacity: subProg,
           }}
         >
-          WORLD SOIL DAY{" "}
-          <span style={{ color: SOIL_COLORS.greenSprout }}>2026</span>
+          <span
+            style={{
+              width: 10,
+              height: 10,
+              borderRadius: "50%",
+              backgroundColor: SOIL_COLORS.greenSprout,
+              boxShadow: `0 0 14px ${SOIL_COLORS.greenSprout}`,
+            }}
+          />
+          <span
+            style={{
+              fontFamily: SOIL_FONTS.heading,
+              fontSize: 24,
+              fontWeight: 700,
+              letterSpacing: 5,
+              color: "rgba(255, 255, 255, 0.85)",
+            }}
+          >
+            DECEMBER 5 • SPECIAL REPORT
+          </span>
         </div>
       </div>
     </AbsoluteFill>
