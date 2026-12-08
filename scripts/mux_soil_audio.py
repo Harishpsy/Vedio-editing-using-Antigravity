@@ -40,40 +40,46 @@ def main():
     bg = load_wav_float(os.path.join(AUDIO_DIR, "bg_music.wav"))
     sfx_whoosh = load_wav_float(os.path.join(AUDIO_DIR, "sfx_whoosh.wav"))
     sfx_soil = load_wav_float(os.path.join(AUDIO_DIR, "sfx_soil.wav"))
+    sfx_wind = load_wav_float(os.path.join(AUDIO_DIR, "sfx_wind.wav"))
     sfx_pop = load_wav_float(os.path.join(AUDIO_DIR, "sfx_pop.wav"))
     sfx_impact = load_wav_float(os.path.join(AUDIO_DIR, "sfx_impact.wav"))
 
     n = len(voice)
     mix = voice.copy()
     bg_len = min(n, len(bg))
-    mix[:bg_len] += bg[:bg_len] * 0.60
+    mix[:bg_len] += bg[:bg_len] * 0.58
 
-    # Gentle whoosh transitions between scenes
-    for key in ["theme", "overview", "background", "celebration", "fao", "closing"]:
+    # Scene 1: Macro soil particles falling + underground root travel
+    place_sfx(mix, sfx_soil, 4, fps, 0.55)
+    place_sfx(mix, sfx_whoosh, 88, fps, 0.42)
+
+    # Morph transitions between all 6 scenes
+    for key in ["scene2", "scene3", "scene4", "scene5", "scene6"]:
         if key in scenes:
-            place_sfx(mix, sfx_whoosh, max(0, scenes[key]["startFrame"] - 4), fps, 0.48)
+            place_sfx(mix, sfx_whoosh, max(0, scenes[key]["startFrame"] - 4), fps, 0.50)
 
-    # Soft soil movement SFX on intro root reveal & theme split-screen
-    place_sfx(mix, sfx_soil, scenes["intro"]["startFrame"] + 18, fps, 0.50)
-    place_sfx(mix, sfx_soil, scenes["theme"]["startFrame"] + 20, fps, 0.45)
+    # Scene 2: Soil cross-section + info card ticks
+    place_sfx(mix, sfx_soil, scenes["scene2"]["startFrame"] + 6, fps, 0.48)
+    place_sfx(mix, sfx_pop, scenes["scene2"]["startFrame"] + 88, fps, 0.42)
 
-    # Subtle notification chimes for fact reveals
-    for key, offsets in [
-        ("overview", [14, 34, 54]),
-        ("background", [18, 42, 62, 82]),
-        ("celebration", [18, 38, 60]),
-        ("fao", [16, 34, 52]),
-    ]:
-        if key in scenes:
-            base = scenes[key]["startFrame"]
-            for off in offsets:
-                place_sfx(mix, sfx_pop, base + off, fps, 0.45)
+    # Scene 3: Globe zoom + Tashkent pin lock
+    place_sfx(mix, sfx_pop, scenes["scene3"]["startFrame"] + 54, fps, 0.45)
 
-    # Premium impact sounds for both International Award reveals
-    awards_start = scenes["awards"]["startFrame"]
-    split_frame = scenes["awards"].get("splitFrame", 150)
-    place_sfx(mix, sfx_impact, awards_start, fps, 0.65)
-    place_sfx(mix, sfx_impact, awards_start + split_frame, fps, 0.65)
+    # Scene 4: Golden particle explosion (King Bhumibol) & Purple morph (Glinka)
+    s4 = scenes["scene4"]["startFrame"]
+    split4 = scenes["scene4"].get("splitFrame", 135)
+    place_sfx(mix, sfx_impact, s4 + 8, fps, 0.65)
+    place_sfx(mix, sfx_impact, s4 + split4, fps, 0.65)
+
+    # Scene 5: FAO emblem morph & 3 facts
+    s5 = scenes["scene5"]["startFrame"]
+    place_sfx(mix, sfx_pop, s5 + 52, fps, 0.40)
+
+    # Scene 6: Seed drop, sunrise wind, final impact
+    s6 = scenes["scene6"]["startFrame"]
+    place_sfx(mix, sfx_soil, s6 + 38, fps, 0.45)
+    place_sfx(mix, sfx_wind, s6 + 85, fps, 0.50)
+    place_sfx(mix, sfx_impact, s6 + 195, fps, 0.45)
 
     peak = np.max(np.abs(mix))
     if peak > 0.96:
@@ -104,7 +110,7 @@ def main():
         ],
         check=True,
     )
-    print(f"Muxed final World Soil Day 2026 Reel: {final_mp4}")
+    print(f"Muxed final 40s World Soil Day 2026 Reel: {final_mp4}")
 
 
 if __name__ == "__main__":

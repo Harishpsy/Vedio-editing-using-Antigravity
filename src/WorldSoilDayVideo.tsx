@@ -3,14 +3,12 @@ import { AbsoluteFill, interpolate, Sequence, useCurrentFrame, useVideoConfig } 
 import { SOIL_TIMELINE } from "./data/soilTimeline";
 import { SOIL_COLORS } from "./theme/soilPalette";
 import { CareersCloudWatermark, SoilSubtitleLayer } from "./components/SoilComponents";
-import { SoilIntroScene } from "./scenes/soil/SoilIntroScene";
-import { SoilThemeScene } from "./scenes/soil/SoilThemeScene";
-import { SoilOverviewScene } from "./scenes/soil/SoilOverviewScene";
-import { SoilBackgroundScene } from "./scenes/soil/SoilBackgroundScene";
-import { SoilCelebrationScene } from "./scenes/soil/SoilCelebrationScene";
-import { SoilAwardsScene } from "./scenes/soil/SoilAwardsScene";
-import { SoilFaoScene } from "./scenes/soil/SoilFaoScene";
-import { SoilClosingScene } from "./scenes/soil/SoilClosingScene";
+import { SoilScene1_Intro } from "./scenes/soil/SoilScene1_Intro";
+import { SoilScene2_Comparison } from "./scenes/soil/SoilScene2_Comparison";
+import { SoilScene3_Celebration } from "./scenes/soil/SoilScene3_Celebration";
+import { SoilScene4_Awards } from "./scenes/soil/SoilScene4_Awards";
+import { SoilScene5_FAO } from "./scenes/soil/SoilScene5_FAO";
+import { SoilScene6_Closing } from "./scenes/soil/SoilScene6_Closing";
 
 export const WorldSoilDayVideo: React.FC = () => {
   const frame = useCurrentFrame();
@@ -30,59 +28,45 @@ export const WorldSoilDayVideo: React.FC = () => {
       }}
     >
       <Sequence
-        from={scenes.intro.startFrame}
-        durationInFrames={scenes.intro.endFrame - scenes.intro.startFrame}
+        from={scenes.scene1.startFrame}
+        durationInFrames={scenes.scene1.endFrame - scenes.scene1.startFrame}
       >
-        <SoilIntroScene />
+        <SoilScene1_Intro />
       </Sequence>
 
       <Sequence
-        from={scenes.theme.startFrame}
-        durationInFrames={scenes.theme.endFrame - scenes.theme.startFrame}
+        from={scenes.scene2.startFrame}
+        durationInFrames={scenes.scene2.endFrame - scenes.scene2.startFrame}
       >
-        <SoilThemeScene />
+        <SoilScene2_Comparison />
       </Sequence>
 
       <Sequence
-        from={scenes.overview.startFrame}
-        durationInFrames={scenes.overview.endFrame - scenes.overview.startFrame}
+        from={scenes.scene3.startFrame}
+        durationInFrames={scenes.scene3.endFrame - scenes.scene3.startFrame}
       >
-        <SoilOverviewScene />
+        <SoilScene3_Celebration />
       </Sequence>
 
       <Sequence
-        from={scenes.background.startFrame}
-        durationInFrames={scenes.background.endFrame - scenes.background.startFrame}
+        from={scenes.scene4.startFrame}
+        durationInFrames={scenes.scene4.endFrame - scenes.scene4.startFrame}
       >
-        <SoilBackgroundScene />
+        <SoilScene4_Awards />
       </Sequence>
 
       <Sequence
-        from={scenes.celebration.startFrame}
-        durationInFrames={scenes.celebration.endFrame - scenes.celebration.startFrame}
+        from={scenes.scene5.startFrame}
+        durationInFrames={scenes.scene5.endFrame - scenes.scene5.startFrame}
       >
-        <SoilCelebrationScene />
+        <SoilScene5_FAO />
       </Sequence>
 
       <Sequence
-        from={scenes.awards.startFrame}
-        durationInFrames={scenes.awards.endFrame - scenes.awards.startFrame}
+        from={scenes.scene6.startFrame}
+        durationInFrames={scenes.scene6.endFrame - scenes.scene6.startFrame}
       >
-        <SoilAwardsScene />
-      </Sequence>
-
-      <Sequence
-        from={scenes.fao.startFrame}
-        durationInFrames={scenes.fao.endFrame - scenes.fao.startFrame}
-      >
-        <SoilFaoScene />
-      </Sequence>
-
-      <Sequence
-        from={scenes.closing.startFrame}
-        durationInFrames={scenes.closing.endFrame - scenes.closing.startFrame}
-      >
-        <SoilClosingScene />
+        <SoilScene6_Closing />
       </Sequence>
 
       <SoilSubtitleLayer />

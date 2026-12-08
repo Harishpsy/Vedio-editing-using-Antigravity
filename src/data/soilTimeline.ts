@@ -20,304 +20,188 @@ export interface SceneTiming {
 
 export const SOIL_TIMELINE = {
   "fps": 30,
-  "totalFrames": 2539,
-  "totalSeconds": 84.6,
+  "totalFrames": 1800,
+  "totalSeconds": 60.0,
   "scenes": {
-    "intro": {
-      "id": "intro",
+    "scene1": {
+      "id": "scene1",
       "startSec": 0.0,
-      "endSec": 7.771,
+      "endSec": 10.5,
       "startFrame": 0,
-      "endFrame": 233,
-      "speechDur": 7.571
+      "endFrame": 315,
+      "speechDur": 9.613
     },
-    "theme": {
-      "id": "theme",
-      "startSec": 7.631,
-      "endSec": 13.571,
-      "startFrame": 233,
-      "endFrame": 407,
-      "speechDur": 5.253
+    "scene2": {
+      "id": "scene2",
+      "startSec": 10.5,
+      "endSec": 19.5,
+      "startFrame": 315,
+      "endFrame": 585,
+      "speechDur": 8.279
     },
-    "overview": {
-      "id": "overview",
-      "startSec": 13.431,
-      "endSec": 24.185,
-      "startFrame": 407,
-      "endFrame": 726,
-      "speechDur": 10.515
+    "scene3": {
+      "id": "scene3",
+      "startSec": 19.5,
+      "endSec": 29.0,
+      "startFrame": 585,
+      "endFrame": 870,
+      "speechDur": 8.768
     },
-    "background": {
-      "id": "background",
-      "startSec": 24.045,
-      "endSec": 39.006,
-      "startFrame": 726,
-      "endFrame": 1170,
-      "speechDur": 14.721
+    "scene4": {
+      "id": "scene4",
+      "startSec": 29.0,
+      "endSec": 41.0,
+      "startFrame": 870,
+      "endFrame": 1230,
+      "speechDur": 10.018,
+      "splitFrame": 180
     },
-    "celebration": {
-      "id": "celebration",
-      "startSec": 38.866,
-      "endSec": 49.881,
-      "startFrame": 1170,
-      "endFrame": 1496,
-      "speechDur": 10.774
+    "scene5": {
+      "id": "scene5",
+      "startSec": 41.0,
+      "endSec": 50.0,
+      "startFrame": 1230,
+      "endFrame": 1500,
+      "speechDur": 8.255
     },
-    "awards": {
-      "id": "awards",
-      "startSec": 49.741,
-      "endSec": 67.592,
-      "startFrame": 1496,
-      "endFrame": 2028,
-      "splitFrame": 236,
-      "speechDur": 17.512
-    },
-    "fao": {
-      "id": "fao",
-      "startSec": 67.452,
-      "endSec": 77.247,
-      "startFrame": 2028,
-      "endFrame": 2317,
-      "speechDur": 9.555
-    },
-    "closing": {
-      "id": "closing",
-      "startSec": 77.107,
-      "endSec": 84.603,
-      "startFrame": 2317,
-      "endFrame": 2539,
-      "speechDur": 6.906
+    "scene6": {
+      "id": "scene6",
+      "startSec": 50.0,
+      "endSec": 60.0,
+      "startFrame": 1500,
+      "endFrame": 1800,
+      "speechDur": 8.731
     }
   },
   "subtitles": [
     {
-      "startSec": 0.1,
-      "endSec": 3.275,
-      "startFrame": 3,
-      "endFrame": 98,
-      "text": "Healthy soil is the foundation of life!",
+      "startSec": 0.35,
+      "endSec": 4.127,
+      "startFrame": 10,
+      "endFrame": 124,
+      "text": "World Soil Day 2026, observed on December 5,",
       "highlights": [
-        "Healthy soil",
-        "foundation of life"
-      ]
-    },
-    {
-      "startSec": 3.275,
-      "endSec": 7.671,
-      "startFrame": 98,
-      "endFrame": 230,
-      "text": "On December 5, the world observes World Soil Day 2026.",
-      "highlights": [
-        "December 5",
-        "World Soil Day 2026"
-      ]
-    },
-    {
-      "startSec": 7.771,
-      "endSec": 11.34,
-      "startFrame": 233,
-      "endFrame": 340,
-      "text": "This year's theme highlights tackling soil compaction",
-      "highlights": [
-        "soil compaction"
-      ]
-    },
-    {
-      "startSec": 11.34,
-      "endSec": 13.024,
-      "startFrame": 340,
-      "endFrame": 391,
-      "text": "to boost food production.",
-      "highlights": [
-        "boost food production"
-      ]
-    },
-    {
-      "startSec": 13.571,
-      "endSec": 15.924,
-      "startFrame": 407,
-      "endFrame": 478,
-      "text": "Observed annually on December 5,",
-      "highlights": [
+        "World Soil Day 2026",
         "December 5"
       ]
     },
     {
-      "startSec": 15.924,
-      "endSec": 20.924,
-      "startFrame": 478,
-      "endFrame": 628,
-      "text": "World Soil Day promotes soil health and sustainable soil management.",
+      "startSec": 4.127,
+      "endSec": 9.963,
+      "startFrame": 124,
+      "endFrame": 299,
+      "text": "highlights the theme: Tackle soil compaction, boost food production.",
       "highlights": [
-        "soil health",
-        "sustainable soil management"
+        "soil compaction",
+        "boost food production"
       ]
     },
     {
-      "startSec": 20.924,
-      "endSec": 24.085,
-      "startFrame": 628,
-      "endFrame": 723,
-      "text": "The 2026 observance marks its 13th edition.",
-      "highlights": [
-        "2026",
-        "13th edition"
-      ]
-    },
-    {
-      "startSec": 24.185,
-      "endSec": 29.819,
-      "startFrame": 726,
-      "endFrame": 895,
-      "text": "Proposed by the International Union of Soil Sciences with FAO.",
+      "startSec": 10.8,
+      "endSec": 16.35,
+      "startFrame": 324,
+      "endFrame": 490,
+      "text": "Proposed by the International Union of Soil Sciences and FAO,",
       "highlights": [
         "International Union of Soil Sciences",
         "FAO"
       ]
     },
     {
-      "startSec": 29.819,
-      "endSec": 35.817,
-      "startFrame": 895,
-      "endFrame": 1075,
-      "text": "The United Nations officially recognized the day in December 2013,",
-      "highlights": [
-        "United Nations",
-        "December 2013"
-      ]
-    },
-    {
-      "startSec": 35.817,
-      "endSec": 38.906,
-      "startFrame": 1075,
-      "endFrame": 1167,
-      "text": "and it was first observed in 2014.",
+      "startSec": 16.35,
+      "endSec": 19.079,
+      "startFrame": 490,
+      "endFrame": 572,
+      "text": "it was first observed in 2014.",
       "highlights": [
         "2014"
       ]
     },
     {
-      "startSec": 39.006,
-      "endSec": 44.252,
-      "startFrame": 1170,
-      "endFrame": 1328,
-      "text": "2026 global celebration: international conference in Tashkent, Uzbekistan,",
+      "startSec": 19.8,
+      "endSec": 25.248,
+      "startFrame": 594,
+      "endFrame": 757,
+      "text": "The 2026 global celebration features an international conference",
       "highlights": [
-        "Tashkent, Uzbekistan"
+        "2026 global celebration",
+        "international conference"
       ]
     },
     {
-      "startSec": 44.252,
-      "endSec": 47.441,
-      "startFrame": 1328,
-      "endFrame": 1423,
-      "text": "organized by FAO, the Global Soil Partnership",
+      "startSec": 25.248,
+      "endSec": 28.568,
+      "startFrame": 757,
+      "endFrame": 857,
+      "text": "in Tashkent, Uzbekistan, on December 3.",
       "highlights": [
-        "FAO",
-        "Global Soil Partnership"
+        "Tashkent, Uzbekistan",
+        "December 3"
       ]
     },
     {
-      "startSec": 47.441,
-      "endSec": 49.781,
-      "startFrame": 1423,
-      "endFrame": 1493,
-      "text": "and the Government of Uzbekistan.",
+      "startSec": 29.35,
+      "endSec": 33.979,
+      "startFrame": 880,
+      "endFrame": 1019,
+      "text": "The King Bhumibol Award goes to the Indian Society of Soil Science,",
       "highlights": [
-        "Government of Uzbekistan"
+        "King Bhumibol Award",
+        "Indian Society of Soil Science"
       ]
     },
     {
-      "startSec": 49.881,
-      "endSec": 52.763,
-      "startFrame": 1496,
-      "endFrame": 1583,
-      "text": "9th King Bhumibol World Soil Day Award:",
+      "startSec": 33.979,
+      "endSec": 39.368,
+      "startFrame": 1019,
+      "endFrame": 1181,
+      "text": "while the Glinka Prize recognizes Professor Lazizakhon Gafurova of Uzbekistan.",
       "highlights": [
-        "King Bhumibol World Soil Day Award"
-      ]
-    },
-    {
-      "startSec": 52.763,
-      "endSec": 57.642,
-      "startFrame": 1583,
-      "endFrame": 1729,
-      "text": "Indian Society of Soil Science \u2014 Healthy Soils for Healthy Cities.",
-      "highlights": [
-        "Indian Society of Soil Science",
-        "Healthy Soils for Healthy Cities"
-      ]
-    },
-    {
-      "startSec": 57.742,
-      "endSec": 59.884,
-      "startFrame": 1732,
-      "endFrame": 1797,
-      "text": "11th Glinka World Soil Prize:",
-      "highlights": [
-        "Glinka World Soil Prize"
-      ]
-    },
-    {
-      "startSec": 59.884,
-      "endSec": 63.799,
-      "startFrame": 1797,
-      "endFrame": 1914,
-      "text": "Professor Lazizakhon Akramovna Gafurova of Uzbekistan",
-      "highlights": [
-        "Lazizakhon Akramovna Gafurova",
+        "Glinka Prize",
+        "Lazizakhon Gafurova",
         "Uzbekistan"
       ]
     },
     {
-      "startSec": 63.799,
-      "endSec": 67.492,
-      "startFrame": 1914,
-      "endFrame": 2025,
-      "text": "for soil research and sustainable soil management.",
+      "startSec": 41.3,
+      "endSec": 45.876,
+      "startFrame": 1239,
+      "endFrame": 1376,
+      "text": "FAO, headquartered in Rome, was established in 1945",
       "highlights": [
-        "soil research",
-        "sustainable soil management"
+        "FAO",
+        "Rome",
+        "1945"
       ]
     },
     {
-      "startSec": 67.592,
-      "endSec": 72.817,
-      "startFrame": 2028,
-      "endFrame": 2185,
-      "text": "The Food and Agriculture Organization is headquartered in Rome, Italy.",
+      "startSec": 45.876,
+      "endSec": 49.555,
+      "startFrame": 1376,
+      "endFrame": 1487,
+      "text": "and is led by Director-General QU Dongyu.",
       "highlights": [
-        "Rome, Italy"
-      ]
-    },
-    {
-      "startSec": 72.817,
-      "endSec": 77.147,
-      "startFrame": 2185,
-      "endFrame": 2314,
-      "text": "Established in 1945, headed by Director-General QU Dongyu.",
-      "highlights": [
-        "1945",
         "QU Dongyu"
       ]
     },
     {
-      "startSec": 77.247,
-      "endSec": 80.303,
-      "startFrame": 2317,
-      "endFrame": 2409,
-      "text": "Protect our soil today for a sustainable tomorrow.",
+      "startSec": 50.3,
+      "endSec": 54.447,
+      "startFrame": 1509,
+      "endFrame": 1633,
+      "text": "Healthy soil means healthy food and a sustainable future.",
       "highlights": [
-        "soil today",
-        "sustainable tomorrow"
+        "Healthy soil",
+        "healthy food",
+        "sustainable future"
       ]
     },
     {
-      "startSec": 80.303,
-      "endSec": 84.153,
-      "startFrame": 2409,
-      "endFrame": 2525,
-      "text": "Follow CareersCloud for more important current affairs updates.",
+      "startSec": 54.447,
+      "endSec": 59.031,
+      "startFrame": 1633,
+      "endFrame": 1771,
+      "text": "Follow CareersCloud for more important current affairs updates!",
       "highlights": [
         "CareersCloud",
         "current affairs"
