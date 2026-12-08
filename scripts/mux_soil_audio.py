@@ -47,7 +47,11 @@ def main():
     n = len(voice)
     mix = voice.copy()
     bg_len = min(n, len(bg))
-    mix[:bg_len] += bg[:bg_len] * 0.58
+    # Gradually lower background music over the final 5 seconds for a smooth finish
+    bg_env = np.ones(bg_len, dtype=np.float64) * 0.58
+    duck_samples = min(bg_len, int(5.0 * 44100))
+    bg_env[-duck_samples:] = np.linspace(0.58, 0.0, duck_samples) ** 1.5
+    mix[:bg_len] += bg[:bg_len] * bg_env
 
     # Scene 1: Macro soil particles falling + underground root travel
     place_sfx(mix, sfx_soil, 4, fps, 0.55)

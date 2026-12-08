@@ -3,6 +3,7 @@ import { AbsoluteFill, interpolate, Sequence, useCurrentFrame, useVideoConfig } 
 import { SOIL_TIMELINE } from "./data/soilTimeline";
 import { SOIL_COLORS } from "./theme/soilPalette";
 import { CareersCloudWatermark, SoilSubtitleLayer } from "./components/SoilComponents";
+import { SoilScene0_IntroHook } from "./scenes/soil/SoilScene0_IntroHook";
 import { SoilScene1_Intro } from "./scenes/soil/SoilScene1_Intro";
 import { SoilScene2_Comparison } from "./scenes/soil/SoilScene2_Comparison";
 import { SoilScene3_Celebration } from "./scenes/soil/SoilScene3_Celebration";
@@ -27,6 +28,13 @@ export const WorldSoilDayVideo: React.FC = () => {
         textRendering: "geometricPrecision",
       }}
     >
+      <Sequence
+        from={scenes.intro.startFrame}
+        durationInFrames={scenes.intro.endFrame - scenes.intro.startFrame}
+      >
+        <SoilScene0_IntroHook />
+      </Sequence>
+
       <Sequence
         from={scenes.scene1.startFrame}
         durationInFrames={scenes.scene1.endFrame - scenes.scene1.startFrame}

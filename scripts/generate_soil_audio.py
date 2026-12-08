@@ -29,14 +29,28 @@ _F5_MODEL = None
 
 FPS = 30
 SR = 44100
-TOTAL_SECONDS = 60.0
-TOTAL_FRAMES = int(TOTAL_SECONDS * FPS)  # 1800 frames
+TOTAL_SECONDS = 65.0
+TOTAL_FRAMES = int(TOTAL_SECONDS * FPS)  # 1950 frames
 
 SCENES = [
     {
-        "id": "scene1",
+        "id": "intro",
+        "wav_file": "seg60_intro_hook.wav",
         "start_sec": 0.0,
-        "end_sec": 10.5,
+        "end_sec": 3.5,
+        "lead_in": 0.15,
+        "tail_pad": 0.15,
+        "text": "CareersCloud Current Affairs presents: World Soil Day 2026!",
+        "cues": [
+            ("CareersCloud Current Affairs presents:", ["CareersCloud", "Current Affairs"]),
+            ("World Soil Day 2026!", ["World Soil Day 2026"]),
+        ],
+    },
+    {
+        "id": "scene1",
+        "wav_file": "seg60_0_scene1.wav",
+        "start_sec": 3.5,
+        "end_sec": 14.0,
         "lead_in": 0.35,
         "tail_pad": 0.45,
         "text": "World Soil Day 2026, observed on December 5, highlights the theme: Tackle soil compaction, boost food production.",
@@ -47,8 +61,9 @@ SCENES = [
     },
     {
         "id": "scene2",
-        "start_sec": 10.5,
-        "end_sec": 19.5,
+        "wav_file": "seg60_1_scene2.wav",
+        "start_sec": 14.0,
+        "end_sec": 23.0,
         "lead_in": 0.30,
         "tail_pad": 0.40,
         "text": "Proposed by the International Union of Soil Sciences and FAO, it was first observed in 2014.",
@@ -59,8 +74,9 @@ SCENES = [
     },
     {
         "id": "scene3",
-        "start_sec": 19.5,
-        "end_sec": 29.0,
+        "wav_file": "seg60_2_scene3.wav",
+        "start_sec": 23.0,
+        "end_sec": 32.5,
         "lead_in": 0.30,
         "tail_pad": 0.40,
         "text": "The 2026 global celebration features an international conference in Tashkent, Uzbekistan, on December 3.",
@@ -71,8 +87,9 @@ SCENES = [
     },
     {
         "id": "scene4",
-        "start_sec": 29.0,
-        "end_sec": 41.0,
+        "wav_file": "seg60_3_scene4.wav",
+        "start_sec": 32.5,
+        "end_sec": 44.5,
         "lead_in": 0.35,
         "tail_pad": 0.45,
         "split_sec": 6.0,
@@ -84,8 +101,9 @@ SCENES = [
     },
     {
         "id": "scene5",
-        "start_sec": 41.0,
-        "end_sec": 50.0,
+        "wav_file": "seg60_4_scene5.wav",
+        "start_sec": 44.5,
+        "end_sec": 53.5,
         "lead_in": 0.30,
         "tail_pad": 0.40,
         "text": "FAO, headquartered in Rome, was established in 1945 and is led by Director-General QU Dongyu.",
@@ -96,10 +114,11 @@ SCENES = [
     },
     {
         "id": "scene6",
-        "start_sec": 50.0,
-        "end_sec": 60.0,
+        "wav_file": "seg60_5_scene6.wav",
+        "start_sec": 53.5,
+        "end_sec": 65.0,
         "lead_in": 0.30,
-        "tail_pad": 1.00,
+        "tail_pad": 2.50,
         "text": "Healthy soil means healthy food and a sustainable future. Follow CareersCloud for more important current affairs updates!",
         "cues": [
             ("Healthy soil means healthy food and a sustainable future.", ["Healthy soil", "healthy food", "sustainable future"]),
@@ -180,7 +199,10 @@ async def _edge_tts_save(text: str, out_mp3: str, voice: str = "en-IN-PrabhatNeu
 
 
 def synth_scene(scene: dict, idx: int):
-    wav_path = os.path.join(AUDIO_DIR, f"seg60_{idx}_{scene['id']}.wav")
+    wav_path = os.path.join(AUDIO_DIR, scene.get("wav_file", f"seg60_{idx}_{scene['id']}.wav"))
+    if os.path.exists(wav_path):
+        normalize_wav_rms(wav_path, target_rms=0.062)
+        return wav_path, get_audio_duration(wav_path)
     raw_wav = os.path.join(AUDIO_DIR, f"seg60_{idx}_{scene['id']}_f5raw.wav")
     slot_dur = scene["end_sec"] - scene["start_sec"]
     max_speech_dur = slot_dur - scene["lead_in"] - scene["tail_pad"]
@@ -269,7 +291,7 @@ def generate_bg_music(total_sec: float, out_wav: str):
     mix = (pad * 0.55 + arp + pulse) * (1.0 + swell)
 
     fade_in = np.minimum(1.0, t / 1.0)
-    fade_out = np.minimum(1.0, np.maximum(0.0, (total_sec - t) / 1.8))
+    fade_out = np.minimum(1.0, np.maximum(0.0, (total_sec - t) / 3.8)) ** 1.5
     mix = mix * fade_in * fade_out
 
     peak = np.max(np.abs(mix)) or 1.0
@@ -309,7 +331,13 @@ def main():
         speech_start_sec = scene["start_sec"] + scene["lead_in"]
         start_sample = int(round(speech_start_sec * SR))
         end_sample = min(total_samples, start_sample + len(pcm))
-        full_voice[start_sample:end_sample] = pcm[: end_sample - start_sample]
+        seg_len = end_sample - start_sample
+        seg_pcm = pcm[:seg_len].astype(np.float64)
+        # Smoothly fade out the tail of the final voiceover for a polished finish
+        if idx == len(SCENES) - 1 and seg_len > int(0.8 * SR):
+            fade_n = int(0.8 * SR)
+            seg_pcm[-fade_n:] *= np.linspace(1.0, 0.0, fade_n) ** 1.4
+        full_voice[start_sample:end_sample] = np.int16(np.clip(seg_pcm, -32768, 32767))
 
         cues = scene["cues"]
         total_chars = sum(len(c[0]) for c in cues)

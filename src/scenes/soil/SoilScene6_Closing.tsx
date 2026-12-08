@@ -7,7 +7,7 @@ export const SoilScene6_Closing: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  // 300 frames total (10.0s): Seed fall -> rapid growth -> sunrise farmland -> CareersCloud
+  // 345 frames total (11.5s): Seed fall -> rapid growth -> sunrise farmland -> CareersCloud
   const seedY = interpolate(frame, [0, 38], [420, 1220], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
@@ -27,16 +27,16 @@ export const SoilScene6_Closing: React.FC = () => {
     extrapolateRight: "clamp",
   });
 
-  // 80-300: Vast green agricultural landscape + golden sunrise + distant farmer
+  // 80-345: Vast green agricultural landscape + golden sunrise + distant farmer
   const landscapeOpacity = interpolate(frame, [80, 118], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
-  const landscapeScale = interpolate(frame, [80, 300], [1.10, 1.0], {
+  const landscapeScale = interpolate(frame, [80, 345], [1.10, 1.0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
-  const sunRiseY = interpolate(frame, [80, 280], [1160, 960], {
+  const sunRiseY = interpolate(frame, [80, 320], [1160, 950], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
@@ -51,15 +51,19 @@ export const SoilScene6_Closing: React.FC = () => {
     extrapolateRight: "clamp",
   });
 
-  // 206-300: Final Brand Reveal (CAREERSCLOUD / Stay Updated. Stay Ahead.)
+  // 206-345: Final Brand Reveal (CAREERSCLOUD / Stay Updated. Stay Ahead.)
   const brandProg = spring({
     frame: Math.max(0, frame - 206),
     fps,
     config: { damping: 14, stiffness: 110 },
   });
+  const endFade = interpolate(frame, [324, 345], [1, 0.08], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
 
   return (
-    <AbsoluteFill style={{ backgroundColor: SOIL_COLORS.earthDark, overflow: "hidden" }}>
+    <AbsoluteFill style={{ backgroundColor: SOIL_COLORS.earthDark, opacity: endFade, overflow: "hidden" }}>
       {/* Vast Green Agricultural Sunrise Landscape with Distant Farmer */}
       <AbsoluteFill
         style={{
