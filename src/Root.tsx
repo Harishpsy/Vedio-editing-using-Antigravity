@@ -2,13 +2,26 @@ import React from "react";
 import { Composition, Folder, Still } from "remotion";
 import { MainVideo } from "./MainVideo";
 import { WorldSoilDayVideo } from "./WorldSoilDayVideo";
+import { DefenceVideo } from "./DefenceVideo";
 import { Thumbnail } from "./Thumbnail";
 import { TIMELINE } from "./data/timeline";
 import { SOIL_TIMELINE } from "./data/soilTimeline";
+import { DEFENCE_TIMELINE } from "./data/defenceTimeline";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="DRDO-SRIJAN-2026">
+        <Composition
+          id="DRDOSrijanReel"
+          component={DefenceVideo}
+          durationInFrames={DEFENCE_TIMELINE.totalFrames}
+          fps={DEFENCE_TIMELINE.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
       <Folder name="World-Soil-Day-2026">
         <Composition
           id="WorldSoilDayReel"
