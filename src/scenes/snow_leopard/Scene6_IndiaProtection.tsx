@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import {
   CountUpNumber,
   DocumentaryBadge,
@@ -132,40 +132,45 @@ export const Scene6_IndiaProtection: React.FC = () => {
             gap: 22,
           }}
         >
-          {/* Stylized India Outline highlighting North */}
-          <div style={{ width: 250, flexShrink: 0, opacity: mapEnter }}>
-            <svg viewBox="0 0 220 260" style={{ width: "100%", height: "auto" }}>
-              {/* Simplified India Silhouette */}
-              <path
-                d="M95 14 L125 22 L134 45 L148 64 L176 74 L196 92 L182 115 L154 114 L144 138 L125 178 L108 242 L90 215 L72 162 L44 134 L48 104 L68 88 L74 52 Z"
-                fill="rgba(56, 189, 248, 0.14)"
-                stroke={SNOW_COLORS.iceCyan}
-                strokeWidth="3"
-              />
-              {/* Highlighted Northern Himalayan Belt */}
-              <path
-                d="M95 14 L125 22 L134 45 L142 66 L108 78 L80 60 Z"
-                fill="rgba(252, 211, 77, 0.42)"
-                stroke={SNOW_COLORS.goldLight}
-                strokeWidth="2.5"
-              />
+          {/* Real India Map highlighting Himalayan States */}
+          <div
+            style={{
+              position: "relative",
+              width: 260,
+              aspectRatio: "1486 / 1734",
+              flexShrink: 0,
+              opacity: mapEnter,
+            }}
+          >
+            <Img
+              src={staticFile("assets/images/snow_leopard/india_real_map.svg")}
+              alt="India Map"
+              style={{
+                width: "100%",
+                height: "100%",
+                objectFit: "contain",
+                filter: "drop-shadow(0 6px 18px rgba(56, 189, 248, 0.25))",
+              }}
+            />
+            <svg
+              viewBox="0 0 1486 1734"
+              style={{
+                position: "absolute",
+                inset: 0,
+                width: "100%",
+                height: "100%",
+                pointerEvents: "none",
+              }}
+            >
               {/* Ladakh Pin */}
-              <circle cx="105" cy="34" r="7" fill={SNOW_COLORS.goldLight} />
-              {/* Himachal Pin */}
-              <circle cx="104" cy="56" r="6" fill={SNOW_COLORS.emeraldLight} />
+              <circle cx="520" cy="250" r="64" fill="rgba(252, 211, 77, 0.25)" />
+              <circle cx="520" cy="250" r="28" fill={SNOW_COLORS.goldLight} stroke="#08121E" strokeWidth="8" />
+              {/* Himachal Pradesh Pin */}
+              <circle cx="515" cy="395" r="52" fill="rgba(110, 231, 183, 0.25)" />
+              <circle cx="515" cy="395" r="24" fill={SNOW_COLORS.emeraldLight} stroke="#08121E" strokeWidth="7" />
               {/* Uttarakhand Pin */}
-              <circle cx="122" cy="64" r="6" fill={SNOW_COLORS.iceCyan} />
-              <text
-                x="110"
-                y="148"
-                textAnchor="middle"
-                fill={SNOW_COLORS.snowSoft}
-                fontFamily={SNOW_FONTS.heading}
-                fontSize="20"
-                fontWeight="800"
-              >
-                INDIA
-              </text>
+              <circle cx="595" cy="485" r="52" fill="rgba(125, 211, 252, 0.25)" />
+              <circle cx="595" cy="485" r="24" fill={SNOW_COLORS.iceCyan} stroke="#08121E" strokeWidth="7" />
             </svg>
           </div>
 
