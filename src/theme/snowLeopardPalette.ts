@@ -41,7 +41,7 @@ export const SNOW_FONTS = {
 
 export const SNOW_SAFE = {
   top: 124,
-  bottom: 265,
+  bottom: 455,
   left: 48,
   right: 48,
 } as const;

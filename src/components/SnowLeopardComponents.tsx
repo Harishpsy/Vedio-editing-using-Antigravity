@@ -369,7 +369,7 @@ export const SnowSubtitleLayer: React.FC = () => {
     <div
       style={{
         position: "absolute",
-        bottom: 58,
+        bottom: 290,
         left: 44,
         right: 44,
         display: "flex",
@@ -383,7 +383,7 @@ export const SnowSubtitleLayer: React.FC = () => {
           border: `1.5px solid ${SNOW_COLORS.borderFrost}`,
           borderRadius: 18,
           padding: "16px 26px",
-          maxWidth: 960,
+          maxWidth: 820,
           textAlign: "center",
           boxShadow: "0 10px 28px rgba(0, 0, 0, 0.6)",
         }}
