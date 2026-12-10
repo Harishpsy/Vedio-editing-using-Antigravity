@@ -3,14 +3,26 @@ import { Composition, Folder, Still } from "remotion";
 import { MainVideo } from "./MainVideo";
 import { WorldSoilDayVideo } from "./WorldSoilDayVideo";
 import { DefenceVideo } from "./DefenceVideo";
+import { SnowLeopardVideo } from "./SnowLeopardVideo";
 import { Thumbnail } from "./Thumbnail";
 import { TIMELINE } from "./data/timeline";
 import { SOIL_TIMELINE } from "./data/soilTimeline";
 import { DEFENCE_TIMELINE } from "./data/defenceTimeline";
+import { SNOW_LEOPARD_TIMELINE } from "./data/snowLeopardTimeline";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Snow-Leopard-IUCN-2026">
+        <Composition
+          id="SnowLeopardReel"
+          component={SnowLeopardVideo}
+          durationInFrames={SNOW_LEOPARD_TIMELINE.totalFrames}
+          fps={SNOW_LEOPARD_TIMELINE.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
       <Folder name="DRDO-SRIJAN-2026">
         <Composition
           id="DRDOSrijanReel"
