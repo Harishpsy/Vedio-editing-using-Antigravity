@@ -1,6 +1,9 @@
 import React, { createContext, useContext } from "react";
 import { Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { BRAND_COLORS, ThemeColors } from "../theme/dynamicPalette";
+import { BrandLogo, BrandWatermark, BRAND_LOGO_PATHS } from "./BrandLogo";
+
+export { BrandLogo, BrandWatermark, BRAND_LOGO_PATHS };
 
 const ThemeContext = createContext<ThemeColors>(BRAND_COLORS);
 
@@ -209,11 +212,6 @@ export const ApexAcademyLogo: React.FC<{
   size?: number;
   variant?: "dark" | "light";
 }> = ({ size = 140, variant = "dark" }) => {
-  const logoSrc =
-    variant === "dark"
-      ? staticFile("assets/images/Final Logo Svg white (1).svg")
-      : staticFile("assets/images/official_logo.svg");
-
   return (
     <div
       style={{
@@ -231,15 +229,11 @@ export const ApexAcademyLogo: React.FC<{
           justifyContent: "center",
         }}
       >
-        <Img
-          src={logoSrc}
-          alt="CareersCloud Official Logo"
-          style={{
-            width: "100%",
-            height: "100%",
-            objectFit: "contain",
-            filter: "drop-shadow(0 8px 22px rgba(0, 0, 0, 0.55))",
-          }}
+        <BrandLogo
+          variant={variant}
+          width="100%"
+          height="100%"
+          style={{ filter: "drop-shadow(0 8px 22px rgba(0, 0, 0, 0.55))" }}
         />
       </div>
     </div>

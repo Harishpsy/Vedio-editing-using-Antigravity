@@ -11,6 +11,7 @@ import {
 } from "remotion";
 import { DEFENCE_COLORS, DEFENCE_FONTS, DEFENCE_SAFE } from "../theme/defencePalette";
 import { DEFENCE_TIMELINE } from "../data/defenceTimeline";
+import { BrandLogo } from "./BrandLogo";
 
 export const GoldDivider: React.FC<{
   width?: number | string;
@@ -520,15 +521,10 @@ export const DefenceWatermark: React.FC = () => {
       }}
     >
       <div style={{ display: "flex", alignItems: "center" }}>
-        <Img
-          src={staticFile("assets/images/Final Logo Svg white (1).svg")}
-          alt="CareersCloud"
-          style={{
-            height: 78,
-            width: "auto",
-            objectFit: "contain",
-            filter: "drop-shadow(0 6px 18px rgba(0, 0, 0, 0.80))",
-          }}
+        <BrandLogo
+          variant="dark"
+          height={78}
+          style={{ filter: "drop-shadow(0 6px 18px rgba(0, 0, 0, 0.80))" }}
         />
       </div>
       <div

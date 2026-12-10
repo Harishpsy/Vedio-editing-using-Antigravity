@@ -12,6 +12,7 @@ import {
 } from "remotion";
 import { SNOW_COLORS, SNOW_FONTS, SNOW_SAFE } from "../theme/snowLeopardPalette";
 import { SNOW_LEOPARD_TIMELINE } from "../data/snowLeopardTimeline";
+import { BrandWatermark } from "./BrandLogo";
 
 export const GoldIceDivider: React.FC<{
   width?: number | string;
@@ -273,66 +274,30 @@ export const GlassStatCard: React.FC<{
 
 export const CurrentAffairsWatermark: React.FC = () => {
   return (
-    <div
-      style={{
-        position: "absolute",
-        top: 52,
-        left: SNOW_SAFE.left,
-        right: SNOW_SAFE.right,
-        display: "flex",
-        justifyContent: "space-between",
-        alignItems: "center",
-        zIndex: 45,
+    <BrandWatermark
+      variant="dark"
+      logoHeight={92}
+      position="top"
+      logoAlign="right"
+      offsetY={32}
+      left={SNOW_SAFE.left}
+      right={SNOW_SAFE.right}
+      badgeText="CURRENT AFFAIRS 2026"
+      shadow={true}
+      opacity={1}
+      zIndex={45}
+      badgeStyle={{
+        fontFamily: SNOW_FONTS.heading,
+        fontSize: 18,
+        fontWeight: 800,
+        color: SNOW_COLORS.goldLight,
+        letterSpacing: 1.4,
+        backgroundColor: "rgba(8, 18, 30, 0.75)",
+        border: `1.5px solid ${SNOW_COLORS.borderGold}`,
+        borderRadius: 999,
+        padding: "8px 18px",
       }}
-    >
-      <div
-        style={{
-          display: "inline-flex",
-          alignItems: "center",
-          gap: 10,
-          padding: "8px 18px",
-          borderRadius: 999,
-          backgroundColor: "rgba(8, 18, 30, 0.72)",
-          border: `1px solid ${SNOW_COLORS.borderFrost}`,
-        }}
-      >
-        <div
-          style={{
-            width: 9,
-            height: 9,
-            borderRadius: "50%",
-            backgroundColor: SNOW_COLORS.goldLight,
-          }}
-        />
-        <span
-          style={{
-            fontFamily: SNOW_FONTS.heading,
-            fontSize: 20,
-            fontWeight: 700,
-            letterSpacing: 1.5,
-            color: SNOW_COLORS.snowSoft,
-          }}
-        >
-          CAREERSCLOUD • CURRENT AFFAIRS
-        </span>
-      </div>
-
-      <div
-        style={{
-          padding: "8px 16px",
-          borderRadius: 999,
-          backgroundColor: "rgba(8, 18, 30, 0.72)",
-          border: `1px solid ${SNOW_COLORS.borderGold}`,
-          fontFamily: SNOW_FONTS.heading,
-          fontSize: 19,
-          fontWeight: 800,
-          letterSpacing: 1.4,
-          color: SNOW_COLORS.goldLight,
-        }}
-      >
-        IUCN REPORT
-      </div>
-    </div>
+    />
   );
 };
 

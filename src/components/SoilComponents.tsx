@@ -11,6 +11,7 @@ import {
 } from "remotion";
 import { SOIL_COLORS, SOIL_FONTS, SOIL_SAFE } from "../theme/soilPalette";
 import { SOIL_TIMELINE } from "../data/soilTimeline";
+import { BrandWatermark } from "./BrandLogo";
 
 export const SoilGoldDivider: React.FC<{
   width?: number | string;
@@ -206,38 +207,25 @@ export const SoilTopBar: React.FC<{
 
 export const CareersCloudWatermark: React.FC = () => {
   return (
-    <div
-      style={{
-        position: "absolute",
-        bottom: 138,
-        left: SOIL_SAFE.left,
-        right: SOIL_SAFE.right,
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "space-between",
-        zIndex: 32,
-        opacity: 0.9,
+    <BrandWatermark
+      variant="dark"
+      logoHeight={34}
+      position="bottom"
+      offsetY={138}
+      left={SOIL_SAFE.left}
+      right={SOIL_SAFE.right}
+      badgeText="CURRENT AFFAIRS 2026"
+      shadow={false}
+      opacity={0.9}
+      zIndex={32}
+      badgeStyle={{
+        fontFamily: SOIL_FONTS.heading,
+        fontSize: 17,
+        fontWeight: 700,
+        color: SOIL_COLORS.goldLight,
+        letterSpacing: 1.2,
       }}
-    >
-      <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-        <Img
-          src={staticFile("assets/images/Final Logo Svg white (1).svg")}
-          alt="CareersCloud"
-          style={{ height: 34, objectFit: "contain" }}
-        />
-      </div>
-      <span
-        style={{
-          fontFamily: SOIL_FONTS.heading,
-          fontSize: 17,
-          fontWeight: 700,
-          color: SOIL_COLORS.goldLight,
-          letterSpacing: 1.2,
-        }}
-      >
-        CURRENT AFFAIRS 2026
-      </span>
-    </div>
+    />
   );
 };
 
