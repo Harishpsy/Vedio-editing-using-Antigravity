@@ -164,11 +164,11 @@ export const Scene01Intro: React.FC = () => {
 
       <AbsoluteFill
         style={{
-          padding: "130px 56px 220px",
+          padding: "150px 56px 260px",
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
-          justifyContent: "center",
+          justifyContent: "flex-start",
           gap: 36,
           textAlign: "center",
         }}
@@ -276,10 +276,10 @@ export const Scene02Funding: React.FC = () => {
 
       <AbsoluteFill
         style={{
-          padding: "125px 52px 210px",
+          padding: "150px 52px 260px",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "center",
+          justifyContent: "flex-start",
           gap: 34,
         }}
       >
@@ -412,10 +412,10 @@ export const Scene03Schemes: React.FC = () => {
     <AbsoluteFill style={{ backgroundColor: NE_COLORS.navy }}>
       <AbsoluteFill
         style={{
-          padding: "120px 48px 200px",
+          padding: "150px 48px 260px",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "center",
+          justifyContent: "flex-start",
           gap: 32,
         }}
       >
@@ -522,10 +522,10 @@ export const Scene04Existing: React.FC = () => {
 
       <AbsoluteFill
         style={{
-          padding: "120px 50px 210px",
+          padding: "150px 50px 260px",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "center",
+          justifyContent: "flex-start",
           gap: 32,
         }}
       >
@@ -582,10 +582,10 @@ export const Scene05StatesSectors: React.FC = () => {
 
       <AbsoluteFill
         style={{
-          padding: "115px 46px 205px",
+          padding: "150px 46px 260px",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "center",
+          justifyContent: "flex-start",
           gap: 24,
           alignItems: "center",
         }}
@@ -705,11 +705,11 @@ export const Scene06Leadership: React.FC = () => {
 
       <AbsoluteFill
         style={{
-          padding: "100px 44px 360px",
+          padding: "150px 44px 360px",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "center",
-          gap: 28,
+          justifyContent: "flex-start",
+          gap: 32,
         }}
       >
         {/* Top Headline */}
