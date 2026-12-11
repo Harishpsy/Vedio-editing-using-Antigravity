@@ -3,6 +3,7 @@ import { AbsoluteFill, staticFile } from "remotion";
 import {
   AnimatedBackdrop,
   BRAND,
+  BrandLogo,
   SwedishFlagSVG,
   SwedenEmblemSVG,
   ThemeProvider,
@@ -183,15 +184,11 @@ export const Thumbnail: React.FC<{
             justifyContent: "center",
           }}
         >
-          <img
-            src={staticFile("assets/images/Final Logo Svg white (1).svg")}
-            alt="CareersCloud Official Logo"
-            style={{
-              width: "100%",
-              height: "100%",
-              objectFit: "contain",
-              filter: "drop-shadow(0 8px 22px rgba(0, 0, 0, 0.55))",
-            }}
+          <BrandLogo
+            variant="dark"
+            width="100%"
+            height="100%"
+            style={{ filter: "drop-shadow(0 8px 22px rgba(0, 0, 0, 0.55))" }}
           />
         </div>
       </div>
