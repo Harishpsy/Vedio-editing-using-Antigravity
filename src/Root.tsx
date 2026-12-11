@@ -6,6 +6,7 @@ import { DefenceVideo } from "./DefenceVideo";
 import { AiibClimateVideo } from "./AiibClimateVideo";
 import { IssfEshaSinghVideo } from "./IssfEshaSinghVideo";
 import { SnowLeopardVideo } from "./SnowLeopardVideo";
+import { NorthEastDevVideo } from "./NorthEastDevVideo";
 import { Thumbnail } from "./Thumbnail";
 import { TIMELINE } from "./data/timeline";
 import { SOIL_TIMELINE } from "./data/soilTimeline";
@@ -13,10 +14,22 @@ import { DEFENCE_TIMELINE } from "./data/defenceTimeline";
 import { AIIB_TIMELINE } from "./data/aiibTimeline";
 import { ISSF_TIMELINE } from "./data/issfTimeline";
 import { SNOW_LEOPARD_TIMELINE } from "./data/snowLeopardTimeline";
+import { NE_TIMELINE } from "./data/northeastTimeline";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="NorthEast-Dev-2026">
+        <Composition
+          id="NorthEastDevShorts"
+          component={NorthEastDevVideo}
+          durationInFrames={NE_TIMELINE.totalFrames}
+          fps={NE_TIMELINE.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
       <Folder name="ISSF-Esha-Singh-2026">
         <Composition
           id="ISSFEshaSinghShorts"

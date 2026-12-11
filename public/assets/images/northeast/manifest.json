@@ -1,0 +1,27 @@
+{
+  "scene01": {
+    "meghalaya_landscape": "assets/images/northeast/scene01/meghalaya_landscape.jpg",
+    "bogibeel_bridge": "assets/images/northeast/scene01/bogibeel_bridge.jpg"
+  },
+  "scene02": {
+    "parliament_india": "assets/images/northeast/scene02/parliament_india.jpg"
+  },
+  "scene03": {
+    "ne_highway": "assets/images/northeast/scene03/ne_highway.jpg",
+    "ne_hospital_edu": "assets/images/northeast/scene03/ne_hospital_edu.jpg",
+    "ne_railway_bridge": "assets/images/northeast/scene03/ne_railway_bridge.jpg"
+  },
+  "scene04": {
+    "assam_river_infra": "assets/images/northeast/scene04/assam_river_infra.jpg",
+    "sikkim_arunachal": "assets/images/northeast/scene04/sikkim_arunachal.jpg"
+  },
+  "scene05": {
+    "ne_agriculture_tea": "assets/images/northeast/scene05/ne_agriculture_tea.jpg",
+    "ne_power_digital": "assets/images/northeast/scene05/ne_power_digital.jpg"
+  },
+  "scene06": {
+    "pm_modi": "assets/images/northeast/scene06/pm_modi.jpg",
+    "jyotiraditya_scindia": "assets/images/northeast/scene06/jyotiraditya_scindia.jpg",
+    "sukanta_majumdar": "assets/images/northeast/scene06/sukanta_majumdar.jpg"
+  }
+}

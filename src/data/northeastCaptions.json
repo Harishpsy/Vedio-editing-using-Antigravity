@@ -1,0 +1,157 @@
+[
+  {
+    "sceneId": "scene1",
+    "text": "The Union Cabinet approves Rs. 30,000 crore",
+    "highlights": [
+      "Rs. 30,000 crore",
+      "Union Cabinet"
+    ],
+    "startFrame": 111,
+    "endFrame": 207
+  },
+  {
+    "sceneId": "scene1",
+    "text": "for North East development schemes (FY27\u2013FY31).",
+    "highlights": [
+      "North East",
+      "FY27\u2013FY31"
+    ],
+    "startFrame": 207,
+    "endFrame": 312
+  },
+  {
+    "sceneId": "scene2",
+    "text": "Of the total outlay, Rs. 20,000 crore is initially allocated,",
+    "highlights": [
+      "Rs. 20,000 crore"
+    ],
+    "startFrame": 322,
+    "endFrame": 427
+  },
+  {
+    "sceneId": "scene2",
+    "text": "while another Rs. 10,000 crore may be sanctioned in the 3rd year,",
+    "highlights": [
+      "Rs. 10,000 crore"
+    ],
+    "startFrame": 427,
+    "endFrame": 539
+  },
+  {
+    "sceneId": "scene2",
+    "text": "subject to expenditure and fund utilisation.",
+    "highlights": [
+      "utilisation"
+    ],
+    "startFrame": 539,
+    "endFrame": 615
+  },
+  {
+    "sceneId": "scene3",
+    "text": "The schemes cover PM-DevINE 2.0, NESIDS,",
+    "highlights": [
+      "PM-DevINE 2.0",
+      "NESIDS"
+    ],
+    "startFrame": 622,
+    "endFrame": 689
+  },
+  {
+    "sceneId": "scene3",
+    "text": "Schemes of North Eastern Council (SoNEC),",
+    "highlights": [
+      "SoNEC"
+    ],
+    "startFrame": 689,
+    "endFrame": 757
+  },
+  {
+    "sceneId": "scene3",
+    "text": "and Special Development Packages (SDPs).",
+    "highlights": [
+      "Special Development Packages"
+    ],
+    "startFrame": 757,
+    "endFrame": 823
+  },
+  {
+    "sceneId": "scene4",
+    "text": "Existing initiatives: PM-DevINE, NESIDS, SoNEC & SDPs",
+    "highlights": [
+      "PM-DevINE",
+      "NESIDS",
+      "SoNEC",
+      "SDPs"
+    ],
+    "startFrame": 908,
+    "endFrame": 1038
+  },
+  {
+    "sceneId": "scene4",
+    "text": "supporting regional infrastructure development.",
+    "highlights": [
+      "infrastructure development"
+    ],
+    "startFrame": 1038,
+    "endFrame": 1154
+  },
+  {
+    "sceneId": "scene5",
+    "text": "Covering 8 North Eastern states, focusing on:",
+    "highlights": [
+      "8 North Eastern states"
+    ],
+    "startFrame": 1192,
+    "endFrame": 1286
+  },
+  {
+    "sceneId": "scene5",
+    "text": "Agriculture, Education, Roads, Healthcare,",
+    "highlights": [
+      "Agriculture",
+      "Education",
+      "Roads",
+      "Healthcare"
+    ],
+    "startFrame": 1286,
+    "endFrame": 1374
+  },
+  {
+    "sceneId": "scene5",
+    "text": "Tourism, Water Supply, Digital Connectivity & Power.",
+    "highlights": [
+      "Tourism",
+      "Digital Connectivity",
+      "Power"
+    ],
+    "startFrame": 1374,
+    "endFrame": 1482
+  },
+  {
+    "sceneId": "scene6",
+    "text": "Led by Union Minister Jyotiraditya Scindia,",
+    "highlights": [
+      "Jyotiraditya Scindia"
+    ],
+    "startFrame": 1492,
+    "endFrame": 1587
+  },
+  {
+    "sceneId": "scene6",
+    "text": "with Dr. Sukanta Majumdar as Minister of State.",
+    "highlights": [
+      "Dr. Sukanta Majumdar"
+    ],
+    "startFrame": 1587,
+    "endFrame": 1691
+  },
+  {
+    "sceneId": "scene6",
+    "text": "Follow CareersCloud For More Current Affairs!",
+    "highlights": [
+      "CareersCloud"
+    ],
+    "startFrame": 1691,
+    "endFrame": 1791
+  }
+]
