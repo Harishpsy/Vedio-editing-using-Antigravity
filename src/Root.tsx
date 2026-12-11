@@ -3,14 +3,40 @@ import { Composition, Folder, Still } from "remotion";
 import { MainVideo } from "./MainVideo";
 import { WorldSoilDayVideo } from "./WorldSoilDayVideo";
 import { DefenceVideo } from "./DefenceVideo";
+import { AiibClimateVideo } from "./AiibClimateVideo";
+import { IssfEshaSinghVideo } from "./IssfEshaSinghVideo";
 import { Thumbnail } from "./Thumbnail";
 import { TIMELINE } from "./data/timeline";
 import { SOIL_TIMELINE } from "./data/soilTimeline";
 import { DEFENCE_TIMELINE } from "./data/defenceTimeline";
+import { AIIB_TIMELINE } from "./data/aiibTimeline";
+import { ISSF_TIMELINE } from "./data/issfTimeline";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="ISSF-Esha-Singh-2026">
+        <Composition
+          id="ISSFEshaSinghShorts"
+          component={IssfEshaSinghVideo}
+          durationInFrames={ISSF_TIMELINE.totalFrames}
+          fps={ISSF_TIMELINE.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
+      <Folder name="AIIB-Climate-2026">
+        <Composition
+          id="AIIBClimateShorts"
+          component={AiibClimateVideo}
+          durationInFrames={AIIB_TIMELINE.totalFrames}
+          fps={AIIB_TIMELINE.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
       <Folder name="DRDO-SRIJAN-2026">
         <Composition
           id="DRDOSrijanReel"
