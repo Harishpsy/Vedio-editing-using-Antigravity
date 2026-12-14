@@ -1,0 +1,430 @@
+{
+  "fps": 30,
+  "totalSeconds": 24.117,
+  "totalFrames": 724,
+  "scenes": {
+    "scene1": {
+      "startSec": 0.0,
+      "endSec": 3.8,
+      "durationSec": 3.8,
+      "startFrame": 0,
+      "endFrame": 114,
+      "durationFrames": 114
+    },
+    "scene2": {
+      "startSec": 3.8,
+      "endSec": 12.15,
+      "durationSec": 8.35,
+      "voStartSec": 4.1,
+      "voDurationSec": 7.5,
+      "startFrame": 114,
+      "endFrame": 364,
+      "durationFrames": 250
+    },
+    "scene3": {
+      "startSec": 12.15,
+      "endSec": 19.667,
+      "durationSec": 7.517,
+      "voStartSec": 12.45,
+      "voDurationSec": 6.667,
+      "startFrame": 364,
+      "endFrame": 590,
+      "durationFrames": 226
+    },
+    "scene4": {
+      "startSec": 19.667,
+      "endSec": 24.117,
+      "durationSec": 4.45,
+      "voStartSec": 19.967,
+      "voDurationSec": 2.5,
+      "startFrame": 590,
+      "endFrame": 723,
+      "durationFrames": 133
+    }
+  },
+  "subtitleChunks": [
+    {
+      "startFrame": 123,
+      "endFrame": 186,
+      "startSec": 4.1,
+      "endSec": 6.185,
+      "words": [
+        {
+          "word": "Here",
+          "tag": "normal",
+          "startSec": 4.1,
+          "endSec": 4.429,
+          "startFrame": 123,
+          "endFrame": 133
+        },
+        {
+          "word": "is",
+          "tag": "normal",
+          "startSec": 4.429,
+          "endSec": 4.645,
+          "startFrame": 133,
+          "endFrame": 139
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 4.645,
+          "endSec": 4.805,
+          "startFrame": 139,
+          "endFrame": 144
+        },
+        {
+          "word": "major",
+          "tag": "normal",
+          "startSec": 4.805,
+          "endSec": 5.19,
+          "startFrame": 144,
+          "endFrame": 156
+        },
+        {
+          "word": "current",
+          "tag": "normal",
+          "startSec": 5.19,
+          "endSec": 5.687,
+          "startFrame": 156,
+          "endFrame": 171
+        },
+        {
+          "word": "affairs",
+          "tag": "normal",
+          "startSec": 5.687,
+          "endSec": 6.185,
+          "startFrame": 171,
+          "endFrame": 186
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 186,
+      "endFrame": 250,
+      "startSec": 6.185,
+      "endSec": 8.334,
+      "words": [
+        {
+          "word": "update",
+          "tag": "normal",
+          "startSec": 6.185,
+          "endSec": 6.626,
+          "startFrame": 186,
+          "endFrame": 199
+        },
+        {
+          "word": "from",
+          "tag": "normal",
+          "startSec": 6.626,
+          "endSec": 6.955,
+          "startFrame": 199,
+          "endFrame": 209
+        },
+        {
+          "word": "New",
+          "tag": "gold",
+          "startSec": 6.955,
+          "endSec": 7.227,
+          "startFrame": 209,
+          "endFrame": 217
+        },
+        {
+          "word": "Delhi",
+          "tag": "gold",
+          "startSec": 7.227,
+          "endSec": 7.612,
+          "startFrame": 217,
+          "endFrame": 228
+        },
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 7.612,
+          "endSec": 7.885,
+          "startFrame": 228,
+          "endFrame": 237
+        },
+        {
+          "word": "2026,",
+          "tag": "gold",
+          "startSec": 7.885,
+          "endSec": 8.334,
+          "startFrame": 237,
+          "endFrame": 250
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 250,
+      "endFrame": 348,
+      "startSec": 8.334,
+      "endSec": 11.6,
+      "words": [
+        {
+          "word": "explained",
+          "tag": "normal",
+          "startSec": 8.334,
+          "endSec": 8.944,
+          "startFrame": 250,
+          "endFrame": 268
+        },
+        {
+          "word": "clearly",
+          "tag": "normal",
+          "startSec": 8.944,
+          "endSec": 9.442,
+          "startFrame": 268,
+          "endFrame": 283
+        },
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 9.442,
+          "endSec": 9.714,
+          "startFrame": 283,
+          "endFrame": 291
+        },
+        {
+          "word": "competitive",
+          "tag": "normal",
+          "startSec": 9.714,
+          "endSec": 10.437,
+          "startFrame": 291,
+          "endFrame": 313
+        },
+        {
+          "word": "exam",
+          "tag": "normal",
+          "startSec": 10.437,
+          "endSec": 10.765,
+          "startFrame": 313,
+          "endFrame": 323
+        },
+        {
+          "word": "aspirants.",
+          "tag": "normal",
+          "startSec": 10.765,
+          "endSec": 11.6,
+          "startFrame": 323,
+          "endFrame": 348
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 374,
+      "endFrame": 443,
+      "startSec": 12.45,
+      "endSec": 14.756,
+      "words": [
+        {
+          "word": "Key",
+          "tag": "normal",
+          "startSec": 12.45,
+          "endSec": 12.729,
+          "startFrame": 374,
+          "endFrame": 382
+        },
+        {
+          "word": "facts",
+          "tag": "normal",
+          "startSec": 12.729,
+          "endSec": 13.123,
+          "startFrame": 382,
+          "endFrame": 394
+        },
+        {
+          "word": "include",
+          "tag": "normal",
+          "startSec": 13.123,
+          "endSec": 13.632,
+          "startFrame": 394,
+          "endFrame": 409
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 13.632,
+          "endSec": 13.911,
+          "startFrame": 409,
+          "endFrame": 417
+        },
+        {
+          "word": "Reserve",
+          "tag": "gold",
+          "startSec": 13.911,
+          "endSec": 14.42,
+          "startFrame": 417,
+          "endFrame": 433
+        },
+        {
+          "word": "Bank",
+          "tag": "gold",
+          "startSec": 14.42,
+          "endSec": 14.756,
+          "startFrame": 433,
+          "endFrame": 443
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 443,
+      "endFrame": 504,
+      "startSec": 14.756,
+      "endSec": 16.801,
+      "words": [
+        {
+          "word": "of",
+          "tag": "gold",
+          "startSec": 14.756,
+          "endSec": 14.978,
+          "startFrame": 443,
+          "endFrame": 449
+        },
+        {
+          "word": "India,",
+          "tag": "gold",
+          "startSec": 14.978,
+          "endSec": 15.496,
+          "startFrame": 449,
+          "endFrame": 465
+        },
+        {
+          "word": "capital",
+          "tag": "normal",
+          "startSec": 15.496,
+          "endSec": 16.005,
+          "startFrame": 465,
+          "endFrame": 480
+        },
+        {
+          "word": "New",
+          "tag": "gold",
+          "startSec": 16.005,
+          "endSec": 16.284,
+          "startFrame": 480,
+          "endFrame": 489
+        },
+        {
+          "word": "Delhi,",
+          "tag": "gold",
+          "startSec": 16.284,
+          "endSec": 16.801,
+          "startFrame": 489,
+          "endFrame": 504
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 504,
+      "endFrame": 574,
+      "startSec": 16.801,
+      "endSec": 19.117,
+      "words": [
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 16.801,
+          "endSec": 17.08,
+          "startFrame": 504,
+          "endFrame": 512
+        },
+        {
+          "word": "Parliament",
+          "tag": "normal",
+          "startSec": 17.08,
+          "endSec": 17.762,
+          "startFrame": 512,
+          "endFrame": 533
+        },
+        {
+          "word": "at",
+          "tag": "normal",
+          "startSec": 17.762,
+          "endSec": 17.983,
+          "startFrame": 533,
+          "endFrame": 540
+        },
+        {
+          "word": "Sansad",
+          "tag": "normal",
+          "startSec": 17.983,
+          "endSec": 18.435,
+          "startFrame": 540,
+          "endFrame": 553
+        },
+        {
+          "word": "Bhavan.",
+          "tag": "normal",
+          "startSec": 18.435,
+          "endSec": 19.117,
+          "startFrame": 553,
+          "endFrame": 574
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 599,
+      "endFrame": 674,
+      "startSec": 19.967,
+      "endSec": 22.467,
+      "words": [
+        {
+          "word": "Follow",
+          "tag": "normal",
+          "startSec": 19.967,
+          "endSec": 20.329,
+          "startFrame": 599,
+          "endFrame": 610
+        },
+        {
+          "word": "CareersCloud",
+          "tag": "gold",
+          "startSec": 20.329,
+          "endSec": 20.97,
+          "startFrame": 610,
+          "endFrame": 629
+        },
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 20.97,
+          "endSec": 21.194,
+          "startFrame": 629,
+          "endFrame": 636
+        },
+        {
+          "word": "more",
+          "tag": "normal",
+          "startSec": 21.194,
+          "endSec": 21.464,
+          "startFrame": 636,
+          "endFrame": 644
+        },
+        {
+          "word": "current",
+          "tag": "normal",
+          "startSec": 21.464,
+          "endSec": 21.873,
+          "startFrame": 644,
+          "endFrame": 656
+        },
+        {
+          "word": "affairs.",
+          "tag": "normal",
+          "startSec": 21.873,
+          "endSec": 22.467,
+          "startFrame": 656,
+          "endFrame": 674
+        }
+      ],
+      "sceneId": "scene4"
+    }
+  ]
+}

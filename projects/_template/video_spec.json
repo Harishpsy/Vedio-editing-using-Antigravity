@@ -1,0 +1,75 @@
+{
+  "slug": "sample-current-affairs-2026",
+  "title": "Sample CareersCloud Current Affairs Topic",
+  "fps": 30,
+  "voice_profile": "shashmitha",
+  "keywords": {
+    "gold": ["CareersCloud", "New Delhi", "2026", "Reserve Bank of India"],
+    "cyan": ["100", "2026", "4 years"]
+  },
+  "assets": {
+    "hero_landmark": {
+      "queries": ["India Gate New Delhi sunset", "New Delhi skyline"],
+      "skip": ["logo", "map"]
+    },
+    "parliament": {
+      "queries": ["New Parliament Building India", "Sansad Bhavan New Delhi"],
+      "skip": ["logo"]
+    },
+    "currency": {
+      "queries": ["Indian rupee banknotes", "Reserve Bank of India Mumbai"],
+      "skip": ["logo"]
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "template": "intro",
+      "theme": "sunrise_heritage",
+      "durationSec": 3.8,
+      "bgAssets": ["hero_landmark", "parliament"],
+      "title": "CURRENT AFFAIRS",
+      "subtitle": "EXPLAINED",
+      "dateBadge": "CAREERSCLOUD • 2026"
+    },
+    {
+      "id": "scene2",
+      "template": "headline",
+      "theme": "breaking_news",
+      "tag": "BREAKING NEWS",
+      "bgAsset": "parliament",
+      "heroAsset": "hero_landmark",
+      "heroCaption": "Topic Headline",
+      "heroSubcaption": "2026",
+      "title": "MAJOR POLICY UPDATE",
+      "subtitle": "EXPLAINED FOR EXAMS",
+      "dateBadge": "14 DECEMBER 2026",
+      "voiceover": "Here is a major current affairs update from New Delhi for 2026, explained clearly for competitive exam aspirants."
+    },
+    {
+      "id": "scene3",
+      "template": "static_gk",
+      "theme": "static_gk",
+      "tag": "STATIC GK",
+      "bgAsset": "hero_landmark",
+      "title": "KEY FACTS",
+      "subtitle": "EXAM ESSENTIALS",
+      "facts": [
+        { "label": "INSTITUTION", "value": "Reserve Bank of India", "sub": "Central Bank", "asset": "currency" },
+        { "label": "CAPITAL", "value": "New Delhi", "sub": "Seat of Government", "asset": "hero_landmark" },
+        { "label": "PARLIAMENT", "value": "Sansad Bhavan", "sub": "Bicameral Legislature", "asset": "parliament" }
+      ],
+      "voiceover": "Key facts include the Reserve Bank of India, capital New Delhi, and Parliament at Sansad Bhavan."
+    },
+    {
+      "id": "scene4",
+      "template": "closing",
+      "theme": "closing_finale",
+      "bgAsset": "hero_landmark",
+      "title": "FOLLOW CAREERSCLOUD",
+      "ctaText": "FOR MORE CURRENT AFFAIRS",
+      "tailPad": 1.65,
+      "voiceover": "Follow CareersCloud for more current affairs."
+    }
+  ]
+}

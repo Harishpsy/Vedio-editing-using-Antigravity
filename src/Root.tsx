@@ -8,6 +8,11 @@ import { IssfEshaSinghVideo } from "./IssfEshaSinghVideo";
 import { SnowLeopardVideo } from "./SnowLeopardVideo";
 import { NorthEastDevVideo } from "./NorthEastDevVideo";
 import { IsraelPMVideo } from "./IsraelPMVideo";
+import {
+  DEFAULT_DYNAMIC_PROPS,
+  DynamicCurrentAffairsVideo,
+  DynamicVideoProps,
+} from "./DynamicCurrentAffairsVideo";
 import { Thumbnail } from "./Thumbnail";
 import { TIMELINE } from "./data/timeline";
 import { SOIL_TIMELINE } from "./data/soilTimeline";
@@ -21,6 +26,27 @@ import israelManifest from "./data/israelAudioManifest.json";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Agent-Dynamic">
+        <Composition
+          id="DynamicCurrentAffairs"
+          component={DynamicCurrentAffairsVideo}
+          durationInFrames={DEFAULT_DYNAMIC_PROPS.audioManifest.totalFrames}
+          fps={DEFAULT_DYNAMIC_PROPS.audioManifest.fps}
+          width={1080}
+          height={1920}
+          defaultProps={DEFAULT_DYNAMIC_PROPS}
+          calculateMetadata={({ props }) => {
+            const p = props as DynamicVideoProps;
+            return {
+              durationInFrames: Math.max(1, p.audioManifest?.totalFrames ?? 240),
+              fps: p.audioManifest?.fps ?? p.spec?.fps ?? 30,
+              width: 1080,
+              height: 1920,
+            };
+          }}
+        />
+      </Folder>
+
       <Folder name="Israel-PM-2026">
         <Composition
           id="IsraelPMShorts"
