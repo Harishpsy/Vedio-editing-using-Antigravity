@@ -7,6 +7,7 @@ import { AiibClimateVideo } from "./AiibClimateVideo";
 import { IssfEshaSinghVideo } from "./IssfEshaSinghVideo";
 import { SnowLeopardVideo } from "./SnowLeopardVideo";
 import { NorthEastDevVideo } from "./NorthEastDevVideo";
+import { IsraelPMVideo } from "./IsraelPMVideo";
 import { Thumbnail } from "./Thumbnail";
 import { TIMELINE } from "./data/timeline";
 import { SOIL_TIMELINE } from "./data/soilTimeline";
@@ -15,10 +16,22 @@ import { AIIB_TIMELINE } from "./data/aiibTimeline";
 import { ISSF_TIMELINE } from "./data/issfTimeline";
 import { SNOW_LEOPARD_TIMELINE } from "./data/snowLeopardTimeline";
 import { NE_TIMELINE } from "./data/northeastTimeline";
+import israelManifest from "./data/israelAudioManifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Israel-PM-2026">
+        <Composition
+          id="IsraelPMShorts"
+          component={IsraelPMVideo}
+          durationInFrames={israelManifest.totalFrames}
+          fps={israelManifest.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
       <Folder name="NorthEast-Dev-2026">
         <Composition
           id="NorthEastDevShorts"
