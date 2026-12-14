@@ -24,7 +24,7 @@ const IMG = {
 } as const;
 
 /* ============================================================
-   SCENE 1: CAREERSCLOUD CINEMATIC INTRO (3.8s)
+   SCENE 1: CAREERSCLOUD INTRO — WARM GOLDEN SUNRISE / JERUSALEM
    ============================================================ */
 export const Scene1Intro: React.FC<{ durationFrames: number }> = ({ durationFrames }) => {
   const frame = useCurrentFrame();
@@ -37,15 +37,16 @@ export const Scene1Intro: React.FC<{ durationFrames: number }> = ({ durationFram
   const outroFade = interpolate(frame, [durationFrames - 10, durationFrames], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
   return (
-    <AbsoluteFill style={{ backgroundColor: ISRAEL_COLORS.navyDeep, opacity: outroFade }}>
-      {/* Cinematic transition: Jerusalem -> Israeli Flag -> Knesset */}
+    <AbsoluteFill style={{ backgroundColor: "#14100B", opacity: outroFade }}>
+      {/* Warm golden-hour transition: Jerusalem -> Israeli Flag -> Knesset */}
       <KenBurnsPhoto
         src={IMG.jerusalem}
         durationFrames={durationFrames}
         zoomFrom={1.04}
         zoomTo={1.16}
         opacity={1 - bgSwitch1}
-        overlayGradient="radial-gradient(circle at 50% 44%, rgba(0,56,184,0.22) 0%, rgba(3,11,26,0.88) 78%)"
+        filter="contrast(1.08) saturate(1.12) brightness(0.82)"
+        overlayGradient="radial-gradient(circle at 50% 42%, rgba(217,154,27,0.16) 0%, rgba(18,14,10,0.72) 78%)"
       />
       <KenBurnsPhoto
         src={IMG.flag}
@@ -53,7 +54,8 @@ export const Scene1Intro: React.FC<{ durationFrames: number }> = ({ durationFram
         zoomFrom={1.02}
         zoomTo={1.14}
         opacity={bgSwitch1 * (1 - bgSwitch2)}
-        overlayGradient="linear-gradient(180deg, rgba(3,11,26,0.72) 0%, rgba(3,11,26,0.52) 50%, rgba(3,11,26,0.92) 100%)"
+        filter="contrast(1.06) saturate(1.08) brightness(0.76)"
+        overlayGradient="linear-gradient(180deg, rgba(16,14,12,0.52) 0%, rgba(16,14,12,0.28) 50%, rgba(16,14,12,0.78) 100%)"
       />
       <KenBurnsPhoto
         src={IMG.knesset}
@@ -61,22 +63,22 @@ export const Scene1Intro: React.FC<{ durationFrames: number }> = ({ durationFram
         zoomFrom={1.02}
         zoomTo={1.12}
         opacity={bgSwitch2}
-        overlayGradient="linear-gradient(180deg, rgba(3,11,26,0.78) 0%, rgba(3,11,26,0.56) 50%, rgba(3,11,26,0.92) 100%)"
+        filter="contrast(1.06) saturate(1.02) brightness(0.72)"
+        overlayGradient="linear-gradient(180deg, rgba(20,16,12,0.56) 0%, rgba(20,16,12,0.34) 50%, rgba(20,16,12,0.82) 100%)"
       />
-      <NewsGridBackdrop accent="rgba(252, 211, 77, 0.14)" />
+      <NewsGridBackdrop accent="rgba(245, 185, 66, 0.16)" />
 
       {/* Center cinematic logo & brand reveal */}
       <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 180 }}>
-        {/* Glowing concentric broadcast rings */}
         <div
           style={{
             position: "absolute",
             width: 560,
             height: 560,
             borderRadius: "50%",
-            border: "1.5px solid rgba(252,211,77,0.26)",
+            border: "1.5px solid rgba(252,211,77,0.32)",
             transform: `scale(${interpolate(frame, [0, 80], [0.78, 1.18])})`,
-            opacity: interpolate(frame, [0, 20, 95], [0, 0.7, 0.25]),
+            opacity: interpolate(frame, [0, 20, 95], [0, 0.72, 0.25]),
           }}
         />
         <div
@@ -129,13 +131,13 @@ export const Scene1Intro: React.FC<{ durationFrames: number }> = ({ durationFram
               opacity: interpolate(frame, [38, 55], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
               padding: "8px 24px",
               borderRadius: 999,
-              background: "rgba(0, 56, 184, 0.55)",
-              border: "1px solid rgba(56,189,248,0.55)",
+              background: "rgba(24, 18, 10, 0.78)",
+              border: "1px solid rgba(252,211,77,0.65)",
               fontFamily: ISRAEL_FONTS.heading,
               fontSize: 22,
               fontWeight: 700,
               letterSpacing: 2.5,
-              color: ISRAEL_COLORS.cyan,
+              color: ISRAEL_COLORS.gold,
             }}
           >
             INTERNATIONAL NEWS • 10 DEC 2026
@@ -147,7 +149,7 @@ export const Scene1Intro: React.FC<{ durationFrames: number }> = ({ durationFram
 };
 
 /* ============================================================
-   SCENE 2: MAIN NEWS INTRODUCTION
+   SCENE 2: MAIN NEWS HEADLINE — CHARCOAL NEWSROOM & BREAKING RED/GOLD
    ============================================================ */
 export const Scene2Headline: React.FC<{ durationFrames: number }> = ({ durationFrames }) => {
   const frame = useCurrentFrame();
@@ -158,14 +160,15 @@ export const Scene2Headline: React.FC<{ durationFrames: number }> = ({ durationF
   const dateIn = spring({ frame: frame - 32, fps, config: { damping: 16, stiffness: 140 } });
 
   return (
-    <AbsoluteFill style={{ backgroundColor: ISRAEL_COLORS.navyDeep }}>
-      {/* Waving flag & Knesset layered background */}
+    <AbsoluteFill style={{ backgroundColor: "#111318" }}>
+      {/* Natural Knesset limestone & sky showing clearly under neutral vignette */}
       <KenBurnsPhoto
         src={IMG.knesset}
         durationFrames={durationFrames}
         zoomFrom={1.03}
         zoomTo={1.13}
-        overlayGradient="linear-gradient(180deg, rgba(3,11,26,0.88) 0%, rgba(3,11,26,0.55) 42%, rgba(3,11,26,0.92) 100%)"
+        filter="contrast(1.06) saturate(0.95) brightness(0.76)"
+        overlayGradient="linear-gradient(180deg, rgba(14,15,18,0.72) 0%, rgba(14,15,18,0.36) 44%, rgba(14,15,18,0.82) 100%)"
       />
       <div
         style={{
@@ -174,17 +177,18 @@ export const Scene2Headline: React.FC<{ durationFrames: number }> = ({ durationF
           right: -60,
           width: 460,
           height: 360,
-          opacity: 0.24,
+          opacity: 0.30,
           borderRadius: 20,
           overflow: "hidden",
           transform: "rotate(6deg)",
+          boxShadow: "0 12px 30px rgba(0,0,0,0.45)",
         }}
       >
         <Img src={staticFile(IMG.flag)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
       </div>
-      <NewsGridBackdrop accent="rgba(0, 56, 184, 0.28)" />
+      <NewsGridBackdrop accent="rgba(220, 38, 38, 0.16)" />
 
-      <BroadcastTag label="BREAKING NEWS" accentColor={ISRAEL_COLORS.gold} />
+      <BroadcastTag label="BREAKING NEWS" accentColor="#EF4444" />
 
       {/* Crisp framed portrait of Gadi Eisenkot */}
       <div
@@ -213,7 +217,7 @@ export const Scene2Headline: React.FC<{ durationFrames: number }> = ({ durationF
             left: 0,
             right: 0,
             padding: "12px 22px",
-            background: "linear-gradient(0deg, rgba(3,11,26,0.95), transparent)",
+            background: "linear-gradient(0deg, rgba(12,13,16,0.92), transparent)",
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
@@ -222,7 +226,7 @@ export const Scene2Headline: React.FC<{ durationFrames: number }> = ({ durationF
           <span style={{ color: ISRAEL_COLORS.white, fontFamily: ISRAEL_FONTS.heading, fontSize: 24, fontWeight: 800 }}>
             Gadi Eisenkot
           </span>
-          <span style={{ color: ISRAEL_COLORS.cyan, fontFamily: ISRAEL_FONTS.heading, fontSize: 18, fontWeight: 700, letterSpacing: 1.5 }}>
+          <span style={{ color: ISRAEL_COLORS.gold, fontFamily: ISRAEL_FONTS.heading, fontSize: 18, fontWeight: 700, letterSpacing: 1.5 }}>
             ISRAEL • PM #15
           </span>
         </div>
@@ -248,7 +252,7 @@ export const Scene2Headline: React.FC<{ durationFrames: number }> = ({ durationF
             color: ISRAEL_COLORS.gold,
             letterSpacing: 1.2,
             lineHeight: 1.05,
-            textShadow: "0 6px 24px rgba(0,0,0,0.88)",
+            textShadow: "0 6px 24px rgba(0,0,0,0.9)",
           }}
         >
           GADI EISENKOT
@@ -262,7 +266,7 @@ export const Scene2Headline: React.FC<{ durationFrames: number }> = ({ durationF
             letterSpacing: 1.6,
             marginTop: 10,
             lineHeight: 1.18,
-            textShadow: "0 4px 16px rgba(0,0,0,0.85)",
+            textShadow: "0 4px 16px rgba(0,0,0,0.9)",
           }}
         >
           SWORN IN AS ISRAEL&apos;S
@@ -275,7 +279,7 @@ export const Scene2Headline: React.FC<{ durationFrames: number }> = ({ durationF
             color: ISRAEL_COLORS.cyan,
             letterSpacing: 1.0,
             marginTop: 6,
-            textShadow: "0 4px 20px rgba(0,0,0,0.88)",
+            textShadow: "0 4px 20px rgba(0,0,0,0.9)",
           }}
         >
           15TH PRIME MINISTER
@@ -290,7 +294,7 @@ export const Scene2Headline: React.FC<{ durationFrames: number }> = ({ durationF
             marginTop: 26,
             padding: "12px 30px",
             borderRadius: 999,
-            background: "rgba(0, 56, 184, 0.72)",
+            background: "rgba(185, 28, 28, 0.85)",
             border: `2px solid ${ISRAEL_COLORS.gold}`,
             boxShadow: "0 8px 26px rgba(0,0,0,0.6)",
             opacity: dateIn,
@@ -316,7 +320,7 @@ export const Scene2Headline: React.FC<{ durationFrames: number }> = ({ durationF
 };
 
 /* ============================================================
-   SCENE 3: APPOINTMENT OVERVIEW
+   SCENE 3: APPOINTMENT OVERVIEW — WARM LIMESTONE SANDSTONE / GOVT DISTRICT
    ============================================================ */
 export const Scene3Appointment: React.FC<{ durationFrames: number }> = ({ durationFrames }) => {
   const frame = useCurrentFrame();
@@ -331,16 +335,17 @@ export const Scene3Appointment: React.FC<{ durationFrames: number }> = ({ durati
   ];
 
   return (
-    <AbsoluteFill style={{ backgroundColor: ISRAEL_COLORS.navyDeep }}>
+    <AbsoluteFill style={{ backgroundColor: "#1A1612" }}>
       <KenBurnsPhoto
         src={IMG.govt}
         durationFrames={durationFrames}
         zoomFrom={1.04}
         zoomTo={1.14}
-        overlayGradient="linear-gradient(180deg, rgba(3,11,26,0.90) 0%, rgba(3,11,26,0.78) 55%, rgba(3,11,26,0.95) 100%)"
+        filter="contrast(1.06) saturate(1.05) brightness(0.76)"
+        overlayGradient="linear-gradient(180deg, rgba(24,19,14,0.80) 0%, rgba(24,19,14,0.58) 54%, rgba(20,16,12,0.88) 100%)"
       />
-      <NewsGridBackdrop />
-      <BroadcastTag label="APPOINTMENT OVERVIEW" accentColor={ISRAEL_COLORS.cyan} />
+      <NewsGridBackdrop accent="rgba(217, 154, 27, 0.18)" />
+      <BroadcastTag label="APPOINTMENT OVERVIEW" accentColor={ISRAEL_COLORS.gold} />
 
       {/* Section Title */}
       <div style={{ position: "absolute", top: 158, left: 56, right: 56 }}>
@@ -351,6 +356,7 @@ export const Scene3Appointment: React.FC<{ durationFrames: number }> = ({ durati
             fontWeight: 900,
             color: ISRAEL_COLORS.white,
             letterSpacing: 0.8,
+            textShadow: "0 4px 16px rgba(0,0,0,0.8)",
           }}
         >
           KEY <span style={{ color: ISRAEL_COLORS.gold }}>APPOINTMENT</span> DETAILS
@@ -372,7 +378,7 @@ export const Scene3Appointment: React.FC<{ durationFrames: number }> = ({ durati
           gap: 18,
         }}
       >
-        {items.map((it, i) => {
+        {items.map((it) => {
           const s = spring({ frame: frame - it.delay, fps, config: { damping: 17, stiffness: 130 } });
           return (
             <div
@@ -381,7 +387,7 @@ export const Scene3Appointment: React.FC<{ durationFrames: number }> = ({ durati
                 display: "flex",
                 alignItems: "center",
                 gap: 20,
-                background: "rgba(6, 20, 44, 0.84)",
+                background: "rgba(28, 22, 16, 0.84)",
                 borderLeft: `6px solid ${it.color}`,
                 borderRadius: 16,
                 padding: "16px 24px",
@@ -397,7 +403,7 @@ export const Scene3Appointment: React.FC<{ durationFrames: number }> = ({ durati
                   fontSize: 19,
                   fontWeight: 800,
                   letterSpacing: 1.8,
-                  color: ISRAEL_COLORS.slateMuted,
+                  color: "#CBD5E1",
                 }}
               >
                 {it.label}
@@ -432,15 +438,14 @@ export const Scene3Appointment: React.FC<{ durationFrames: number }> = ({ durati
           opacity: spring({ frame: frame - 110, fps, config: { damping: 16, stiffness: 120 } }),
         }}
       >
-        {/* Netanyahu */}
         <div
           style={{
             flex: 1,
             display: "flex",
             alignItems: "center",
             gap: 16,
-            background: "rgba(6, 20, 44, 0.88)",
-            border: "1.5px solid rgba(148,163,184,0.35)",
+            background: "rgba(28, 22, 16, 0.88)",
+            border: "1.5px solid rgba(203,213,225,0.32)",
             borderRadius: 20,
             padding: 14,
           }}
@@ -450,7 +455,7 @@ export const Scene3Appointment: React.FC<{ durationFrames: number }> = ({ durati
             style={{ width: 112, height: 126, borderRadius: 14, objectFit: "cover", objectPosition: "top" }}
           />
           <div>
-            <div style={{ color: ISRAEL_COLORS.slateMuted, fontSize: 16, fontWeight: 700, letterSpacing: 1.4 }}>
+            <div style={{ color: "#CBD5E1", fontSize: 16, fontWeight: 700, letterSpacing: 1.4 }}>
               OUTGOING
             </div>
             <div style={{ color: ISRAEL_COLORS.white, fontSize: 24, fontWeight: 800, marginTop: 4 }}>
@@ -462,17 +467,15 @@ export const Scene3Appointment: React.FC<{ durationFrames: number }> = ({ durati
           </div>
         </div>
 
-        {/* Arrow */}
         <div style={{ color: ISRAEL_COLORS.gold, fontSize: 44, fontWeight: 900 }}>→</div>
 
-        {/* Eisenkot */}
         <div
           style={{
             flex: 1,
             display: "flex",
             alignItems: "center",
             gap: 16,
-            background: "rgba(0, 56, 184, 0.34)",
+            background: "rgba(180, 125, 22, 0.28)",
             border: `2px solid ${ISRAEL_COLORS.gold}`,
             borderRadius: 20,
             padding: 14,
@@ -500,7 +503,7 @@ export const Scene3Appointment: React.FC<{ durationFrames: number }> = ({ durati
 };
 
 /* ============================================================
-   SCENE 4: GOVERNMENT FORMATION (58 vs 50 VOTE)
+   SCENE 4: GOVERNMENT FORMATION — OBSIDIAN, EMERALD (58) & CRIMSON (50)
    ============================================================ */
 export const Scene4Government: React.FC<{ durationFrames: number }> = ({ durationFrames }) => {
   const frame = useCurrentFrame();
@@ -515,18 +518,29 @@ export const Scene4Government: React.FC<{ durationFrames: number }> = ({ duratio
   const coalitionIn = spring({ frame: frame - 88, fps, config: { damping: 16, stiffness: 120 } });
 
   return (
-    <AbsoluteFill style={{ backgroundColor: ISRAEL_COLORS.navyDeep }}>
+    <AbsoluteFill style={{ backgroundColor: "#0E1010" }}>
+      {/* Real wooden Knesset plenum chamber visible clearly */}
       <KenBurnsPhoto
         src={IMG.chamber}
         durationFrames={durationFrames}
         zoomFrom={1.03}
         zoomTo={1.12}
-        overlayGradient="linear-gradient(180deg, rgba(3,11,26,0.90) 0%, rgba(3,11,26,0.78) 52%, rgba(3,11,26,0.95) 100%)"
+        filter="contrast(1.08) saturate(1.05) brightness(0.74)"
+        overlayGradient="linear-gradient(180deg, rgba(14,15,14,0.78) 0%, rgba(14,15,14,0.52) 52%, rgba(14,15,14,0.88) 100%)"
       />
-      <NewsGridBackdrop accent="rgba(16, 185, 129, 0.14)" />
+      {/* Split emerald vs crimson parliamentary vote glow */}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          pointerEvents: "none",
+          background:
+            "radial-gradient(circle at 20% 28%, rgba(16,185,129,0.22), transparent 45%), radial-gradient(circle at 80% 28%, rgba(239,68,68,0.20), transparent 45%)",
+        }}
+      />
+      <NewsGridBackdrop accent="rgba(16, 185, 129, 0.12)" />
       <BroadcastTag label="PARLIAMENTARY APPROVAL" accentColor={ISRAEL_COLORS.emerald} />
 
-      {/* Title */}
       <div style={{ position: "absolute", top: 158, left: 56, right: 56, textAlign: "center" }}>
         <div
           style={{
@@ -534,6 +548,7 @@ export const Scene4Government: React.FC<{ durationFrames: number }> = ({ duratio
             fontSize: 48,
             fontWeight: 900,
             color: ISRAEL_COLORS.white,
+            textShadow: "0 4px 16px rgba(0,0,0,0.85)",
           }}
         >
           ISRAEL&apos;S <span style={{ color: ISRAEL_COLORS.gold }}>38TH</span> GOVERNMENT
@@ -566,12 +581,12 @@ export const Scene4Government: React.FC<{ durationFrames: number }> = ({ duratio
         <div
           style={{
             flex: 1,
-            background: "rgba(6, 78, 59, 0.52)",
+            background: "rgba(6, 78, 59, 0.62)",
             border: `2.5px solid ${ISRAEL_COLORS.emerald}`,
             borderRadius: 24,
             padding: "24px 20px",
             textAlign: "center",
-            boxShadow: "0 12px 32px rgba(16,185,129,0.22)",
+            boxShadow: "0 12px 32px rgba(16,185,129,0.26)",
           }}
         >
           <div style={{ color: ISRAEL_COLORS.emerald, fontSize: 96, fontWeight: 900, lineHeight: 1 }}>
@@ -584,12 +599,12 @@ export const Scene4Government: React.FC<{ durationFrames: number }> = ({ duratio
         <div
           style={{
             flex: 1,
-            background: "rgba(127, 29, 29, 0.48)",
+            background: "rgba(127, 29, 29, 0.60)",
             border: `2.5px solid ${ISRAEL_COLORS.crimson}`,
             borderRadius: 24,
             padding: "24px 20px",
             textAlign: "center",
-            boxShadow: "0 12px 32px rgba(239,68,68,0.20)",
+            boxShadow: "0 12px 32px rgba(239,68,68,0.24)",
           }}
         >
           <div style={{ color: ISRAEL_COLORS.crimson, fontSize: 96, fontWeight: 900, lineHeight: 1 }}>
@@ -622,7 +637,7 @@ export const Scene4Government: React.FC<{ durationFrames: number }> = ({ duratio
           top: 930,
           left: 60,
           right: 60,
-          background: "rgba(6, 20, 44, 0.90)",
+          background: "rgba(16, 18, 17, 0.88)",
           border: `2px solid ${ISRAEL_COLORS.gold}`,
           borderRadius: 20,
           padding: "22px 28px",
@@ -643,50 +658,41 @@ export const Scene4Government: React.FC<{ durationFrames: number }> = ({ duratio
 };
 
 /* ============================================================
-   SCENE 5: ISRAEL'S ELECTION PROCESS
+   SCENE 5: ISRAEL'S ELECTION PROCESS — CIVIC TEAL-CHARCOAL
    ============================================================ */
 export const Scene5Election: React.FC<{ durationFrames: number }> = ({ durationFrames }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
   const cards = [
-    {
-      badge: "01",
-      title: "PARLIAMENT",
-      detail: "Knesset – 120 members",
-      accent: ISRAEL_COLORS.gold,
-      delay: 10,
-    },
-    {
-      badge: "02",
-      title: "ELECTIONS",
-      detail: "Proportional representation, normally every 4 years",
-      accent: ISRAEL_COLORS.cyan,
-      delay: 38,
-    },
-    {
-      badge: "03",
-      title: "GOVERNMENT FORMATION",
-      detail: "Presidential mandate and Knesset confidence",
-      accent: ISRAEL_COLORS.emerald,
-      delay: 72,
-    },
+    { badge: "01", title: "PARLIAMENT", detail: "Knesset – 120 members", accent: ISRAEL_COLORS.gold, delay: 10 },
+    { badge: "02", title: "ELECTIONS", detail: "Proportional representation, normally every 4 years", accent: "#2DD4BF", delay: 38 },
+    { badge: "03", title: "GOVERNMENT FORMATION", detail: "Presidential mandate and Knesset confidence", accent: ISRAEL_COLORS.emerald, delay: 72 },
   ];
 
   return (
-    <AbsoluteFill style={{ backgroundColor: ISRAEL_COLORS.navyDeep }}>
+    <AbsoluteFill style={{ backgroundColor: "#0C1A1C" }}>
       <KenBurnsPhoto
         src={IMG.knesset}
         durationFrames={durationFrames}
         zoomFrom={1.08}
         zoomTo={1.0}
-        overlayGradient="linear-gradient(180deg, rgba(3,11,26,0.92) 0%, rgba(3,11,26,0.82) 55%, rgba(3,11,26,0.96) 100%)"
+        filter="contrast(1.06) saturate(0.88) brightness(0.72)"
+        overlayGradient="linear-gradient(180deg, rgba(10,24,26,0.82) 0%, rgba(10,24,26,0.58) 54%, rgba(10,24,26,0.90) 100%)"
       />
-      <NewsGridBackdrop accent="rgba(56, 189, 248, 0.16)" />
-      <BroadcastTag label="ELECTION PROCESS" accentColor={ISRAEL_COLORS.cyan} />
+      <NewsGridBackdrop accent="rgba(20, 184, 166, 0.20)" />
+      <BroadcastTag label="ELECTION PROCESS" accentColor="#2DD4BF" />
 
       <div style={{ position: "absolute", top: 158, left: 56, right: 56, textAlign: "center" }}>
-        <div style={{ fontFamily: ISRAEL_FONTS.heading, fontSize: 48, fontWeight: 900, color: ISRAEL_COLORS.white }}>
+        <div
+          style={{
+            fontFamily: ISRAEL_FONTS.heading,
+            fontSize: 48,
+            fontWeight: 900,
+            color: ISRAEL_COLORS.white,
+            textShadow: "0 4px 16px rgba(0,0,0,0.85)",
+          }}
+        >
           HOW ISRAEL <span style={{ color: ISRAEL_COLORS.gold }}>ELECTS</span> ITS GOVERNMENT
         </div>
       </div>
@@ -717,8 +723,8 @@ export const Scene5Election: React.FC<{ durationFrames: number }> = ({ durationF
                 display: "flex",
                 alignItems: "center",
                 gap: 24,
-                background: "rgba(6, 20, 44, 0.88)",
-                border: `1.5px solid ${c.accent}88`,
+                background: "rgba(10, 28, 30, 0.86)",
+                border: `1.5px solid ${c.accent}99`,
                 borderRadius: 20,
                 padding: "22px 26px",
                 boxShadow: "0 12px 28px rgba(0,0,0,0.48)",
@@ -761,7 +767,7 @@ export const Scene5Election: React.FC<{ durationFrames: number }> = ({ durationF
 };
 
 /* ============================================================
-   SCENE 6: ABOUT GADI EISENKOT (CAREER TIMELINE)
+   SCENE 6: ABOUT GADI EISENKOT — IDF OLIVE-BRONZE / DOCUMENTARY SEPIA
    ============================================================ */
 export const Scene6Biography: React.FC<{ durationFrames: number }> = ({ durationFrames }) => {
   const frame = useCurrentFrame();
@@ -776,17 +782,18 @@ export const Scene6Biography: React.FC<{ durationFrames: number }> = ({ duration
   ];
 
   return (
-    <AbsoluteFill style={{ backgroundColor: ISRAEL_COLORS.navyDeep }}>
+    <AbsoluteFill style={{ backgroundColor: "#141711" }}>
       <KenBurnsPhoto
         src={IMG.eisenkotMil}
         durationFrames={durationFrames}
         zoomFrom={1.04}
         zoomTo={1.12}
         objectPosition="left top"
-        overlayGradient="linear-gradient(180deg, rgba(3,11,26,0.90) 0%, rgba(3,11,26,0.82) 55%, rgba(3,11,26,0.96) 100%)"
+        filter="sepia(0.18) contrast(1.06) saturate(0.90) brightness(0.70)"
+        overlayGradient="linear-gradient(180deg, rgba(18,22,15,0.80) 0%, rgba(18,22,15,0.58) 54%, rgba(18,22,15,0.90) 100%)"
       />
-      <NewsGridBackdrop accent="rgba(252, 211, 77, 0.14)" />
-      <BroadcastTag label="PROFILE • BIOGRAPHY" accentColor={ISRAEL_COLORS.gold} />
+      <NewsGridBackdrop accent="rgba(180, 155, 85, 0.18)" />
+      <BroadcastTag label="PROFILE • BIOGRAPHY" accentColor="#D4B46A" />
 
       {/* Header + Portrait */}
       <div
@@ -823,7 +830,7 @@ export const Scene6Biography: React.FC<{ durationFrames: number }> = ({ duration
           <div style={{ color: ISRAEL_COLORS.white, fontSize: 48, fontWeight: 900, lineHeight: 1.08, marginTop: 4 }}>
             GADI EISENKOT
           </div>
-          <div style={{ color: ISRAEL_COLORS.cyan, fontSize: 22, fontWeight: 700, marginTop: 6 }}>
+          <div style={{ color: "#D4B46A", fontSize: 22, fontWeight: 700, marginTop: 6 }}>
             From IDF Chief to Prime Minister
           </div>
         </div>
@@ -859,13 +866,13 @@ export const Scene6Biography: React.FC<{ durationFrames: number }> = ({ duration
                   minWidth: 146,
                   padding: "14px 12px",
                   borderRadius: 14,
-                  background: i === 4 ? ISRAEL_COLORS.gold : "rgba(0, 56, 184, 0.72)",
-                  border: `1.5px solid ${i === 4 ? ISRAEL_COLORS.white : ISRAEL_COLORS.cyan}`,
+                  background: i === 4 ? ISRAEL_COLORS.gold : "rgba(63, 74, 48, 0.88)",
+                  border: `1.5px solid ${i === 4 ? ISRAEL_COLORS.white : "#D4B46A"}`,
                   textAlign: "center",
                   fontFamily: ISRAEL_FONTS.heading,
                   fontSize: 24,
                   fontWeight: 900,
-                  color: i === 4 ? ISRAEL_COLORS.navyDeep : ISRAEL_COLORS.white,
+                  color: i === 4 ? "#141711" : ISRAEL_COLORS.white,
                 }}
               >
                 {m.year}
@@ -873,13 +880,13 @@ export const Scene6Biography: React.FC<{ durationFrames: number }> = ({ duration
               <div
                 style={{
                   flex: 1,
-                  background: "rgba(6, 20, 44, 0.88)",
+                  background: "rgba(22, 26, 18, 0.86)",
                   borderLeft: `4px solid ${ISRAEL_COLORS.gold}`,
                   borderRadius: 14,
                   padding: "14px 20px",
                 }}
               >
-                <div style={{ color: ISRAEL_COLORS.gold, fontSize: 17, fontWeight: 800, letterSpacing: 1.8 }}>
+                <div style={{ color: "#D4B46A", fontSize: 17, fontWeight: 800, letterSpacing: 1.8 }}>
                   {m.title}
                 </div>
                 <div style={{ color: ISRAEL_COLORS.white, fontSize: 25, fontWeight: 700, marginTop: 3 }}>
@@ -895,7 +902,7 @@ export const Scene6Biography: React.FC<{ durationFrames: number }> = ({ duration
 };
 
 /* ============================================================
-   SCENE 7: ABOUT ISRAEL – STATIC GK
+   SCENE 7: ABOUT ISRAEL – STATIC GK (WARM MEDITERRANEAN AMBER & GOLD)
    ============================================================ */
 export const Scene7StaticGK: React.FC<{ durationFrames: number }> = ({ durationFrames }) => {
   const frame = useCurrentFrame();
@@ -908,16 +915,18 @@ export const Scene7StaticGK: React.FC<{ durationFrames: number }> = ({ durationF
   ];
 
   return (
-    <AbsoluteFill style={{ backgroundColor: ISRAEL_COLORS.navyDeep }}>
+    <AbsoluteFill style={{ backgroundColor: "#1A1510" }}>
+      {/* Warm golden-hour Jerusalem preserved brightly */}
       <KenBurnsPhoto
         src={IMG.jerusalem}
         durationFrames={durationFrames}
         zoomFrom={1.03}
         zoomTo={1.12}
-        overlayGradient="linear-gradient(180deg, rgba(3,11,26,0.90) 0%, rgba(3,11,26,0.72) 50%, rgba(3,11,26,0.95) 100%)"
+        filter="contrast(1.08) saturate(1.18) brightness(0.84)"
+        overlayGradient="linear-gradient(180deg, rgba(24,18,12,0.72) 0%, rgba(24,18,12,0.44) 50%, rgba(22,16,10,0.84) 100%)"
       />
-      <NewsGridBackdrop accent="rgba(0, 56, 184, 0.25)" />
-      <BroadcastTag label="STATIC GK • ISRAEL" accentColor={ISRAEL_COLORS.cyan} />
+      <NewsGridBackdrop accent="rgba(252, 211, 77, 0.20)" />
+      <BroadcastTag label="STATIC GK • ISRAEL" accentColor={ISRAEL_COLORS.gold} />
 
       {/* Title + mini flag */}
       <div
@@ -935,7 +944,7 @@ export const Scene7StaticGK: React.FC<{ durationFrames: number }> = ({ durationF
           <div style={{ color: ISRAEL_COLORS.gold, fontSize: 22, fontWeight: 800, letterSpacing: 2.6 }}>
             EXAM ESSENTIALS
           </div>
-          <div style={{ color: ISRAEL_COLORS.white, fontSize: 52, fontWeight: 900, marginTop: 4 }}>
+          <div style={{ color: ISRAEL_COLORS.white, fontSize: 52, fontWeight: 900, marginTop: 4, textShadow: "0 4px 16px rgba(0,0,0,0.8)" }}>
             ABOUT ISRAEL
           </div>
         </div>
@@ -945,7 +954,7 @@ export const Scene7StaticGK: React.FC<{ durationFrames: number }> = ({ durationF
             height: 100,
             borderRadius: 14,
             overflow: "hidden",
-            border: "2px solid rgba(255,255,255,0.65)",
+            border: "2px solid rgba(255,255,255,0.75)",
             boxShadow: "0 8px 24px rgba(0,0,0,0.5)",
           }}
         >
@@ -974,8 +983,8 @@ export const Scene7StaticGK: React.FC<{ durationFrames: number }> = ({ durationF
                 display: "flex",
                 alignItems: "center",
                 gap: 24,
-                background: "rgba(5, 18, 42, 0.90)",
-                border: `2px solid ${ISRAEL_COLORS.gold}AA`,
+                background: "rgba(26, 20, 14, 0.86)",
+                border: `2px solid ${ISRAEL_COLORS.gold}CC`,
                 borderRadius: 24,
                 padding: 20,
                 boxShadow: "0 14px 36px rgba(0,0,0,0.55)",
@@ -992,7 +1001,7 @@ export const Scene7StaticGK: React.FC<{ durationFrames: number }> = ({ durationF
                   objectFit: "cover",
                   objectPosition: f.label === "PRESIDENT" ? "top center" : "center center",
                   flexShrink: 0,
-                  border: `1.5px solid ${ISRAEL_COLORS.cyan}`,
+                  border: `1.5px solid ${ISRAEL_COLORS.gold}`,
                 }}
               />
               <div>
@@ -1037,7 +1046,7 @@ export const Scene7StaticGK: React.FC<{ durationFrames: number }> = ({ durationF
 };
 
 /* ============================================================
-   SCENE 8: CAREERSCLOUD CLOSING CTA
+   SCENE 8: CAREERSCLOUD CLOSING — ROYAL SUNSET GOLD & TWILIGHT CHARCOAL
    ============================================================ */
 export const Scene8Closing: React.FC<{ durationFrames: number }> = ({ durationFrames }) => {
   const frame = useCurrentFrame();
@@ -1048,16 +1057,17 @@ export const Scene8Closing: React.FC<{ durationFrames: number }> = ({ durationFr
   const pulse = 1 + 0.035 * Math.sin((frame / fps) * Math.PI * 2.2);
 
   return (
-    <AbsoluteFill style={{ backgroundColor: ISRAEL_COLORS.navyDeep }}>
+    <AbsoluteFill style={{ backgroundColor: "#150F12" }}>
+      {/* Natural golden-hour Jerusalem finale (NO blue hue-rotate!) */}
       <KenBurnsPhoto
         src={IMG.jerusalem}
         durationFrames={durationFrames}
         zoomFrom={1.06}
         zoomTo={1.16}
-        filter="contrast(1.1) saturate(0.75) brightness(0.45) hue-rotate(190deg)"
-        overlayGradient="radial-gradient(circle at 50% 42%, rgba(0,56,184,0.34) 0%, rgba(3,11,26,0.92) 78%)"
+        filter="contrast(1.10) saturate(1.14) brightness(0.68)"
+        overlayGradient="radial-gradient(circle at 50% 42%, rgba(217,154,27,0.22) 0%, rgba(20,14,16,0.84) 78%)"
       />
-      <NewsGridBackdrop accent="rgba(252, 211, 77, 0.16)" />
+      <NewsGridBackdrop accent="rgba(252, 211, 77, 0.20)" />
 
       <AbsoluteFill
         style={{
@@ -1120,7 +1130,7 @@ export const Scene8Closing: React.FC<{ durationFrames: number }> = ({ durationFr
             padding: "16px 46px",
             borderRadius: 999,
             background: `linear-gradient(90deg, ${ISRAEL_COLORS.gold}, ${ISRAEL_COLORS.goldDeep})`,
-            color: ISRAEL_COLORS.navyDeep,
+            color: "#14100B",
             fontFamily: ISRAEL_FONTS.heading,
             fontSize: 28,
             fontWeight: 900,

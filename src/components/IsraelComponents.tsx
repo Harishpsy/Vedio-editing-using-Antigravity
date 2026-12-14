@@ -82,10 +82,10 @@ export const KenBurnsPhoto: React.FC<{
 };
 
 /**
- * Subtle broadcast documentary navy grid & ambient glow backdrop.
+ * Subtle broadcast documentary neutral grid & content-driven ambient glow backdrop.
  */
 export const NewsGridBackdrop: React.FC<{ accent?: string }> = ({
-  accent = "rgba(0, 56, 184, 0.22)",
+  accent = "rgba(252, 211, 77, 0.12)",
 }) => {
   return (
     <div
@@ -94,9 +94,9 @@ export const NewsGridBackdrop: React.FC<{ accent?: string }> = ({
         inset: 0,
         pointerEvents: "none",
         backgroundImage: `
-          radial-gradient(ellipse 80% 45% at 50% 25%, ${accent}, transparent 70%),
-          linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px)
+          radial-gradient(ellipse 85% 48% at 50% 24%, ${accent}, transparent 72%),
+          linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px)
         `,
         backgroundSize: "100% 100%, 72px 72px, 72px 72px",
       }}
@@ -126,7 +126,7 @@ export const BroadcastTag: React.FC<{
         gap: 12,
         padding: "10px 20px",
         borderRadius: 999,
-        background: "rgba(3, 11, 26, 0.84)",
+        background: "rgba(12, 13, 16, 0.84)",
         border: `1.5px solid ${accentColor}`,
         boxShadow: `0 6px 20px rgba(0,0,0,0.45)`,
         opacity: s,
@@ -371,8 +371,8 @@ export const ProgressiveSubtitles: React.FC<{
     >
       <div
         style={{
-          background: "rgba(3, 12, 28, 0.90)",
-          border: `1.5px solid rgba(252, 211, 77, 0.55)`,
+          background: "rgba(12, 13, 16, 0.88)",
+          border: `1.5px solid rgba(252, 211, 77, 0.58)`,
           borderRadius: 18,
           padding: "16px 30px",
           maxWidth: 820,
