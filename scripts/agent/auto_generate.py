@@ -198,6 +198,19 @@ def main() -> None:
     final_mp4 = os.path.join(ROOT_DIR, "output", slug, f"{slug}.mp4")
     print(f"\n[DONE] Final video ready: {final_mp4}", flush=True)
 
+    # Optional auto-delivery if TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID are set in .env
+    try:
+        from telegram_notify import notify_channel_video
+        srt_path = os.path.join(ROOT_DIR, "output", slug, "subtitles.srt")
+        notify_channel_video(
+            ROOT_DIR,
+            final_mp4,
+            caption=f"✅ {spec.get('title', slug)} — CareersCloud Current Affairs",
+            srt_path=srt_path,
+        )
+    except Exception:
+        pass
+
 
 if __name__ == "__main__":
     main()
