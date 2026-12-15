@@ -8,6 +8,8 @@ import { IssfEshaSinghVideo } from "./IssfEshaSinghVideo";
 import { SnowLeopardVideo } from "./SnowLeopardVideo";
 import { NorthEastDevVideo } from "./NorthEastDevVideo";
 import { IsraelPMVideo } from "./IsraelPMVideo";
+import { DholaviraVideo } from "./DholaviraVideo";
+import { DholaviraShortVideo } from "./DholaviraShortVideo";
 import {
   DEFAULT_DYNAMIC_PROPS,
   DynamicCurrentAffairsVideo,
@@ -22,6 +24,8 @@ import { ISSF_TIMELINE } from "./data/issfTimeline";
 import { SNOW_LEOPARD_TIMELINE } from "./data/snowLeopardTimeline";
 import { NE_TIMELINE } from "./data/northeastTimeline";
 import israelManifest from "./data/israelAudioManifest.json";
+import dholaviraManifest from "./data/dholaviraAudioManifest.json";
+import dholaviraShortManifest from "./data/dholaviraShortAudioManifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -44,6 +48,25 @@ export const RemotionRoot: React.FC = () => {
               height: 1920,
             };
           }}
+        />
+      </Folder>
+
+      <Folder name="Dholavira-Tourism-2026">
+        <Composition
+          id="DholaviraTourismShorts"
+          component={DholaviraVideo}
+          durationInFrames={dholaviraManifest.totalFrames}
+          fps={dholaviraManifest.fps}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="DholaviraShortReel"
+          component={DholaviraShortVideo}
+          durationInFrames={dholaviraShortManifest.totalFrames}
+          fps={dholaviraShortManifest.fps}
+          width={1080}
+          height={1920}
         />
       </Folder>
 

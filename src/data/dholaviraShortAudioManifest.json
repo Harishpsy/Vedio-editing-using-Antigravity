@@ -1,0 +1,1038 @@
+{
+  "fps": 30,
+  "totalSeconds": 40.946,
+  "totalFrames": 1228,
+  "scenes": {
+    "scene1": {
+      "startSec": 0.0,
+      "endSec": 1.0,
+      "durationSec": 1.0,
+      "startFrame": 0,
+      "endFrame": 30,
+      "durationFrames": 30
+    },
+    "scene2": {
+      "startSec": 1.0,
+      "endSec": 5.769,
+      "durationSec": 4.769,
+      "voStartSec": 1.2,
+      "voDurationSec": 4.219,
+      "startFrame": 30,
+      "endFrame": 173,
+      "durationFrames": 143
+    },
+    "scene3": {
+      "startSec": 5.769,
+      "endSec": 13.991,
+      "durationSec": 8.222,
+      "voStartSec": 5.969,
+      "voDurationSec": 7.672,
+      "startFrame": 173,
+      "endFrame": 420,
+      "durationFrames": 247
+    },
+    "scene4": {
+      "startSec": 13.991,
+      "endSec": 21.725,
+      "durationSec": 7.734,
+      "voStartSec": 14.191,
+      "voDurationSec": 7.184,
+      "startFrame": 420,
+      "endFrame": 652,
+      "durationFrames": 232
+    },
+    "scene5": {
+      "startSec": 21.725,
+      "endSec": 25.839,
+      "durationSec": 4.114,
+      "voStartSec": 21.925,
+      "voDurationSec": 3.564,
+      "startFrame": 652,
+      "endFrame": 775,
+      "durationFrames": 123
+    },
+    "scene6": {
+      "startSec": 25.839,
+      "endSec": 31.427,
+      "durationSec": 5.588,
+      "voStartSec": 26.039,
+      "voDurationSec": 5.038,
+      "startFrame": 775,
+      "endFrame": 943,
+      "durationFrames": 168
+    },
+    "scene8": {
+      "startSec": 31.427,
+      "endSec": 37.454,
+      "durationSec": 6.027,
+      "voStartSec": 31.627,
+      "voDurationSec": 5.477,
+      "startFrame": 943,
+      "endFrame": 1124,
+      "durationFrames": 181
+    },
+    "scene9": {
+      "startSec": 37.454,
+      "endSec": 40.946,
+      "durationSec": 3.492,
+      "voStartSec": 37.704,
+      "voDurationSec": 2.092,
+      "startFrame": 1124,
+      "endFrame": 1228,
+      "durationFrames": 104
+    }
+  },
+  "subtitleChunks": [
+    {
+      "startFrame": 36,
+      "endFrame": 91,
+      "startSec": 1.2,
+      "endSec": 3.049,
+      "words": [
+        {
+          "word": "UN",
+          "tag": "gold",
+          "startSec": 1.2,
+          "endSec": 1.381,
+          "startFrame": 36,
+          "endFrame": 41
+        },
+        {
+          "word": "Tourism",
+          "tag": "gold",
+          "startSec": 1.381,
+          "endSec": 1.798,
+          "startFrame": 41,
+          "endFrame": 54
+        },
+        {
+          "word": "has",
+          "tag": "normal",
+          "startSec": 1.798,
+          "endSec": 2.026,
+          "startFrame": 54,
+          "endFrame": 61
+        },
+        {
+          "word": "recognised",
+          "tag": "normal",
+          "startSec": 2.026,
+          "endSec": 2.585,
+          "startFrame": 61,
+          "endFrame": 78
+        },
+        {
+          "word": "Gujarat's",
+          "tag": "gold",
+          "startSec": 2.585,
+          "endSec": 3.049,
+          "startFrame": 78,
+          "endFrame": 91
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 91,
+      "endFrame": 137,
+      "startSec": 3.049,
+      "endSec": 4.567,
+      "words": [
+        {
+          "word": "Dholavira",
+          "tag": "gold",
+          "startSec": 3.049,
+          "endSec": 3.56,
+          "startFrame": 91,
+          "endFrame": 107
+        },
+        {
+          "word": "as",
+          "tag": "normal",
+          "startSec": 3.56,
+          "endSec": 3.741,
+          "startFrame": 107,
+          "endFrame": 112
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 3.741,
+          "endSec": 3.875,
+          "startFrame": 112,
+          "endFrame": 116
+        },
+        {
+          "word": "Best",
+          "tag": "gold",
+          "startSec": 3.875,
+          "endSec": 4.15,
+          "startFrame": 116,
+          "endFrame": 125
+        },
+        {
+          "word": "Tourism",
+          "tag": "gold",
+          "startSec": 4.15,
+          "endSec": 4.567,
+          "startFrame": 125,
+          "endFrame": 137
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 137,
+      "endFrame": 163,
+      "startSec": 4.567,
+      "endSec": 5.419,
+      "words": [
+        {
+          "word": "Village",
+          "tag": "gold",
+          "startSec": 4.567,
+          "endSec": 4.984,
+          "startFrame": 137,
+          "endFrame": 150
+        },
+        {
+          "word": "2026.",
+          "tag": "gold",
+          "startSec": 4.984,
+          "endSec": 5.419,
+          "startFrame": 150,
+          "endFrame": 163
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 179,
+      "endFrame": 226,
+      "startSec": 5.969,
+      "endSec": 7.521,
+      "words": [
+        {
+          "word": "Announced",
+          "tag": "normal",
+          "startSec": 5.969,
+          "endSec": 6.508,
+          "startFrame": 179,
+          "endFrame": 195
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 6.508,
+          "endSec": 6.699,
+          "startFrame": 195,
+          "endFrame": 201
+        },
+        {
+          "word": "Buenos",
+          "tag": "gold",
+          "startSec": 6.699,
+          "endSec": 7.089,
+          "startFrame": 201,
+          "endFrame": 213
+        },
+        {
+          "word": "Aires,",
+          "tag": "gold",
+          "startSec": 7.089,
+          "endSec": 7.521,
+          "startFrame": 213,
+          "endFrame": 226
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 226,
+      "endFrame": 267,
+      "startSec": 7.521,
+      "endSec": 8.916,
+      "words": [
+        {
+          "word": "Argentina,",
+          "tag": "gold",
+          "startSec": 7.521,
+          "endSec": 8.152,
+          "startFrame": 226,
+          "endFrame": 245
+        },
+        {
+          "word": "from",
+          "tag": "normal",
+          "startSec": 8.152,
+          "endSec": 8.442,
+          "startFrame": 245,
+          "endFrame": 253
+        },
+        {
+          "word": "1",
+          "tag": "cyan",
+          "startSec": 8.442,
+          "endSec": 8.584,
+          "startFrame": 253,
+          "endFrame": 258
+        },
+        {
+          "word": "to",
+          "tag": "cyan",
+          "startSec": 8.584,
+          "endSec": 8.775,
+          "startFrame": 258,
+          "endFrame": 263
+        },
+        {
+          "word": "3",
+          "tag": "cyan",
+          "startSec": 8.775,
+          "endSec": 8.916,
+          "startFrame": 263,
+          "endFrame": 267
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 267,
+      "endFrame": 323,
+      "startSec": 8.916,
+      "endSec": 10.759,
+      "words": [
+        {
+          "word": "December",
+          "tag": "cyan",
+          "startSec": 8.916,
+          "endSec": 9.406,
+          "startFrame": 267,
+          "endFrame": 282
+        },
+        {
+          "word": "2026:",
+          "tag": "cyan",
+          "startSec": 9.406,
+          "endSec": 9.788,
+          "startFrame": 282,
+          "endFrame": 294
+        },
+        {
+          "word": "49",
+          "tag": "cyan",
+          "startSec": 9.788,
+          "endSec": 9.979,
+          "startFrame": 294,
+          "endFrame": 299
+        },
+        {
+          "word": "villages",
+          "tag": "cyan",
+          "startSec": 9.979,
+          "endSec": 10.468,
+          "startFrame": 299,
+          "endFrame": 314
+        },
+        {
+          "word": "from",
+          "tag": "normal",
+          "startSec": 10.468,
+          "endSec": 10.759,
+          "startFrame": 314,
+          "endFrame": 323
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 323,
+      "endFrame": 368,
+      "startSec": 10.759,
+      "endSec": 12.253,
+      "words": [
+        {
+          "word": "26",
+          "tag": "cyan",
+          "startSec": 10.759,
+          "endSec": 10.95,
+          "startFrame": 323,
+          "endFrame": 328
+        },
+        {
+          "word": "countries,",
+          "tag": "cyan",
+          "startSec": 10.95,
+          "endSec": 11.581,
+          "startFrame": 328,
+          "endFrame": 347
+        },
+        {
+          "word": "plus",
+          "tag": "normal",
+          "startSec": 11.581,
+          "endSec": 11.871,
+          "startFrame": 347,
+          "endFrame": 356
+        },
+        {
+          "word": "20",
+          "tag": "cyan",
+          "startSec": 11.871,
+          "endSec": 12.062,
+          "startFrame": 356,
+          "endFrame": 362
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 12.062,
+          "endSec": 12.253,
+          "startFrame": 362,
+          "endFrame": 368
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 368,
+      "endFrame": 409,
+      "startSec": 12.253,
+      "endSec": 13.641,
+      "words": [
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 12.253,
+          "endSec": 12.494,
+          "startFrame": 368,
+          "endFrame": 375
+        },
+        {
+          "word": "Upgrade",
+          "tag": "gold",
+          "startSec": 12.494,
+          "endSec": 12.934,
+          "startFrame": 375,
+          "endFrame": 388
+        },
+        {
+          "word": "Programme.",
+          "tag": "gold",
+          "startSec": 12.934,
+          "endSec": 13.641,
+          "startFrame": 388,
+          "endFrame": 409
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 426,
+      "endFrame": 482,
+      "startSec": 14.191,
+      "endSec": 16.072,
+      "words": [
+        {
+          "word": "From",
+          "tag": "normal",
+          "startSec": 14.191,
+          "endSec": 14.481,
+          "startFrame": 426,
+          "endFrame": 434
+        },
+        {
+          "word": "India:",
+          "tag": "normal",
+          "startSec": 14.481,
+          "endSec": 14.912,
+          "startFrame": 434,
+          "endFrame": 447
+        },
+        {
+          "word": "Dholavira",
+          "tag": "gold",
+          "startSec": 14.912,
+          "endSec": 15.45,
+          "startFrame": 447,
+          "endFrame": 464
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 15.45,
+          "endSec": 15.641,
+          "startFrame": 464,
+          "endFrame": 469
+        },
+        {
+          "word": "Kutch,",
+          "tag": "gold",
+          "startSec": 15.641,
+          "endSec": 16.072,
+          "startFrame": 469,
+          "endFrame": 482
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 482,
+      "endFrame": 540,
+      "startSec": 16.072,
+      "endSec": 18.003,
+      "words": [
+        {
+          "word": "Gujarat,",
+          "tag": "gold",
+          "startSec": 16.072,
+          "endSec": 16.602,
+          "startFrame": 482,
+          "endFrame": 498
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 16.602,
+          "endSec": 16.744,
+          "startFrame": 498,
+          "endFrame": 502
+        },
+        {
+          "word": "Harappan",
+          "tag": "gold",
+          "startSec": 16.744,
+          "endSec": 17.232,
+          "startFrame": 502,
+          "endFrame": 517
+        },
+        {
+          "word": "UNESCO",
+          "tag": "gold",
+          "startSec": 17.232,
+          "endSec": 17.621,
+          "startFrame": 517,
+          "endFrame": 529
+        },
+        {
+          "word": "site,",
+          "tag": "normal",
+          "startSec": 17.621,
+          "endSec": 18.003,
+          "startFrame": 529,
+          "endFrame": 540
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 540,
+      "endFrame": 590,
+      "startSec": 18.003,
+      "endSec": 19.651,
+      "words": [
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 18.003,
+          "endSec": 18.243,
+          "startFrame": 540,
+          "endFrame": 547
+        },
+        {
+          "word": "Shibot",
+          "tag": "gold",
+          "startSec": 18.243,
+          "endSec": 18.632,
+          "startFrame": 547,
+          "endFrame": 559
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 18.632,
+          "endSec": 18.823,
+          "startFrame": 559,
+          "endFrame": 565
+        },
+        {
+          "word": "Andhra",
+          "tag": "gold",
+          "startSec": 18.823,
+          "endSec": 19.212,
+          "startFrame": 565,
+          "endFrame": 576
+        },
+        {
+          "word": "Pradesh",
+          "tag": "gold",
+          "startSec": 19.212,
+          "endSec": 19.651,
+          "startFrame": 576,
+          "endFrame": 590
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 590,
+      "endFrame": 641,
+      "startSec": 19.651,
+      "endSec": 21.375,
+      "words": [
+        {
+          "word": "under",
+          "tag": "normal",
+          "startSec": 19.651,
+          "endSec": 19.991,
+          "startFrame": 590,
+          "endFrame": 600
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 19.991,
+          "endSec": 20.231,
+          "startFrame": 600,
+          "endFrame": 607
+        },
+        {
+          "word": "Upgrade",
+          "tag": "gold",
+          "startSec": 20.231,
+          "endSec": 20.67,
+          "startFrame": 607,
+          "endFrame": 620
+        },
+        {
+          "word": "Programme.",
+          "tag": "gold",
+          "startSec": 20.67,
+          "endSec": 21.375,
+          "startFrame": 620,
+          "endFrame": 641
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 658,
+      "endFrame": 710,
+      "startSec": 21.925,
+      "endSec": 23.676,
+      "words": [
+        {
+          "word": "India's",
+          "tag": "normal",
+          "startSec": 21.925,
+          "endSec": 22.277,
+          "startFrame": 658,
+          "endFrame": 668
+        },
+        {
+          "word": "winners:",
+          "tag": "normal",
+          "startSec": 22.277,
+          "endSec": 22.756,
+          "startFrame": 668,
+          "endFrame": 683
+        },
+        {
+          "word": "Pochampally",
+          "tag": "gold",
+          "startSec": 22.756,
+          "endSec": 23.332,
+          "startFrame": 683,
+          "endFrame": 700
+        },
+        {
+          "word": "2021,",
+          "tag": "cyan",
+          "startSec": 23.332,
+          "endSec": 23.676,
+          "startFrame": 700,
+          "endFrame": 710
+        }
+      ],
+      "sceneId": "scene5"
+    },
+    {
+      "startFrame": 710,
+      "endFrame": 765,
+      "startSec": 23.676,
+      "endSec": 25.489,
+      "words": [
+        {
+          "word": "Dhordo",
+          "tag": "gold",
+          "startSec": 23.676,
+          "endSec": 24.028,
+          "startFrame": 710,
+          "endFrame": 721
+        },
+        {
+          "word": "2023,",
+          "tag": "cyan",
+          "startSec": 24.028,
+          "endSec": 24.372,
+          "startFrame": 721,
+          "endFrame": 731
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 24.372,
+          "endSec": 24.59,
+          "startFrame": 731,
+          "endFrame": 738
+        },
+        {
+          "word": "Dholavira",
+          "tag": "gold",
+          "startSec": 24.59,
+          "endSec": 25.076,
+          "startFrame": 738,
+          "endFrame": 752
+        },
+        {
+          "word": "2026.",
+          "tag": "cyan",
+          "startSec": 25.076,
+          "endSec": 25.489,
+          "startFrame": 752,
+          "endFrame": 765
+        }
+      ],
+      "sceneId": "scene5"
+    },
+    {
+      "startFrame": 781,
+      "endFrame": 812,
+      "startSec": 26.039,
+      "endSec": 27.076,
+      "words": [
+        {
+          "word": "Launched",
+          "tag": "normal",
+          "startSec": 26.039,
+          "endSec": 26.516,
+          "startFrame": 781,
+          "endFrame": 795
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 26.516,
+          "endSec": 26.703,
+          "startFrame": 795,
+          "endFrame": 801
+        },
+        {
+          "word": "2021,",
+          "tag": "cyan",
+          "startSec": 26.703,
+          "endSec": 27.076,
+          "startFrame": 801,
+          "endFrame": 812
+        }
+      ],
+      "sceneId": "scene6"
+    },
+    {
+      "startFrame": 812,
+      "endFrame": 861,
+      "startSec": 27.076,
+      "endSec": 28.687,
+      "words": [
+        {
+          "word": "countries",
+          "tag": "normal",
+          "startSec": 27.076,
+          "endSec": 27.602,
+          "startFrame": 812,
+          "endFrame": 828
+        },
+        {
+          "word": "can",
+          "tag": "normal",
+          "startSec": 27.602,
+          "endSec": 27.837,
+          "startFrame": 828,
+          "endFrame": 835
+        },
+        {
+          "word": "nominate",
+          "tag": "normal",
+          "startSec": 27.837,
+          "endSec": 28.314,
+          "startFrame": 835,
+          "endFrame": 849
+        },
+        {
+          "word": "up",
+          "tag": "normal",
+          "startSec": 28.314,
+          "endSec": 28.5,
+          "startFrame": 849,
+          "endFrame": 855
+        },
+        {
+          "word": "to",
+          "tag": "normal",
+          "startSec": 28.5,
+          "endSec": 28.687,
+          "startFrame": 855,
+          "endFrame": 861
+        }
+      ],
+      "sceneId": "scene6"
+    },
+    {
+      "startFrame": 861,
+      "endFrame": 893,
+      "startSec": 28.687,
+      "endSec": 29.772,
+      "words": [
+        {
+          "word": "8",
+          "tag": "cyan",
+          "startSec": 28.687,
+          "endSec": 28.825,
+          "startFrame": 861,
+          "endFrame": 865
+        },
+        {
+          "word": "villages",
+          "tag": "normal",
+          "startSec": 28.825,
+          "endSec": 29.302,
+          "startFrame": 865,
+          "endFrame": 879
+        },
+        {
+          "word": "yearly,",
+          "tag": "normal",
+          "startSec": 29.302,
+          "endSec": 29.772,
+          "startFrame": 879,
+          "endFrame": 893
+        }
+      ],
+      "sceneId": "scene6"
+    },
+    {
+      "startFrame": 893,
+      "endFrame": 932,
+      "startSec": 29.772,
+      "endSec": 31.077,
+      "words": [
+        {
+          "word": "max",
+          "tag": "normal",
+          "startSec": 29.772,
+          "endSec": 30.007,
+          "startFrame": 893,
+          "endFrame": 900
+        },
+        {
+          "word": "population",
+          "tag": "normal",
+          "startSec": 30.007,
+          "endSec": 30.581,
+          "startFrame": 900,
+          "endFrame": 917
+        },
+        {
+          "word": "15,000.",
+          "tag": "cyan",
+          "startSec": 30.581,
+          "endSec": 31.077,
+          "startFrame": 917,
+          "endFrame": 932
+        }
+      ],
+      "sceneId": "scene6"
+    },
+    {
+      "startFrame": 949,
+      "endFrame": 1017,
+      "startSec": 31.627,
+      "endSec": 33.891,
+      "words": [
+        {
+          "word": "UN",
+          "tag": "gold",
+          "startSec": 31.627,
+          "endSec": 31.821,
+          "startFrame": 949,
+          "endFrame": 955
+        },
+        {
+          "word": "Tourism:",
+          "tag": "gold",
+          "startSec": 31.821,
+          "endSec": 32.357,
+          "startFrame": 955,
+          "endFrame": 971
+        },
+        {
+          "word": "Secretary-General",
+          "tag": "normal",
+          "startSec": 32.357,
+          "endSec": 33.253,
+          "startFrame": 971,
+          "endFrame": 998
+        },
+        {
+          "word": "Shaikha",
+          "tag": "gold",
+          "startSec": 33.253,
+          "endSec": 33.698,
+          "startFrame": 998,
+          "endFrame": 1011
+        },
+        {
+          "word": "Al",
+          "tag": "gold",
+          "startSec": 33.698,
+          "endSec": 33.891,
+          "startFrame": 1011,
+          "endFrame": 1017
+        }
+      ],
+      "sceneId": "scene8"
+    },
+    {
+      "startFrame": 1017,
+      "endFrame": 1067,
+      "startSec": 33.891,
+      "endSec": 35.559,
+      "words": [
+        {
+          "word": "Nuwais,",
+          "tag": "gold",
+          "startSec": 33.891,
+          "endSec": 34.377,
+          "startFrame": 1017,
+          "endFrame": 1031
+        },
+        {
+          "word": "headquarters",
+          "tag": "normal",
+          "startSec": 34.377,
+          "endSec": 35.073,
+          "startFrame": 1031,
+          "endFrame": 1052
+        },
+        {
+          "word": "Madrid,",
+          "tag": "gold",
+          "startSec": 35.073,
+          "endSec": 35.559,
+          "startFrame": 1052,
+          "endFrame": 1067
+        }
+      ],
+      "sceneId": "scene8"
+    },
+    {
+      "startFrame": 1067,
+      "endFrame": 1113,
+      "startSec": 35.559,
+      "endSec": 37.104,
+      "words": [
+        {
+          "word": "Spain,",
+          "tag": "gold",
+          "startSec": 35.559,
+          "endSec": 35.996,
+          "startFrame": 1067,
+          "endFrame": 1080
+        },
+        {
+          "word": "established",
+          "tag": "normal",
+          "startSec": 35.996,
+          "endSec": 36.641,
+          "startFrame": 1080,
+          "endFrame": 1099
+        },
+        {
+          "word": "1975.",
+          "tag": "cyan",
+          "startSec": 36.641,
+          "endSec": 37.104,
+          "startFrame": 1099,
+          "endFrame": 1113
+        }
+      ],
+      "sceneId": "scene8"
+    },
+    {
+      "startFrame": 1131,
+      "endFrame": 1180,
+      "startSec": 37.704,
+      "endSec": 39.318,
+      "words": [
+        {
+          "word": "Follow",
+          "tag": "normal",
+          "startSec": 37.704,
+          "endSec": 38.011,
+          "startFrame": 1131,
+          "endFrame": 1140
+        },
+        {
+          "word": "CareersCloud",
+          "tag": "gold",
+          "startSec": 38.011,
+          "endSec": 38.553,
+          "startFrame": 1140,
+          "endFrame": 1157
+        },
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 38.553,
+          "endSec": 38.743,
+          "startFrame": 1157,
+          "endFrame": 1162
+        },
+        {
+          "word": "more",
+          "tag": "normal",
+          "startSec": 38.743,
+          "endSec": 38.971,
+          "startFrame": 1162,
+          "endFrame": 1169
+        },
+        {
+          "word": "current",
+          "tag": "normal",
+          "startSec": 38.971,
+          "endSec": 39.318,
+          "startFrame": 1169,
+          "endFrame": 1180
+        }
+      ],
+      "sceneId": "scene9"
+    },
+    {
+      "startFrame": 1180,
+      "endFrame": 1194,
+      "startSec": 39.318,
+      "endSec": 39.796,
+      "words": [
+        {
+          "word": "affairs.",
+          "tag": "normal",
+          "startSec": 39.318,
+          "endSec": 39.796,
+          "startFrame": 1180,
+          "endFrame": 1194
+        }
+      ],
+      "sceneId": "scene9"
+    }
+  ]
+}
