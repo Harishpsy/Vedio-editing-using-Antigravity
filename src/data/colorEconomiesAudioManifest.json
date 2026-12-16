@@ -1,0 +1,7793 @@
+{
+  "fps": 30,
+  "totalFrames": 21881,
+  "totalDurationSec": 729.37,
+  "bgMusicFile": "assets/audio/color_economies/bg_music.wav",
+  "segments": [
+    {
+      "id": "hook",
+      "chapter": "OPENING",
+      "label": "Colour-Coded Economic Frameworks",
+      "accent": "#F59E0B",
+      "wavFile": "assets/audio/color_economies/hook.wav",
+      "startFrame": 0,
+      "durationFrames": 1274,
+      "durationSec": 42.476,
+      "text": "Welcome to a complete Static GK documentary on Colour-Coded Economic Frameworks \u2014 understanding twelve different colour economies. Colour-coded economies are conceptual frameworks that use colours to represent economic activities, development models, and sectoral priorities. They help explain the relationship between economic growth, environmental sustainability, technological innovation, social inclusion, and resource utilisation. Before we begin, keep one important qualification in mind for competitive exams: these classifications are not universally standardised. Their meanings may vary across institutions and policy contexts.",
+      "keywords": [
+        "Colour-Coded Economic Frameworks",
+        "twelve different colour economies",
+        "economic growth",
+        "environmental sustainability",
+        "technological innovation",
+        "social inclusion",
+        "resource utilisation",
+        "not universally standardised"
+      ],
+      "words": [
+        {
+          "word": "Welcome",
+          "start": 0.45,
+          "end": 0.96
+        },
+        {
+          "word": "to",
+          "start": 0.96,
+          "end": 1.106
+        },
+        {
+          "word": "a",
+          "start": 1.106,
+          "end": 1.252
+        },
+        {
+          "word": "complete",
+          "start": 1.252,
+          "end": 1.834
+        },
+        {
+          "word": "Static",
+          "start": 1.834,
+          "end": 2.272
+        },
+        {
+          "word": "GK",
+          "start": 2.272,
+          "end": 2.417
+        },
+        {
+          "word": "documentary",
+          "start": 2.417,
+          "end": 3.219
+        },
+        {
+          "word": "on",
+          "start": 3.219,
+          "end": 3.365
+        },
+        {
+          "word": "Colour-Coded",
+          "start": 3.365,
+          "end": 4.166
+        },
+        {
+          "word": "Economic",
+          "start": 4.166,
+          "end": 4.749
+        },
+        {
+          "word": "Frameworks",
+          "start": 4.749,
+          "end": 5.478
+        },
+        {
+          "word": "\u2014",
+          "start": 5.478,
+          "end": 5.623
+        },
+        {
+          "word": "understanding",
+          "start": 5.623,
+          "end": 6.571
+        },
+        {
+          "word": "twelve",
+          "start": 6.571,
+          "end": 7.008
+        },
+        {
+          "word": "different",
+          "start": 7.008,
+          "end": 7.664
+        },
+        {
+          "word": "colour",
+          "start": 7.664,
+          "end": 8.101
+        },
+        {
+          "word": "economies.",
+          "start": 8.101,
+          "end": 8.939
+        },
+        {
+          "word": "Colour-coded",
+          "start": 8.939,
+          "end": 9.74
+        },
+        {
+          "word": "economies",
+          "start": 9.74,
+          "end": 10.396
+        },
+        {
+          "word": "are",
+          "start": 10.396,
+          "end": 10.615
+        },
+        {
+          "word": "conceptual",
+          "start": 10.615,
+          "end": 11.343
+        },
+        {
+          "word": "frameworks",
+          "start": 11.343,
+          "end": 12.072
+        },
+        {
+          "word": "that",
+          "start": 12.072,
+          "end": 12.363
+        },
+        {
+          "word": "use",
+          "start": 12.363,
+          "end": 12.582
+        },
+        {
+          "word": "colours",
+          "start": 12.582,
+          "end": 13.092
+        },
+        {
+          "word": "to",
+          "start": 13.092,
+          "end": 13.238
+        },
+        {
+          "word": "represent",
+          "start": 13.238,
+          "end": 13.894
+        },
+        {
+          "word": "economic",
+          "start": 13.894,
+          "end": 14.476
+        },
+        {
+          "word": "activities,",
+          "start": 14.476,
+          "end": 15.263
+        },
+        {
+          "word": "development",
+          "start": 15.263,
+          "end": 16.065
+        },
+        {
+          "word": "models,",
+          "start": 16.065,
+          "end": 16.56
+        },
+        {
+          "word": "and",
+          "start": 16.56,
+          "end": 16.779
+        },
+        {
+          "word": "sectoral",
+          "start": 16.779,
+          "end": 17.362
+        },
+        {
+          "word": "priorities.",
+          "start": 17.362,
+          "end": 18.273
+        },
+        {
+          "word": "They",
+          "start": 18.273,
+          "end": 18.564
+        },
+        {
+          "word": "help",
+          "start": 18.564,
+          "end": 18.856
+        },
+        {
+          "word": "explain",
+          "start": 18.856,
+          "end": 19.366
+        },
+        {
+          "word": "the",
+          "start": 19.366,
+          "end": 19.584
+        },
+        {
+          "word": "relationship",
+          "start": 19.584,
+          "end": 20.459
+        },
+        {
+          "word": "between",
+          "start": 20.459,
+          "end": 20.969
+        },
+        {
+          "word": "economic",
+          "start": 20.969,
+          "end": 21.552
+        },
+        {
+          "word": "growth,",
+          "start": 21.552,
+          "end": 22.047
+        },
+        {
+          "word": "environmental",
+          "start": 22.047,
+          "end": 22.994
+        },
+        {
+          "word": "sustainability,",
+          "start": 22.994,
+          "end": 24.073
+        },
+        {
+          "word": "technological",
+          "start": 24.073,
+          "end": 25.02
+        },
+        {
+          "word": "innovation,",
+          "start": 25.02,
+          "end": 25.807
+        },
+        {
+          "word": "social",
+          "start": 25.807,
+          "end": 26.244
+        },
+        {
+          "word": "inclusion,",
+          "start": 26.244,
+          "end": 26.958
+        },
+        {
+          "word": "and",
+          "start": 26.958,
+          "end": 27.177
+        },
+        {
+          "word": "resource",
+          "start": 27.177,
+          "end": 27.76
+        },
+        {
+          "word": "utilisation.",
+          "start": 27.76,
+          "end": 28.743
+        },
+        {
+          "word": "Before",
+          "start": 28.743,
+          "end": 29.181
+        },
+        {
+          "word": "we",
+          "start": 29.181,
+          "end": 29.326
+        },
+        {
+          "word": "begin,",
+          "start": 29.326,
+          "end": 29.749
+        },
+        {
+          "word": "keep",
+          "start": 29.749,
+          "end": 30.04
+        },
+        {
+          "word": "one",
+          "start": 30.04,
+          "end": 30.259
+        },
+        {
+          "word": "important",
+          "start": 30.259,
+          "end": 30.915
+        },
+        {
+          "word": "qualification",
+          "start": 30.915,
+          "end": 31.862
+        },
+        {
+          "word": "in",
+          "start": 31.862,
+          "end": 32.008
+        },
+        {
+          "word": "mind",
+          "start": 32.008,
+          "end": 32.299
+        },
+        {
+          "word": "for",
+          "start": 32.299,
+          "end": 32.518
+        },
+        {
+          "word": "competitive",
+          "start": 32.518,
+          "end": 33.319
+        },
+        {
+          "word": "exams:",
+          "start": 33.319,
+          "end": 33.684
+        },
+        {
+          "word": "these",
+          "start": 33.684,
+          "end": 34.048
+        },
+        {
+          "word": "classifications",
+          "start": 34.048,
+          "end": 35.141
+        },
+        {
+          "word": "are",
+          "start": 35.141,
+          "end": 35.36
+        },
+        {
+          "word": "not",
+          "start": 35.36,
+          "end": 35.578
+        },
+        {
+          "word": "universally",
+          "start": 35.578,
+          "end": 36.38
+        },
+        {
+          "word": "standardised.",
+          "start": 36.38,
+          "end": 37.436
+        },
+        {
+          "word": "Their",
+          "start": 37.436,
+          "end": 37.801
+        },
+        {
+          "word": "meanings",
+          "start": 37.801,
+          "end": 38.383
+        },
+        {
+          "word": "may",
+          "start": 38.383,
+          "end": 38.602
+        },
+        {
+          "word": "vary",
+          "start": 38.602,
+          "end": 38.894
+        },
+        {
+          "word": "across",
+          "start": 38.894,
+          "end": 39.331
+        },
+        {
+          "word": "institutions",
+          "start": 39.331,
+          "end": 40.205
+        },
+        {
+          "word": "and",
+          "start": 40.205,
+          "end": 40.424
+        },
+        {
+          "word": "policy",
+          "start": 40.424,
+          "end": 40.861
+        },
+        {
+          "word": "contexts.",
+          "start": 40.861,
+          "end": 41.626
+        }
+      ]
+    },
+    {
+      "id": "channel_intro",
+      "chapter": "INTRO",
+      "label": "AffairsCloud \u00d7 CareersCloud",
+      "accent": "#38BDF8",
+      "wavFile": "assets/audio/color_economies/channel_intro.wav",
+      "startFrame": 1274,
+      "durationFrames": 1131,
+      "durationSec": 37.695,
+      "text": "Preparing for Banking, Insurance, or other competitive exams? Welcome to AffairsCloud Youtube channel\u2014 your platform for Current Affairs and exam preparation since 2014. On this channel, we regularly upload videos on Current Affairs, Banking Awareness, and important exam-related topics. For detailed PDFs, handwritten notes, and practice quizzes, explore our paid courses at careerscloud.in or through the CareersCloud Android App. For support, check the contact details in the video description. Stay updated. Stay prepared. Learn with CareersCloud!",
+      "keywords": [
+        "AffairsCloud Youtube channel",
+        "since 2014",
+        "careerscloud.in",
+        "CareersCloud Android App",
+        "Learn with CareersCloud"
+      ],
+      "words": [
+        {
+          "word": "Preparing",
+          "start": 0.45,
+          "end": 1.128
+        },
+        {
+          "word": "for",
+          "start": 1.128,
+          "end": 1.354
+        },
+        {
+          "word": "Banking,",
+          "start": 1.354,
+          "end": 1.941
+        },
+        {
+          "word": "Insurance,",
+          "start": 1.941,
+          "end": 2.679
+        },
+        {
+          "word": "or",
+          "start": 2.679,
+          "end": 2.83
+        },
+        {
+          "word": "other",
+          "start": 2.83,
+          "end": 3.207
+        },
+        {
+          "word": "competitive",
+          "start": 3.207,
+          "end": 4.035
+        },
+        {
+          "word": "exams?",
+          "start": 4.035,
+          "end": 4.6
+        },
+        {
+          "word": "Welcome",
+          "start": 4.6,
+          "end": 5.127
+        },
+        {
+          "word": "to",
+          "start": 5.127,
+          "end": 5.278
+        },
+        {
+          "word": "AffairsCloud",
+          "start": 5.278,
+          "end": 6.182
+        },
+        {
+          "word": "Youtube",
+          "start": 6.182,
+          "end": 6.709
+        },
+        {
+          "word": "channel\u2014",
+          "start": 6.709,
+          "end": 7.236
+        },
+        {
+          "word": "your",
+          "start": 7.236,
+          "end": 7.538
+        },
+        {
+          "word": "platform",
+          "start": 7.538,
+          "end": 8.14
+        },
+        {
+          "word": "for",
+          "start": 8.14,
+          "end": 8.366
+        },
+        {
+          "word": "Current",
+          "start": 8.366,
+          "end": 8.893
+        },
+        {
+          "word": "Affairs",
+          "start": 8.893,
+          "end": 9.421
+        },
+        {
+          "word": "and",
+          "start": 9.421,
+          "end": 9.647
+        },
+        {
+          "word": "exam",
+          "start": 9.647,
+          "end": 9.948
+        },
+        {
+          "word": "preparation",
+          "start": 9.948,
+          "end": 10.776
+        },
+        {
+          "word": "since",
+          "start": 10.776,
+          "end": 11.153
+        },
+        {
+          "word": "2014.",
+          "start": 11.153,
+          "end": 11.643
+        },
+        {
+          "word": "On",
+          "start": 11.643,
+          "end": 11.793
+        },
+        {
+          "word": "this",
+          "start": 11.793,
+          "end": 12.094
+        },
+        {
+          "word": "channel,",
+          "start": 12.094,
+          "end": 12.682
+        },
+        {
+          "word": "we",
+          "start": 12.682,
+          "end": 12.833
+        },
+        {
+          "word": "regularly",
+          "start": 12.833,
+          "end": 13.51
+        },
+        {
+          "word": "upload",
+          "start": 13.51,
+          "end": 13.962
+        },
+        {
+          "word": "videos",
+          "start": 13.962,
+          "end": 14.414
+        },
+        {
+          "word": "on",
+          "start": 14.414,
+          "end": 14.565
+        },
+        {
+          "word": "Current",
+          "start": 14.565,
+          "end": 15.092
+        },
+        {
+          "word": "Affairs,",
+          "start": 15.092,
+          "end": 15.68
+        },
+        {
+          "word": "Banking",
+          "start": 15.68,
+          "end": 16.207
+        },
+        {
+          "word": "Awareness,",
+          "start": 16.207,
+          "end": 16.945
+        },
+        {
+          "word": "and",
+          "start": 16.945,
+          "end": 17.171
+        },
+        {
+          "word": "important",
+          "start": 17.171,
+          "end": 17.849
+        },
+        {
+          "word": "exam-related",
+          "start": 17.849,
+          "end": 18.677
+        },
+        {
+          "word": "topics.",
+          "start": 18.677,
+          "end": 19.318
+        },
+        {
+          "word": "For",
+          "start": 19.318,
+          "end": 19.544
+        },
+        {
+          "word": "detailed",
+          "start": 19.544,
+          "end": 20.146
+        },
+        {
+          "word": "PDFs,",
+          "start": 20.146,
+          "end": 20.508
+        },
+        {
+          "word": "handwritten",
+          "start": 20.508,
+          "end": 21.336
+        },
+        {
+          "word": "notes,",
+          "start": 21.336,
+          "end": 21.773
+        },
+        {
+          "word": "and",
+          "start": 21.773,
+          "end": 21.999
+        },
+        {
+          "word": "practice",
+          "start": 21.999,
+          "end": 22.602
+        },
+        {
+          "word": "quizzes,",
+          "start": 22.602,
+          "end": 23.189
+        },
+        {
+          "word": "explore",
+          "start": 23.189,
+          "end": 23.716
+        },
+        {
+          "word": "our",
+          "start": 23.716,
+          "end": 23.942
+        },
+        {
+          "word": "paid",
+          "start": 23.942,
+          "end": 24.244
+        },
+        {
+          "word": "courses",
+          "start": 24.244,
+          "end": 24.771
+        },
+        {
+          "word": "at",
+          "start": 24.771,
+          "end": 24.921
+        },
+        {
+          "word": "careerscloud.in",
+          "start": 24.921,
+          "end": 25.976
+        },
+        {
+          "word": "or",
+          "start": 25.976,
+          "end": 26.127
+        },
+        {
+          "word": "through",
+          "start": 26.127,
+          "end": 26.654
+        },
+        {
+          "word": "the",
+          "start": 26.654,
+          "end": 26.88
+        },
+        {
+          "word": "CareersCloud",
+          "start": 26.88,
+          "end": 27.784
+        },
+        {
+          "word": "Android",
+          "start": 27.784,
+          "end": 28.311
+        },
+        {
+          "word": "App.",
+          "start": 28.311,
+          "end": 28.725
+        },
+        {
+          "word": "For",
+          "start": 28.725,
+          "end": 28.951
+        },
+        {
+          "word": "support,",
+          "start": 28.951,
+          "end": 29.539
+        },
+        {
+          "word": "check",
+          "start": 29.539,
+          "end": 29.915
+        },
+        {
+          "word": "the",
+          "start": 29.915,
+          "end": 30.141
+        },
+        {
+          "word": "contact",
+          "start": 30.141,
+          "end": 30.668
+        },
+        {
+          "word": "details",
+          "start": 30.668,
+          "end": 31.196
+        },
+        {
+          "word": "in",
+          "start": 31.196,
+          "end": 31.346
+        },
+        {
+          "word": "the",
+          "start": 31.346,
+          "end": 31.572
+        },
+        {
+          "word": "video",
+          "start": 31.572,
+          "end": 31.949
+        },
+        {
+          "word": "description.",
+          "start": 31.949,
+          "end": 32.966
+        },
+        {
+          "word": "Stay",
+          "start": 32.966,
+          "end": 33.267
+        },
+        {
+          "word": "updated.",
+          "start": 33.267,
+          "end": 33.982
+        },
+        {
+          "word": "Stay",
+          "start": 33.982,
+          "end": 34.284
+        },
+        {
+          "word": "prepared.",
+          "start": 34.284,
+          "end": 35.075
+        },
+        {
+          "word": "Learn",
+          "start": 35.075,
+          "end": 35.451
+        },
+        {
+          "word": "with",
+          "start": 35.451,
+          "end": 35.752
+        },
+        {
+          "word": "CareersCloud!",
+          "start": 35.752,
+          "end": 36.845
+        }
+      ]
+    },
+    {
+      "id": "econ_01_orange",
+      "chapter": "01",
+      "label": "Orange Economy",
+      "accent": "#F97316",
+      "wavFile": "assets/audio/color_economies/econ_01_orange.wav",
+      "startFrame": 2405,
+      "durationFrames": 1915,
+      "durationSec": 63.836,
+      "text": "Number one: the Orange Economy. In our framework, the Orange Economy is defined by creativity, arts, culture, media, design, video games, and intellectual property. Each of these sectors represents a core part of the creative and cultural economy. First, creativity \u2014 the generation of original ideas, concepts, and expressions that fuel economic activity. Second, arts \u2014 visual arts, performing arts, and artistic creation. Third, culture \u2014 cultural traditions, heritage, and creative expression that carry social and economic value. Fourth, media \u2014 broadcasting, film, publishing, and digital content platforms. Fifth, design \u2014 graphic, industrial, product, and architectural design. Sixth, video games \u2014 interactive digital entertainment blending storytelling, art, and technology. And seventh, intellectual property \u2014 the legal protection and economic value of original creative works. Together, these seven pillars define the Orange Economy.",
+      "keywords": [
+        "Orange Economy",
+        "creativity",
+        "arts",
+        "culture",
+        "media",
+        "design",
+        "video games",
+        "intellectual property"
+      ],
+      "words": [
+        {
+          "word": "Number",
+          "start": 0.45,
+          "end": 0.901
+        },
+        {
+          "word": "one:",
+          "start": 0.901,
+          "end": 1.126
+        },
+        {
+          "word": "the",
+          "start": 1.126,
+          "end": 1.351
+        },
+        {
+          "word": "Orange",
+          "start": 1.351,
+          "end": 1.802
+        },
+        {
+          "word": "Economy.",
+          "start": 1.802,
+          "end": 2.515
+        },
+        {
+          "word": "In",
+          "start": 2.515,
+          "end": 2.665
+        },
+        {
+          "word": "our",
+          "start": 2.665,
+          "end": 2.891
+        },
+        {
+          "word": "framework,",
+          "start": 2.891,
+          "end": 3.627
+        },
+        {
+          "word": "the",
+          "start": 3.627,
+          "end": 3.852
+        },
+        {
+          "word": "Orange",
+          "start": 3.852,
+          "end": 4.303
+        },
+        {
+          "word": "Economy",
+          "start": 4.303,
+          "end": 4.828
+        },
+        {
+          "word": "is",
+          "start": 4.828,
+          "end": 4.979
+        },
+        {
+          "word": "defined",
+          "start": 4.979,
+          "end": 5.504
+        },
+        {
+          "word": "by",
+          "start": 5.504,
+          "end": 5.654
+        },
+        {
+          "word": "creativity,",
+          "start": 5.654,
+          "end": 6.466
+        },
+        {
+          "word": "arts,",
+          "start": 6.466,
+          "end": 6.826
+        },
+        {
+          "word": "culture,",
+          "start": 6.826,
+          "end": 7.412
+        },
+        {
+          "word": "media,",
+          "start": 7.412,
+          "end": 7.847
+        },
+        {
+          "word": "design,",
+          "start": 7.847,
+          "end": 8.358
+        },
+        {
+          "word": "video",
+          "start": 8.358,
+          "end": 8.734
+        },
+        {
+          "word": "games,",
+          "start": 8.734,
+          "end": 9.169
+        },
+        {
+          "word": "and",
+          "start": 9.169,
+          "end": 9.394
+        },
+        {
+          "word": "intellectual",
+          "start": 9.394,
+          "end": 10.296
+        },
+        {
+          "word": "property.",
+          "start": 10.296,
+          "end": 11.084
+        },
+        {
+          "word": "Each",
+          "start": 11.084,
+          "end": 11.385
+        },
+        {
+          "word": "of",
+          "start": 11.385,
+          "end": 11.535
+        },
+        {
+          "word": "these",
+          "start": 11.535,
+          "end": 11.91
+        },
+        {
+          "word": "sectors",
+          "start": 11.91,
+          "end": 12.436
+        },
+        {
+          "word": "represents",
+          "start": 12.436,
+          "end": 13.187
+        },
+        {
+          "word": "a",
+          "start": 13.187,
+          "end": 13.337
+        },
+        {
+          "word": "core",
+          "start": 13.337,
+          "end": 13.638
+        },
+        {
+          "word": "part",
+          "start": 13.638,
+          "end": 13.938
+        },
+        {
+          "word": "of",
+          "start": 13.938,
+          "end": 14.088
+        },
+        {
+          "word": "the",
+          "start": 14.088,
+          "end": 14.313
+        },
+        {
+          "word": "creative",
+          "start": 14.313,
+          "end": 14.914
+        },
+        {
+          "word": "and",
+          "start": 14.914,
+          "end": 15.14
+        },
+        {
+          "word": "cultural",
+          "start": 15.14,
+          "end": 15.74
+        },
+        {
+          "word": "economy.",
+          "start": 15.74,
+          "end": 16.454
+        },
+        {
+          "word": "First,",
+          "start": 16.454,
+          "end": 16.889
+        },
+        {
+          "word": "creativity",
+          "start": 16.889,
+          "end": 17.64
+        },
+        {
+          "word": "\u2014",
+          "start": 17.64,
+          "end": 17.791
+        },
+        {
+          "word": "the",
+          "start": 17.791,
+          "end": 18.016
+        },
+        {
+          "word": "generation",
+          "start": 18.016,
+          "end": 18.767
+        },
+        {
+          "word": "of",
+          "start": 18.767,
+          "end": 18.917
+        },
+        {
+          "word": "original",
+          "start": 18.917,
+          "end": 19.518
+        },
+        {
+          "word": "ideas,",
+          "start": 19.518,
+          "end": 19.954
+        },
+        {
+          "word": "concepts,",
+          "start": 19.954,
+          "end": 20.614
+        },
+        {
+          "word": "and",
+          "start": 20.614,
+          "end": 20.84
+        },
+        {
+          "word": "expressions",
+          "start": 20.84,
+          "end": 21.666
+        },
+        {
+          "word": "that",
+          "start": 21.666,
+          "end": 21.966
+        },
+        {
+          "word": "fuel",
+          "start": 21.966,
+          "end": 22.267
+        },
+        {
+          "word": "economic",
+          "start": 22.267,
+          "end": 22.867
+        },
+        {
+          "word": "activity.",
+          "start": 22.867,
+          "end": 23.656
+        },
+        {
+          "word": "Second,",
+          "start": 23.656,
+          "end": 24.167
+        },
+        {
+          "word": "arts",
+          "start": 24.167,
+          "end": 24.467
+        },
+        {
+          "word": "\u2014",
+          "start": 24.467,
+          "end": 24.617
+        },
+        {
+          "word": "visual",
+          "start": 24.617,
+          "end": 25.068
+        },
+        {
+          "word": "arts,",
+          "start": 25.068,
+          "end": 25.428
+        },
+        {
+          "word": "performing",
+          "start": 25.428,
+          "end": 26.179
+        },
+        {
+          "word": "arts,",
+          "start": 26.179,
+          "end": 26.54
+        },
+        {
+          "word": "and",
+          "start": 26.54,
+          "end": 26.765
+        },
+        {
+          "word": "artistic",
+          "start": 26.765,
+          "end": 27.366
+        },
+        {
+          "word": "creation.",
+          "start": 27.366,
+          "end": 28.154
+        },
+        {
+          "word": "Third,",
+          "start": 28.154,
+          "end": 28.59
+        },
+        {
+          "word": "culture",
+          "start": 28.59,
+          "end": 29.116
+        },
+        {
+          "word": "\u2014",
+          "start": 29.116,
+          "end": 29.266
+        },
+        {
+          "word": "cultural",
+          "start": 29.266,
+          "end": 29.867
+        },
+        {
+          "word": "traditions,",
+          "start": 29.867,
+          "end": 30.678
+        },
+        {
+          "word": "heritage,",
+          "start": 30.678,
+          "end": 31.339
+        },
+        {
+          "word": "and",
+          "start": 31.339,
+          "end": 31.564
+        },
+        {
+          "word": "creative",
+          "start": 31.564,
+          "end": 32.165
+        },
+        {
+          "word": "expression",
+          "start": 32.165,
+          "end": 32.916
+        },
+        {
+          "word": "that",
+          "start": 32.916,
+          "end": 33.216
+        },
+        {
+          "word": "carry",
+          "start": 33.216,
+          "end": 33.592
+        },
+        {
+          "word": "social",
+          "start": 33.592,
+          "end": 34.042
+        },
+        {
+          "word": "and",
+          "start": 34.042,
+          "end": 34.268
+        },
+        {
+          "word": "economic",
+          "start": 34.268,
+          "end": 34.868
+        },
+        {
+          "word": "value.",
+          "start": 34.868,
+          "end": 35.432
+        },
+        {
+          "word": "Fourth,",
+          "start": 35.432,
+          "end": 35.942
+        },
+        {
+          "word": "media",
+          "start": 35.942,
+          "end": 36.318
+        },
+        {
+          "word": "\u2014",
+          "start": 36.318,
+          "end": 36.468
+        },
+        {
+          "word": "broadcasting,",
+          "start": 36.468,
+          "end": 37.429
+        },
+        {
+          "word": "film,",
+          "start": 37.429,
+          "end": 37.79
+        },
+        {
+          "word": "publishing,",
+          "start": 37.79,
+          "end": 38.601
+        },
+        {
+          "word": "and",
+          "start": 38.601,
+          "end": 38.826
+        },
+        {
+          "word": "digital",
+          "start": 38.826,
+          "end": 39.352
+        },
+        {
+          "word": "content",
+          "start": 39.352,
+          "end": 39.878
+        },
+        {
+          "word": "platforms.",
+          "start": 39.878,
+          "end": 40.741
+        },
+        {
+          "word": "Fifth,",
+          "start": 40.741,
+          "end": 41.177
+        },
+        {
+          "word": "design",
+          "start": 41.177,
+          "end": 41.627
+        },
+        {
+          "word": "\u2014",
+          "start": 41.627,
+          "end": 41.778
+        },
+        {
+          "word": "graphic,",
+          "start": 41.778,
+          "end": 42.363
+        },
+        {
+          "word": "industrial,",
+          "start": 42.363,
+          "end": 43.174
+        },
+        {
+          "word": "product,",
+          "start": 43.174,
+          "end": 43.76
+        },
+        {
+          "word": "and",
+          "start": 43.76,
+          "end": 43.986
+        },
+        {
+          "word": "architectural",
+          "start": 43.986,
+          "end": 44.962
+        },
+        {
+          "word": "design.",
+          "start": 44.962,
+          "end": 45.6
+        },
+        {
+          "word": "Sixth,",
+          "start": 45.6,
+          "end": 46.036
+        },
+        {
+          "word": "video",
+          "start": 46.036,
+          "end": 46.411
+        },
+        {
+          "word": "games",
+          "start": 46.411,
+          "end": 46.787
+        },
+        {
+          "word": "\u2014",
+          "start": 46.787,
+          "end": 46.937
+        },
+        {
+          "word": "interactive",
+          "start": 46.937,
+          "end": 47.763
+        },
+        {
+          "word": "digital",
+          "start": 47.763,
+          "end": 48.289
+        },
+        {
+          "word": "entertainment",
+          "start": 48.289,
+          "end": 49.265
+        },
+        {
+          "word": "blending",
+          "start": 49.265,
+          "end": 49.866
+        },
+        {
+          "word": "storytelling,",
+          "start": 49.866,
+          "end": 50.827
+        },
+        {
+          "word": "art,",
+          "start": 50.827,
+          "end": 51.113
+        },
+        {
+          "word": "and",
+          "start": 51.113,
+          "end": 51.338
+        },
+        {
+          "word": "technology.",
+          "start": 51.338,
+          "end": 52.277
+        },
+        {
+          "word": "And",
+          "start": 52.277,
+          "end": 52.502
+        },
+        {
+          "word": "seventh,",
+          "start": 52.502,
+          "end": 53.088
+        },
+        {
+          "word": "intellectual",
+          "start": 53.088,
+          "end": 53.989
+        },
+        {
+          "word": "property",
+          "start": 53.989,
+          "end": 54.59
+        },
+        {
+          "word": "\u2014",
+          "start": 54.59,
+          "end": 54.74
+        },
+        {
+          "word": "the",
+          "start": 54.74,
+          "end": 54.965
+        },
+        {
+          "word": "legal",
+          "start": 54.965,
+          "end": 55.341
+        },
+        {
+          "word": "protection",
+          "start": 55.341,
+          "end": 56.092
+        },
+        {
+          "word": "and",
+          "start": 56.092,
+          "end": 56.317
+        },
+        {
+          "word": "economic",
+          "start": 56.317,
+          "end": 56.918
+        },
+        {
+          "word": "value",
+          "start": 56.918,
+          "end": 57.293
+        },
+        {
+          "word": "of",
+          "start": 57.293,
+          "end": 57.444
+        },
+        {
+          "word": "original",
+          "start": 57.444,
+          "end": 58.044
+        },
+        {
+          "word": "creative",
+          "start": 58.044,
+          "end": 58.645
+        },
+        {
+          "word": "works.",
+          "start": 58.645,
+          "end": 59.208
+        },
+        {
+          "word": "Together,",
+          "start": 59.208,
+          "end": 59.869
+        },
+        {
+          "word": "these",
+          "start": 59.869,
+          "end": 60.245
+        },
+        {
+          "word": "seven",
+          "start": 60.245,
+          "end": 60.62
+        },
+        {
+          "word": "pillars",
+          "start": 60.62,
+          "end": 61.146
+        },
+        {
+          "word": "define",
+          "start": 61.146,
+          "end": 61.597
+        },
+        {
+          "word": "the",
+          "start": 61.597,
+          "end": 61.822
+        },
+        {
+          "word": "Orange",
+          "start": 61.822,
+          "end": 62.272
+        },
+        {
+          "word": "Economy.",
+          "start": 62.272,
+          "end": 62.986
+        }
+      ]
+    },
+    {
+      "id": "econ_02_purple",
+      "chapter": "02",
+      "label": "Purple Economy",
+      "accent": "#A855F7",
+      "wavFile": "assets/audio/color_economies/econ_02_purple.wav",
+      "startFrame": 4320,
+      "durationFrames": 1843,
+      "durationSec": 61.444,
+      "text": "Number two: the Purple Economy. In the supplied framework, the Purple Economy has three distinct dimensions. Do not merge them into a single vague idea \u2014 remember each one separately. Dimension one is Disability Inclusion and Accessibility. This focuses on universal design and the concept known as the Purple Pound or Purple Dollar, reflecting accessibility and the participation of persons with disabilities in the economy. Dimension two is Care Work and Gender Equality. This covers paid and unpaid childcare, eldercare, and broader social infrastructure that supports equality and economic participation. Dimension three is Culture and Diversity. This means embedding cultural sustainability across all economic sectors, not treating culture as an isolated field. Together, Disability Inclusion and Accessibility, Care Work and Gender Equality, and Culture and Diversity form the three dimensions of the Purple Economy.",
+      "keywords": [
+        "Purple Economy",
+        "Disability Inclusion and Accessibility",
+        "universal design",
+        "Purple Pound",
+        "Purple Dollar",
+        "Care Work and Gender Equality",
+        "paid and unpaid childcare",
+        "eldercare",
+        "social infrastructure",
+        "Culture and Diversity",
+        "cultural sustainability"
+      ],
+      "words": [
+        {
+          "word": "Number",
+          "start": 0.45,
+          "end": 0.899
+        },
+        {
+          "word": "two:",
+          "start": 0.899,
+          "end": 1.123
+        },
+        {
+          "word": "the",
+          "start": 1.123,
+          "end": 1.347
+        },
+        {
+          "word": "Purple",
+          "start": 1.347,
+          "end": 1.796
+        },
+        {
+          "word": "Economy.",
+          "start": 1.796,
+          "end": 2.506
+        },
+        {
+          "word": "In",
+          "start": 2.506,
+          "end": 2.656
+        },
+        {
+          "word": "the",
+          "start": 2.656,
+          "end": 2.88
+        },
+        {
+          "word": "supplied",
+          "start": 2.88,
+          "end": 3.478
+        },
+        {
+          "word": "framework,",
+          "start": 3.478,
+          "end": 4.211
+        },
+        {
+          "word": "the",
+          "start": 4.211,
+          "end": 4.435
+        },
+        {
+          "word": "Purple",
+          "start": 4.435,
+          "end": 4.884
+        },
+        {
+          "word": "Economy",
+          "start": 4.884,
+          "end": 5.407
+        },
+        {
+          "word": "has",
+          "start": 5.407,
+          "end": 5.631
+        },
+        {
+          "word": "three",
+          "start": 5.631,
+          "end": 6.005
+        },
+        {
+          "word": "distinct",
+          "start": 6.005,
+          "end": 6.603
+        },
+        {
+          "word": "dimensions.",
+          "start": 6.603,
+          "end": 7.538
+        },
+        {
+          "word": "Do",
+          "start": 7.538,
+          "end": 7.688
+        },
+        {
+          "word": "not",
+          "start": 7.688,
+          "end": 7.912
+        },
+        {
+          "word": "merge",
+          "start": 7.912,
+          "end": 8.286
+        },
+        {
+          "word": "them",
+          "start": 8.286,
+          "end": 8.585
+        },
+        {
+          "word": "into",
+          "start": 8.585,
+          "end": 8.884
+        },
+        {
+          "word": "a",
+          "start": 8.884,
+          "end": 9.033
+        },
+        {
+          "word": "single",
+          "start": 9.033,
+          "end": 9.482
+        },
+        {
+          "word": "vague",
+          "start": 9.482,
+          "end": 9.856
+        },
+        {
+          "word": "idea",
+          "start": 9.856,
+          "end": 10.155
+        },
+        {
+          "word": "\u2014",
+          "start": 10.155,
+          "end": 10.305
+        },
+        {
+          "word": "remember",
+          "start": 10.305,
+          "end": 10.903
+        },
+        {
+          "word": "each",
+          "start": 10.903,
+          "end": 11.202
+        },
+        {
+          "word": "one",
+          "start": 11.202,
+          "end": 11.426
+        },
+        {
+          "word": "separately.",
+          "start": 11.426,
+          "end": 12.361
+        },
+        {
+          "word": "Dimension",
+          "start": 12.361,
+          "end": 13.034
+        },
+        {
+          "word": "one",
+          "start": 13.034,
+          "end": 13.258
+        },
+        {
+          "word": "is",
+          "start": 13.258,
+          "end": 13.407
+        },
+        {
+          "word": "Disability",
+          "start": 13.407,
+          "end": 14.155
+        },
+        {
+          "word": "Inclusion",
+          "start": 14.155,
+          "end": 14.828
+        },
+        {
+          "word": "and",
+          "start": 14.828,
+          "end": 15.052
+        },
+        {
+          "word": "Accessibility.",
+          "start": 15.052,
+          "end": 16.211
+        },
+        {
+          "word": "This",
+          "start": 16.211,
+          "end": 16.51
+        },
+        {
+          "word": "focuses",
+          "start": 16.51,
+          "end": 17.034
+        },
+        {
+          "word": "on",
+          "start": 17.034,
+          "end": 17.183
+        },
+        {
+          "word": "universal",
+          "start": 17.183,
+          "end": 17.856
+        },
+        {
+          "word": "design",
+          "start": 17.856,
+          "end": 18.305
+        },
+        {
+          "word": "and",
+          "start": 18.305,
+          "end": 18.529
+        },
+        {
+          "word": "the",
+          "start": 18.529,
+          "end": 18.753
+        },
+        {
+          "word": "concept",
+          "start": 18.753,
+          "end": 19.277
+        },
+        {
+          "word": "known",
+          "start": 19.277,
+          "end": 19.651
+        },
+        {
+          "word": "as",
+          "start": 19.651,
+          "end": 19.8
+        },
+        {
+          "word": "the",
+          "start": 19.8,
+          "end": 20.024
+        },
+        {
+          "word": "Purple",
+          "start": 20.024,
+          "end": 20.473
+        },
+        {
+          "word": "Pound",
+          "start": 20.473,
+          "end": 20.847
+        },
+        {
+          "word": "or",
+          "start": 20.847,
+          "end": 20.996
+        },
+        {
+          "word": "Purple",
+          "start": 20.996,
+          "end": 21.445
+        },
+        {
+          "word": "Dollar,",
+          "start": 21.445,
+          "end": 21.953
+        },
+        {
+          "word": "reflecting",
+          "start": 21.953,
+          "end": 22.701
+        },
+        {
+          "word": "accessibility",
+          "start": 22.701,
+          "end": 23.673
+        },
+        {
+          "word": "and",
+          "start": 23.673,
+          "end": 23.897
+        },
+        {
+          "word": "the",
+          "start": 23.897,
+          "end": 24.122
+        },
+        {
+          "word": "participation",
+          "start": 24.122,
+          "end": 25.094
+        },
+        {
+          "word": "of",
+          "start": 25.094,
+          "end": 25.243
+        },
+        {
+          "word": "persons",
+          "start": 25.243,
+          "end": 25.767
+        },
+        {
+          "word": "with",
+          "start": 25.767,
+          "end": 26.066
+        },
+        {
+          "word": "disabilities",
+          "start": 26.066,
+          "end": 26.963
+        },
+        {
+          "word": "in",
+          "start": 26.963,
+          "end": 27.113
+        },
+        {
+          "word": "the",
+          "start": 27.113,
+          "end": 27.337
+        },
+        {
+          "word": "economy.",
+          "start": 27.337,
+          "end": 28.047
+        },
+        {
+          "word": "Dimension",
+          "start": 28.047,
+          "end": 28.72
+        },
+        {
+          "word": "two",
+          "start": 28.72,
+          "end": 28.944
+        },
+        {
+          "word": "is",
+          "start": 28.944,
+          "end": 29.094
+        },
+        {
+          "word": "Care",
+          "start": 29.094,
+          "end": 29.393
+        },
+        {
+          "word": "Work",
+          "start": 29.393,
+          "end": 29.692
+        },
+        {
+          "word": "and",
+          "start": 29.692,
+          "end": 29.916
+        },
+        {
+          "word": "Gender",
+          "start": 29.916,
+          "end": 30.365
+        },
+        {
+          "word": "Equality.",
+          "start": 30.365,
+          "end": 31.15
+        },
+        {
+          "word": "This",
+          "start": 31.15,
+          "end": 31.449
+        },
+        {
+          "word": "covers",
+          "start": 31.449,
+          "end": 31.898
+        },
+        {
+          "word": "paid",
+          "start": 31.898,
+          "end": 32.197
+        },
+        {
+          "word": "and",
+          "start": 32.197,
+          "end": 32.421
+        },
+        {
+          "word": "unpaid",
+          "start": 32.421,
+          "end": 32.87
+        },
+        {
+          "word": "childcare,",
+          "start": 32.87,
+          "end": 33.602
+        },
+        {
+          "word": "eldercare,",
+          "start": 33.602,
+          "end": 34.335
+        },
+        {
+          "word": "and",
+          "start": 34.335,
+          "end": 34.559
+        },
+        {
+          "word": "broader",
+          "start": 34.559,
+          "end": 35.083
+        },
+        {
+          "word": "social",
+          "start": 35.083,
+          "end": 35.531
+        },
+        {
+          "word": "infrastructure",
+          "start": 35.531,
+          "end": 36.578
+        },
+        {
+          "word": "that",
+          "start": 36.578,
+          "end": 36.877
+        },
+        {
+          "word": "supports",
+          "start": 36.877,
+          "end": 37.475
+        },
+        {
+          "word": "equality",
+          "start": 37.475,
+          "end": 38.074
+        },
+        {
+          "word": "and",
+          "start": 38.074,
+          "end": 38.298
+        },
+        {
+          "word": "economic",
+          "start": 38.298,
+          "end": 38.896
+        },
+        {
+          "word": "participation.",
+          "start": 38.896,
+          "end": 40.055
+        },
+        {
+          "word": "Dimension",
+          "start": 40.055,
+          "end": 40.728
+        },
+        {
+          "word": "three",
+          "start": 40.728,
+          "end": 41.102
+        },
+        {
+          "word": "is",
+          "start": 41.102,
+          "end": 41.251
+        },
+        {
+          "word": "Culture",
+          "start": 41.251,
+          "end": 41.775
+        },
+        {
+          "word": "and",
+          "start": 41.775,
+          "end": 41.999
+        },
+        {
+          "word": "Diversity.",
+          "start": 41.999,
+          "end": 42.859
+        },
+        {
+          "word": "This",
+          "start": 42.859,
+          "end": 43.158
+        },
+        {
+          "word": "means",
+          "start": 43.158,
+          "end": 43.532
+        },
+        {
+          "word": "embedding",
+          "start": 43.532,
+          "end": 44.205
+        },
+        {
+          "word": "cultural",
+          "start": 44.205,
+          "end": 44.803
+        },
+        {
+          "word": "sustainability",
+          "start": 44.803,
+          "end": 45.85
+        },
+        {
+          "word": "across",
+          "start": 45.85,
+          "end": 46.298
+        },
+        {
+          "word": "all",
+          "start": 46.298,
+          "end": 46.522
+        },
+        {
+          "word": "economic",
+          "start": 46.522,
+          "end": 47.121
+        },
+        {
+          "word": "sectors,",
+          "start": 47.121,
+          "end": 47.704
+        },
+        {
+          "word": "not",
+          "start": 47.704,
+          "end": 47.928
+        },
+        {
+          "word": "treating",
+          "start": 47.928,
+          "end": 48.526
+        },
+        {
+          "word": "culture",
+          "start": 48.526,
+          "end": 49.05
+        },
+        {
+          "word": "as",
+          "start": 49.05,
+          "end": 49.199
+        },
+        {
+          "word": "an",
+          "start": 49.199,
+          "end": 49.349
+        },
+        {
+          "word": "isolated",
+          "start": 49.349,
+          "end": 49.947
+        },
+        {
+          "word": "field.",
+          "start": 49.947,
+          "end": 50.508
+        },
+        {
+          "word": "Together,",
+          "start": 50.508,
+          "end": 51.166
+        },
+        {
+          "word": "Disability",
+          "start": 51.166,
+          "end": 51.913
+        },
+        {
+          "word": "Inclusion",
+          "start": 51.913,
+          "end": 52.586
+        },
+        {
+          "word": "and",
+          "start": 52.586,
+          "end": 52.811
+        },
+        {
+          "word": "Accessibility,",
+          "start": 52.811,
+          "end": 53.842
+        },
+        {
+          "word": "Care",
+          "start": 53.842,
+          "end": 54.141
+        },
+        {
+          "word": "Work",
+          "start": 54.141,
+          "end": 54.44
+        },
+        {
+          "word": "and",
+          "start": 54.44,
+          "end": 54.665
+        },
+        {
+          "word": "Gender",
+          "start": 54.665,
+          "end": 55.113
+        },
+        {
+          "word": "Equality,",
+          "start": 55.113,
+          "end": 55.771
+        },
+        {
+          "word": "and",
+          "start": 55.771,
+          "end": 55.996
+        },
+        {
+          "word": "Culture",
+          "start": 55.996,
+          "end": 56.519
+        },
+        {
+          "word": "and",
+          "start": 56.519,
+          "end": 56.743
+        },
+        {
+          "word": "Diversity",
+          "start": 56.743,
+          "end": 57.416
+        },
+        {
+          "word": "form",
+          "start": 57.416,
+          "end": 57.715
+        },
+        {
+          "word": "the",
+          "start": 57.715,
+          "end": 57.94
+        },
+        {
+          "word": "three",
+          "start": 57.94,
+          "end": 58.313
+        },
+        {
+          "word": "dimensions",
+          "start": 58.313,
+          "end": 59.061
+        },
+        {
+          "word": "of",
+          "start": 59.061,
+          "end": 59.211
+        },
+        {
+          "word": "the",
+          "start": 59.211,
+          "end": 59.435
+        },
+        {
+          "word": "Purple",
+          "start": 59.435,
+          "end": 59.884
+        },
+        {
+          "word": "Economy.",
+          "start": 59.884,
+          "end": 60.594
+        }
+      ]
+    },
+    {
+      "id": "econ_03_green",
+      "chapter": "03",
+      "label": "Green Economy",
+      "accent": "#22C55E",
+      "wavFile": "assets/audio/color_economies/econ_03_green.wav",
+      "startFrame": 6163,
+      "durationFrames": 1465,
+      "durationSec": 48.849,
+      "text": "Number three: the Green Economy. According to the source definition, the Green Economy focuses on renewable energy, low-carbon growth, resource efficiency, and environmental sustainability. First, renewable energy \u2014 harnessing clean, replenishable energy sources instead of relying solely on finite fuels. Second, low-carbon growth \u2014 pursuing economic development while lowering carbon intensity. Third, resource efficiency \u2014 using materials, energy, and natural inputs responsibly to minimise waste. And fourth, environmental sustainability \u2014 aligning economic progress with the long-term health of the natural environment. Remember these four exact focus areas whenever the Green Economy appears in competitive examinations.",
+      "keywords": [
+        "Green Economy",
+        "renewable energy",
+        "low-carbon growth",
+        "resource efficiency",
+        "environmental sustainability"
+      ],
+      "words": [
+        {
+          "word": "Number",
+          "start": 0.45,
+          "end": 0.896
+        },
+        {
+          "word": "three:",
+          "start": 0.896,
+          "end": 1.267
+        },
+        {
+          "word": "the",
+          "start": 1.267,
+          "end": 1.49
+        },
+        {
+          "word": "Green",
+          "start": 1.49,
+          "end": 1.861
+        },
+        {
+          "word": "Economy.",
+          "start": 1.861,
+          "end": 2.566
+        },
+        {
+          "word": "According",
+          "start": 2.566,
+          "end": 3.235
+        },
+        {
+          "word": "to",
+          "start": 3.235,
+          "end": 3.383
+        },
+        {
+          "word": "the",
+          "start": 3.383,
+          "end": 3.606
+        },
+        {
+          "word": "source",
+          "start": 3.606,
+          "end": 4.052
+        },
+        {
+          "word": "definition,",
+          "start": 4.052,
+          "end": 4.854
+        },
+        {
+          "word": "the",
+          "start": 4.854,
+          "end": 5.076
+        },
+        {
+          "word": "Green",
+          "start": 5.076,
+          "end": 5.448
+        },
+        {
+          "word": "Economy",
+          "start": 5.448,
+          "end": 5.968
+        },
+        {
+          "word": "focuses",
+          "start": 5.968,
+          "end": 6.487
+        },
+        {
+          "word": "on",
+          "start": 6.487,
+          "end": 6.636
+        },
+        {
+          "word": "renewable",
+          "start": 6.636,
+          "end": 7.304
+        },
+        {
+          "word": "energy,",
+          "start": 7.304,
+          "end": 7.809
+        },
+        {
+          "word": "low-carbon",
+          "start": 7.809,
+          "end": 8.478
+        },
+        {
+          "word": "growth,",
+          "start": 8.478,
+          "end": 8.983
+        },
+        {
+          "word": "resource",
+          "start": 8.983,
+          "end": 9.577
+        },
+        {
+          "word": "efficiency,",
+          "start": 9.577,
+          "end": 10.379
+        },
+        {
+          "word": "and",
+          "start": 10.379,
+          "end": 10.601
+        },
+        {
+          "word": "environmental",
+          "start": 10.601,
+          "end": 11.567
+        },
+        {
+          "word": "sustainability.",
+          "start": 11.567,
+          "end": 12.792
+        },
+        {
+          "word": "First,",
+          "start": 12.792,
+          "end": 13.223
+        },
+        {
+          "word": "renewable",
+          "start": 13.223,
+          "end": 13.891
+        },
+        {
+          "word": "energy",
+          "start": 13.891,
+          "end": 14.337
+        },
+        {
+          "word": "\u2014",
+          "start": 14.337,
+          "end": 14.485
+        },
+        {
+          "word": "harnessing",
+          "start": 14.485,
+          "end": 15.228
+        },
+        {
+          "word": "clean,",
+          "start": 15.228,
+          "end": 15.659
+        },
+        {
+          "word": "replenishable",
+          "start": 15.659,
+          "end": 16.624
+        },
+        {
+          "word": "energy",
+          "start": 16.624,
+          "end": 17.07
+        },
+        {
+          "word": "sources",
+          "start": 17.07,
+          "end": 17.589
+        },
+        {
+          "word": "instead",
+          "start": 17.589,
+          "end": 18.109
+        },
+        {
+          "word": "of",
+          "start": 18.109,
+          "end": 18.258
+        },
+        {
+          "word": "relying",
+          "start": 18.258,
+          "end": 18.778
+        },
+        {
+          "word": "solely",
+          "start": 18.778,
+          "end": 19.223
+        },
+        {
+          "word": "on",
+          "start": 19.223,
+          "end": 19.372
+        },
+        {
+          "word": "finite",
+          "start": 19.372,
+          "end": 19.817
+        },
+        {
+          "word": "fuels.",
+          "start": 19.817,
+          "end": 20.374
+        },
+        {
+          "word": "Second,",
+          "start": 20.374,
+          "end": 20.879
+        },
+        {
+          "word": "low-carbon",
+          "start": 20.879,
+          "end": 21.548
+        },
+        {
+          "word": "growth",
+          "start": 21.548,
+          "end": 21.993
+        },
+        {
+          "word": "\u2014",
+          "start": 21.993,
+          "end": 22.142
+        },
+        {
+          "word": "pursuing",
+          "start": 22.142,
+          "end": 22.736
+        },
+        {
+          "word": "economic",
+          "start": 22.736,
+          "end": 23.33
+        },
+        {
+          "word": "development",
+          "start": 23.33,
+          "end": 24.147
+        },
+        {
+          "word": "while",
+          "start": 24.147,
+          "end": 24.518
+        },
+        {
+          "word": "lowering",
+          "start": 24.518,
+          "end": 25.112
+        },
+        {
+          "word": "carbon",
+          "start": 25.112,
+          "end": 25.558
+        },
+        {
+          "word": "intensity.",
+          "start": 25.558,
+          "end": 26.412
+        },
+        {
+          "word": "Third,",
+          "start": 26.412,
+          "end": 26.842
+        },
+        {
+          "word": "resource",
+          "start": 26.842,
+          "end": 27.436
+        },
+        {
+          "word": "efficiency",
+          "start": 27.436,
+          "end": 28.179
+        },
+        {
+          "word": "\u2014",
+          "start": 28.179,
+          "end": 28.328
+        },
+        {
+          "word": "using",
+          "start": 28.328,
+          "end": 28.699
+        },
+        {
+          "word": "materials,",
+          "start": 28.699,
+          "end": 29.427
+        },
+        {
+          "word": "energy,",
+          "start": 29.427,
+          "end": 29.932
+        },
+        {
+          "word": "and",
+          "start": 29.932,
+          "end": 30.154
+        },
+        {
+          "word": "natural",
+          "start": 30.154,
+          "end": 30.674
+        },
+        {
+          "word": "inputs",
+          "start": 30.674,
+          "end": 31.12
+        },
+        {
+          "word": "responsibly",
+          "start": 31.12,
+          "end": 31.937
+        },
+        {
+          "word": "to",
+          "start": 31.937,
+          "end": 32.085
+        },
+        {
+          "word": "minimise",
+          "start": 32.085,
+          "end": 32.679
+        },
+        {
+          "word": "waste.",
+          "start": 32.679,
+          "end": 33.236
+        },
+        {
+          "word": "And",
+          "start": 33.236,
+          "end": 33.459
+        },
+        {
+          "word": "fourth,",
+          "start": 33.459,
+          "end": 33.964
+        },
+        {
+          "word": "environmental",
+          "start": 33.964,
+          "end": 34.929
+        },
+        {
+          "word": "sustainability",
+          "start": 34.929,
+          "end": 35.969
+        },
+        {
+          "word": "\u2014",
+          "start": 35.969,
+          "end": 36.118
+        },
+        {
+          "word": "aligning",
+          "start": 36.118,
+          "end": 36.712
+        },
+        {
+          "word": "economic",
+          "start": 36.712,
+          "end": 37.306
+        },
+        {
+          "word": "progress",
+          "start": 37.306,
+          "end": 37.9
+        },
+        {
+          "word": "with",
+          "start": 37.9,
+          "end": 38.197
+        },
+        {
+          "word": "the",
+          "start": 38.197,
+          "end": 38.42
+        },
+        {
+          "word": "long-term",
+          "start": 38.42,
+          "end": 39.014
+        },
+        {
+          "word": "health",
+          "start": 39.014,
+          "end": 39.459
+        },
+        {
+          "word": "of",
+          "start": 39.459,
+          "end": 39.608
+        },
+        {
+          "word": "the",
+          "start": 39.608,
+          "end": 39.831
+        },
+        {
+          "word": "natural",
+          "start": 39.831,
+          "end": 40.35
+        },
+        {
+          "word": "environment.",
+          "start": 40.35,
+          "end": 41.353
+        },
+        {
+          "word": "Remember",
+          "start": 41.353,
+          "end": 41.947
+        },
+        {
+          "word": "these",
+          "start": 41.947,
+          "end": 42.318
+        },
+        {
+          "word": "four",
+          "start": 42.318,
+          "end": 42.615
+        },
+        {
+          "word": "exact",
+          "start": 42.615,
+          "end": 42.987
+        },
+        {
+          "word": "focus",
+          "start": 42.987,
+          "end": 43.358
+        },
+        {
+          "word": "areas",
+          "start": 43.358,
+          "end": 43.729
+        },
+        {
+          "word": "whenever",
+          "start": 43.729,
+          "end": 44.323
+        },
+        {
+          "word": "the",
+          "start": 44.323,
+          "end": 44.546
+        },
+        {
+          "word": "Green",
+          "start": 44.546,
+          "end": 44.917
+        },
+        {
+          "word": "Economy",
+          "start": 44.917,
+          "end": 45.437
+        },
+        {
+          "word": "appears",
+          "start": 45.437,
+          "end": 45.957
+        },
+        {
+          "word": "in",
+          "start": 45.957,
+          "end": 46.106
+        },
+        {
+          "word": "competitive",
+          "start": 46.106,
+          "end": 46.922
+        },
+        {
+          "word": "examinations.",
+          "start": 46.922,
+          "end": 47.999
+        }
+      ]
+    },
+    {
+      "id": "econ_04_blue",
+      "chapter": "04",
+      "label": "Blue Economy",
+      "accent": "#0EA5E9",
+      "wavFile": "assets/audio/color_economies/econ_04_blue.wav",
+      "startFrame": 7628,
+      "durationFrames": 1222,
+      "durationSec": 40.727,
+      "text": "Number four: the Blue Economy. The source defines the Blue Economy as the sustainable use of ocean, marine, and coastal resources for growth and livelihoods. Notice the three resource domains mentioned here: ocean resources, marine resources, and coastal resources. The guiding principle is sustainable use \u2014 balancing economic activity with the preservation of marine and coastal environments. And the twin outcomes highlighted in the framework are economic growth and livelihoods, showing how responsible stewardship of ocean and coastal systems supports both the economy and communities who depend on them.",
+      "keywords": [
+        "Blue Economy",
+        "sustainable use",
+        "ocean",
+        "marine",
+        "coastal resources",
+        "growth and livelihoods"
+      ],
+      "words": [
+        {
+          "word": "Number",
+          "start": 0.45,
+          "end": 0.899
+        },
+        {
+          "word": "four:",
+          "start": 0.899,
+          "end": 1.199
+        },
+        {
+          "word": "the",
+          "start": 1.199,
+          "end": 1.423
+        },
+        {
+          "word": "Blue",
+          "start": 1.423,
+          "end": 1.723
+        },
+        {
+          "word": "Economy.",
+          "start": 1.723,
+          "end": 2.434
+        },
+        {
+          "word": "The",
+          "start": 2.434,
+          "end": 2.659
+        },
+        {
+          "word": "source",
+          "start": 2.659,
+          "end": 3.108
+        },
+        {
+          "word": "defines",
+          "start": 3.108,
+          "end": 3.633
+        },
+        {
+          "word": "the",
+          "start": 3.633,
+          "end": 3.857
+        },
+        {
+          "word": "Blue",
+          "start": 3.857,
+          "end": 4.157
+        },
+        {
+          "word": "Economy",
+          "start": 4.157,
+          "end": 4.681
+        },
+        {
+          "word": "as",
+          "start": 4.681,
+          "end": 4.831
+        },
+        {
+          "word": "the",
+          "start": 4.831,
+          "end": 5.055
+        },
+        {
+          "word": "sustainable",
+          "start": 5.055,
+          "end": 5.879
+        },
+        {
+          "word": "use",
+          "start": 5.879,
+          "end": 6.104
+        },
+        {
+          "word": "of",
+          "start": 6.104,
+          "end": 6.254
+        },
+        {
+          "word": "ocean,",
+          "start": 6.254,
+          "end": 6.688
+        },
+        {
+          "word": "marine,",
+          "start": 6.688,
+          "end": 7.197
+        },
+        {
+          "word": "and",
+          "start": 7.197,
+          "end": 7.422
+        },
+        {
+          "word": "coastal",
+          "start": 7.422,
+          "end": 7.946
+        },
+        {
+          "word": "resources",
+          "start": 7.946,
+          "end": 8.62
+        },
+        {
+          "word": "for",
+          "start": 8.62,
+          "end": 8.845
+        },
+        {
+          "word": "growth",
+          "start": 8.845,
+          "end": 9.294
+        },
+        {
+          "word": "and",
+          "start": 9.294,
+          "end": 9.519
+        },
+        {
+          "word": "livelihoods.",
+          "start": 9.519,
+          "end": 10.529
+        },
+        {
+          "word": "Notice",
+          "start": 10.529,
+          "end": 10.979
+        },
+        {
+          "word": "the",
+          "start": 10.979,
+          "end": 11.203
+        },
+        {
+          "word": "three",
+          "start": 11.203,
+          "end": 11.578
+        },
+        {
+          "word": "resource",
+          "start": 11.578,
+          "end": 12.177
+        },
+        {
+          "word": "domains",
+          "start": 12.177,
+          "end": 12.701
+        },
+        {
+          "word": "mentioned",
+          "start": 12.701,
+          "end": 13.375
+        },
+        {
+          "word": "here:",
+          "start": 13.375,
+          "end": 13.675
+        },
+        {
+          "word": "ocean",
+          "start": 13.675,
+          "end": 14.049
+        },
+        {
+          "word": "resources,",
+          "start": 14.049,
+          "end": 14.783
+        },
+        {
+          "word": "marine",
+          "start": 14.783,
+          "end": 15.232
+        },
+        {
+          "word": "resources,",
+          "start": 15.232,
+          "end": 15.966
+        },
+        {
+          "word": "and",
+          "start": 15.966,
+          "end": 16.191
+        },
+        {
+          "word": "coastal",
+          "start": 16.191,
+          "end": 16.715
+        },
+        {
+          "word": "resources.",
+          "start": 16.715,
+          "end": 17.576
+        },
+        {
+          "word": "The",
+          "start": 17.576,
+          "end": 17.801
+        },
+        {
+          "word": "guiding",
+          "start": 17.801,
+          "end": 18.325
+        },
+        {
+          "word": "principle",
+          "start": 18.325,
+          "end": 18.999
+        },
+        {
+          "word": "is",
+          "start": 18.999,
+          "end": 19.149
+        },
+        {
+          "word": "sustainable",
+          "start": 19.149,
+          "end": 19.972
+        },
+        {
+          "word": "use",
+          "start": 19.972,
+          "end": 20.197
+        },
+        {
+          "word": "\u2014",
+          "start": 20.197,
+          "end": 20.347
+        },
+        {
+          "word": "balancing",
+          "start": 20.347,
+          "end": 21.021
+        },
+        {
+          "word": "economic",
+          "start": 21.021,
+          "end": 21.62
+        },
+        {
+          "word": "activity",
+          "start": 21.62,
+          "end": 22.219
+        },
+        {
+          "word": "with",
+          "start": 22.219,
+          "end": 22.518
+        },
+        {
+          "word": "the",
+          "start": 22.518,
+          "end": 22.743
+        },
+        {
+          "word": "preservation",
+          "start": 22.743,
+          "end": 23.642
+        },
+        {
+          "word": "of",
+          "start": 23.642,
+          "end": 23.791
+        },
+        {
+          "word": "marine",
+          "start": 23.791,
+          "end": 24.241
+        },
+        {
+          "word": "and",
+          "start": 24.241,
+          "end": 24.465
+        },
+        {
+          "word": "coastal",
+          "start": 24.465,
+          "end": 24.99
+        },
+        {
+          "word": "environments.",
+          "start": 24.99,
+          "end": 26.075
+        },
+        {
+          "word": "And",
+          "start": 26.075,
+          "end": 26.3
+        },
+        {
+          "word": "the",
+          "start": 26.3,
+          "end": 26.525
+        },
+        {
+          "word": "twin",
+          "start": 26.525,
+          "end": 26.824
+        },
+        {
+          "word": "outcomes",
+          "start": 26.824,
+          "end": 27.423
+        },
+        {
+          "word": "highlighted",
+          "start": 27.423,
+          "end": 28.247
+        },
+        {
+          "word": "in",
+          "start": 28.247,
+          "end": 28.397
+        },
+        {
+          "word": "the",
+          "start": 28.397,
+          "end": 28.622
+        },
+        {
+          "word": "framework",
+          "start": 28.622,
+          "end": 29.295
+        },
+        {
+          "word": "are",
+          "start": 29.295,
+          "end": 29.52
+        },
+        {
+          "word": "economic",
+          "start": 29.52,
+          "end": 30.119
+        },
+        {
+          "word": "growth",
+          "start": 30.119,
+          "end": 30.569
+        },
+        {
+          "word": "and",
+          "start": 30.569,
+          "end": 30.793
+        },
+        {
+          "word": "livelihoods,",
+          "start": 30.793,
+          "end": 31.677
+        },
+        {
+          "word": "showing",
+          "start": 31.677,
+          "end": 32.201
+        },
+        {
+          "word": "how",
+          "start": 32.201,
+          "end": 32.426
+        },
+        {
+          "word": "responsible",
+          "start": 32.426,
+          "end": 33.249
+        },
+        {
+          "word": "stewardship",
+          "start": 33.249,
+          "end": 34.073
+        },
+        {
+          "word": "of",
+          "start": 34.073,
+          "end": 34.223
+        },
+        {
+          "word": "ocean",
+          "start": 34.223,
+          "end": 34.597
+        },
+        {
+          "word": "and",
+          "start": 34.597,
+          "end": 34.822
+        },
+        {
+          "word": "coastal",
+          "start": 34.822,
+          "end": 35.346
+        },
+        {
+          "word": "systems",
+          "start": 35.346,
+          "end": 35.87
+        },
+        {
+          "word": "supports",
+          "start": 35.87,
+          "end": 36.469
+        },
+        {
+          "word": "both",
+          "start": 36.469,
+          "end": 36.769
+        },
+        {
+          "word": "the",
+          "start": 36.769,
+          "end": 36.994
+        },
+        {
+          "word": "economy",
+          "start": 36.994,
+          "end": 37.518
+        },
+        {
+          "word": "and",
+          "start": 37.518,
+          "end": 37.742
+        },
+        {
+          "word": "communities",
+          "start": 37.742,
+          "end": 38.566
+        },
+        {
+          "word": "who",
+          "start": 38.566,
+          "end": 38.791
+        },
+        {
+          "word": "depend",
+          "start": 38.791,
+          "end": 39.24
+        },
+        {
+          "word": "on",
+          "start": 39.24,
+          "end": 39.39
+        },
+        {
+          "word": "them.",
+          "start": 39.39,
+          "end": 39.877
+        }
+      ]
+    },
+    {
+      "id": "econ_05_white",
+      "chapter": "05",
+      "label": "White Economy",
+      "accent": "#E2E8F0",
+      "wavFile": "assets/audio/color_economies/econ_05_white.wav",
+      "startFrame": 8850,
+      "durationFrames": 1306,
+      "durationSec": 43.543,
+      "text": "Number five: the White Economy. In this framework, the White Economy covers healthcare, pharmaceuticals, medical technology, wellness, and social care. Five closely connected sectors define it. Healthcare includes clinical services, hospitals, and medical professionals. Pharmaceuticals cover the development and provision of medicines. Medical technology encompasses diagnostic tools, equipment, and clinical innovations. Wellness focuses on preventive health and well-being services. And social care addresses structured support services for individuals and communities. Together, these five sectors form the core focus of the White Economy.",
+      "keywords": [
+        "White Economy",
+        "healthcare",
+        "pharmaceuticals",
+        "medical technology",
+        "wellness",
+        "social care"
+      ],
+      "words": [
+        {
+          "word": "Number",
+          "start": 0.45,
+          "end": 0.893
+        },
+        {
+          "word": "five:",
+          "start": 0.893,
+          "end": 1.189
+        },
+        {
+          "word": "the",
+          "start": 1.189,
+          "end": 1.411
+        },
+        {
+          "word": "White",
+          "start": 1.411,
+          "end": 1.78
+        },
+        {
+          "word": "Economy.",
+          "start": 1.78,
+          "end": 2.483
+        },
+        {
+          "word": "In",
+          "start": 2.483,
+          "end": 2.631
+        },
+        {
+          "word": "this",
+          "start": 2.631,
+          "end": 2.926
+        },
+        {
+          "word": "framework,",
+          "start": 2.926,
+          "end": 3.651
+        },
+        {
+          "word": "the",
+          "start": 3.651,
+          "end": 3.872
+        },
+        {
+          "word": "White",
+          "start": 3.872,
+          "end": 4.242
+        },
+        {
+          "word": "Economy",
+          "start": 4.242,
+          "end": 4.759
+        },
+        {
+          "word": "covers",
+          "start": 4.759,
+          "end": 5.203
+        },
+        {
+          "word": "healthcare,",
+          "start": 5.203,
+          "end": 6.001
+        },
+        {
+          "word": "pharmaceuticals,",
+          "start": 6.001,
+          "end": 7.169
+        },
+        {
+          "word": "medical",
+          "start": 7.169,
+          "end": 7.686
+        },
+        {
+          "word": "technology,",
+          "start": 7.686,
+          "end": 8.485
+        },
+        {
+          "word": "wellness,",
+          "start": 8.485,
+          "end": 9.135
+        },
+        {
+          "word": "and",
+          "start": 9.135,
+          "end": 9.357
+        },
+        {
+          "word": "social",
+          "start": 9.357,
+          "end": 9.8
+        },
+        {
+          "word": "care.",
+          "start": 9.8,
+          "end": 10.281
+        },
+        {
+          "word": "Five",
+          "start": 10.281,
+          "end": 10.576
+        },
+        {
+          "word": "closely",
+          "start": 10.576,
+          "end": 11.094
+        },
+        {
+          "word": "connected",
+          "start": 11.094,
+          "end": 11.759
+        },
+        {
+          "word": "sectors",
+          "start": 11.759,
+          "end": 12.276
+        },
+        {
+          "word": "define",
+          "start": 12.276,
+          "end": 12.72
+        },
+        {
+          "word": "it.",
+          "start": 12.72,
+          "end": 13.053
+        },
+        {
+          "word": "Healthcare",
+          "start": 13.053,
+          "end": 13.792
+        },
+        {
+          "word": "includes",
+          "start": 13.792,
+          "end": 14.383
+        },
+        {
+          "word": "clinical",
+          "start": 14.383,
+          "end": 14.974
+        },
+        {
+          "word": "services,",
+          "start": 14.974,
+          "end": 15.625
+        },
+        {
+          "word": "hospitals,",
+          "start": 15.625,
+          "end": 16.349
+        },
+        {
+          "word": "and",
+          "start": 16.349,
+          "end": 16.571
+        },
+        {
+          "word": "medical",
+          "start": 16.571,
+          "end": 17.088
+        },
+        {
+          "word": "professionals.",
+          "start": 17.088,
+          "end": 18.234
+        },
+        {
+          "word": "Pharmaceuticals",
+          "start": 18.234,
+          "end": 19.343
+        },
+        {
+          "word": "cover",
+          "start": 19.343,
+          "end": 19.712
+        },
+        {
+          "word": "the",
+          "start": 19.712,
+          "end": 19.934
+        },
+        {
+          "word": "development",
+          "start": 19.934,
+          "end": 20.747
+        },
+        {
+          "word": "and",
+          "start": 20.747,
+          "end": 20.969
+        },
+        {
+          "word": "provision",
+          "start": 20.969,
+          "end": 21.634
+        },
+        {
+          "word": "of",
+          "start": 21.634,
+          "end": 21.782
+        },
+        {
+          "word": "medicines.",
+          "start": 21.782,
+          "end": 22.632
+        },
+        {
+          "word": "Medical",
+          "start": 22.632,
+          "end": 23.149
+        },
+        {
+          "word": "technology",
+          "start": 23.149,
+          "end": 23.889
+        },
+        {
+          "word": "encompasses",
+          "start": 23.889,
+          "end": 24.702
+        },
+        {
+          "word": "diagnostic",
+          "start": 24.702,
+          "end": 25.441
+        },
+        {
+          "word": "tools,",
+          "start": 25.441,
+          "end": 25.869
+        },
+        {
+          "word": "equipment,",
+          "start": 25.869,
+          "end": 26.594
+        },
+        {
+          "word": "and",
+          "start": 26.594,
+          "end": 26.816
+        },
+        {
+          "word": "clinical",
+          "start": 26.816,
+          "end": 27.407
+        },
+        {
+          "word": "innovations.",
+          "start": 27.407,
+          "end": 28.405
+        },
+        {
+          "word": "Wellness",
+          "start": 28.405,
+          "end": 28.996
+        },
+        {
+          "word": "focuses",
+          "start": 28.996,
+          "end": 29.514
+        },
+        {
+          "word": "on",
+          "start": 29.514,
+          "end": 29.661
+        },
+        {
+          "word": "preventive",
+          "start": 29.661,
+          "end": 30.4
+        },
+        {
+          "word": "health",
+          "start": 30.4,
+          "end": 30.844
+        },
+        {
+          "word": "and",
+          "start": 30.844,
+          "end": 31.066
+        },
+        {
+          "word": "well-being",
+          "start": 31.066,
+          "end": 31.731
+        },
+        {
+          "word": "services.",
+          "start": 31.731,
+          "end": 32.507
+        },
+        {
+          "word": "And",
+          "start": 32.507,
+          "end": 32.729
+        },
+        {
+          "word": "social",
+          "start": 32.729,
+          "end": 33.172
+        },
+        {
+          "word": "care",
+          "start": 33.172,
+          "end": 33.468
+        },
+        {
+          "word": "addresses",
+          "start": 33.468,
+          "end": 34.133
+        },
+        {
+          "word": "structured",
+          "start": 34.133,
+          "end": 34.872
+        },
+        {
+          "word": "support",
+          "start": 34.872,
+          "end": 35.39
+        },
+        {
+          "word": "services",
+          "start": 35.39,
+          "end": 35.981
+        },
+        {
+          "word": "for",
+          "start": 35.981,
+          "end": 36.203
+        },
+        {
+          "word": "individuals",
+          "start": 36.203,
+          "end": 37.016
+        },
+        {
+          "word": "and",
+          "start": 37.016,
+          "end": 37.238
+        },
+        {
+          "word": "communities.",
+          "start": 37.238,
+          "end": 38.236
+        },
+        {
+          "word": "Together,",
+          "start": 38.236,
+          "end": 38.886
+        },
+        {
+          "word": "these",
+          "start": 38.886,
+          "end": 39.256
+        },
+        {
+          "word": "five",
+          "start": 39.256,
+          "end": 39.551
+        },
+        {
+          "word": "sectors",
+          "start": 39.551,
+          "end": 40.069
+        },
+        {
+          "word": "form",
+          "start": 40.069,
+          "end": 40.364
+        },
+        {
+          "word": "the",
+          "start": 40.364,
+          "end": 40.586
+        },
+        {
+          "word": "core",
+          "start": 40.586,
+          "end": 40.882
+        },
+        {
+          "word": "focus",
+          "start": 40.882,
+          "end": 41.251
+        },
+        {
+          "word": "of",
+          "start": 41.251,
+          "end": 41.399
+        },
+        {
+          "word": "the",
+          "start": 41.399,
+          "end": 41.621
+        },
+        {
+          "word": "White",
+          "start": 41.621,
+          "end": 41.99
+        },
+        {
+          "word": "Economy.",
+          "start": 41.99,
+          "end": 42.693
+        }
+      ]
+    },
+    {
+      "id": "econ_06_silver",
+      "chapter": "06",
+      "label": "Silver Economy",
+      "accent": "#94A3B8",
+      "wavFile": "assets/audio/color_economies/econ_06_silver.wav",
+      "startFrame": 10156,
+      "durationFrames": 1141,
+      "durationSec": 38.041,
+      "text": "Number six: the Silver Economy. The source defines the Silver Economy as goods, services, housing, and healthcare tailored for the ageing or senior population. Notice the two key parts of this definition: what is provided, and for whom. What is provided covers four areas \u2014 goods designed for older adults, specialised services, age-friendly housing, and dedicated healthcare. And the target group is clearly defined as the ageing or senior population. This makes the Silver Economy straightforward to distinguish from the broader White Economy in exam questions.",
+      "keywords": [
+        "Silver Economy",
+        "goods",
+        "services",
+        "housing",
+        "healthcare",
+        "ageing",
+        "senior population"
+      ],
+      "words": [
+        {
+          "word": "Number",
+          "start": 0.45,
+          "end": 0.906
+        },
+        {
+          "word": "six:",
+          "start": 0.906,
+          "end": 1.134
+        },
+        {
+          "word": "the",
+          "start": 1.134,
+          "end": 1.362
+        },
+        {
+          "word": "Silver",
+          "start": 1.362,
+          "end": 1.818
+        },
+        {
+          "word": "Economy.",
+          "start": 1.818,
+          "end": 2.539
+        },
+        {
+          "word": "The",
+          "start": 2.539,
+          "end": 2.767
+        },
+        {
+          "word": "source",
+          "start": 2.767,
+          "end": 3.223
+        },
+        {
+          "word": "defines",
+          "start": 3.223,
+          "end": 3.755
+        },
+        {
+          "word": "the",
+          "start": 3.755,
+          "end": 3.983
+        },
+        {
+          "word": "Silver",
+          "start": 3.983,
+          "end": 4.439
+        },
+        {
+          "word": "Economy",
+          "start": 4.439,
+          "end": 4.97
+        },
+        {
+          "word": "as",
+          "start": 4.97,
+          "end": 5.122
+        },
+        {
+          "word": "goods,",
+          "start": 5.122,
+          "end": 5.563
+        },
+        {
+          "word": "services,",
+          "start": 5.563,
+          "end": 6.232
+        },
+        {
+          "word": "housing,",
+          "start": 6.232,
+          "end": 6.824
+        },
+        {
+          "word": "and",
+          "start": 6.824,
+          "end": 7.052
+        },
+        {
+          "word": "healthcare",
+          "start": 7.052,
+          "end": 7.812
+        },
+        {
+          "word": "tailored",
+          "start": 7.812,
+          "end": 8.42
+        },
+        {
+          "word": "for",
+          "start": 8.42,
+          "end": 8.648
+        },
+        {
+          "word": "the",
+          "start": 8.648,
+          "end": 8.876
+        },
+        {
+          "word": "ageing",
+          "start": 8.876,
+          "end": 9.331
+        },
+        {
+          "word": "or",
+          "start": 9.331,
+          "end": 9.483
+        },
+        {
+          "word": "senior",
+          "start": 9.483,
+          "end": 9.939
+        },
+        {
+          "word": "population.",
+          "start": 9.939,
+          "end": 10.889
+        },
+        {
+          "word": "Notice",
+          "start": 10.889,
+          "end": 11.345
+        },
+        {
+          "word": "the",
+          "start": 11.345,
+          "end": 11.573
+        },
+        {
+          "word": "two",
+          "start": 11.573,
+          "end": 11.801
+        },
+        {
+          "word": "key",
+          "start": 11.801,
+          "end": 12.029
+        },
+        {
+          "word": "parts",
+          "start": 12.029,
+          "end": 12.408
+        },
+        {
+          "word": "of",
+          "start": 12.408,
+          "end": 12.56
+        },
+        {
+          "word": "this",
+          "start": 12.56,
+          "end": 12.864
+        },
+        {
+          "word": "definition:",
+          "start": 12.864,
+          "end": 13.624
+        },
+        {
+          "word": "what",
+          "start": 13.624,
+          "end": 13.928
+        },
+        {
+          "word": "is",
+          "start": 13.928,
+          "end": 14.08
+        },
+        {
+          "word": "provided,",
+          "start": 14.08,
+          "end": 14.748
+        },
+        {
+          "word": "and",
+          "start": 14.748,
+          "end": 14.976
+        },
+        {
+          "word": "for",
+          "start": 14.976,
+          "end": 15.204
+        },
+        {
+          "word": "whom.",
+          "start": 15.204,
+          "end": 15.698
+        },
+        {
+          "word": "What",
+          "start": 15.698,
+          "end": 16.002
+        },
+        {
+          "word": "is",
+          "start": 16.002,
+          "end": 16.154
+        },
+        {
+          "word": "provided",
+          "start": 16.154,
+          "end": 16.762
+        },
+        {
+          "word": "covers",
+          "start": 16.762,
+          "end": 17.218
+        },
+        {
+          "word": "four",
+          "start": 17.218,
+          "end": 17.521
+        },
+        {
+          "word": "areas",
+          "start": 17.521,
+          "end": 17.901
+        },
+        {
+          "word": "\u2014",
+          "start": 17.901,
+          "end": 18.053
+        },
+        {
+          "word": "goods",
+          "start": 18.053,
+          "end": 18.433
+        },
+        {
+          "word": "designed",
+          "start": 18.433,
+          "end": 19.041
+        },
+        {
+          "word": "for",
+          "start": 19.041,
+          "end": 19.269
+        },
+        {
+          "word": "older",
+          "start": 19.269,
+          "end": 19.649
+        },
+        {
+          "word": "adults,",
+          "start": 19.649,
+          "end": 20.165
+        },
+        {
+          "word": "specialised",
+          "start": 20.165,
+          "end": 21.001
+        },
+        {
+          "word": "services,",
+          "start": 21.001,
+          "end": 21.67
+        },
+        {
+          "word": "age-friendly",
+          "start": 21.67,
+          "end": 22.505
+        },
+        {
+          "word": "housing,",
+          "start": 22.505,
+          "end": 23.098
+        },
+        {
+          "word": "and",
+          "start": 23.098,
+          "end": 23.326
+        },
+        {
+          "word": "dedicated",
+          "start": 23.326,
+          "end": 24.01
+        },
+        {
+          "word": "healthcare.",
+          "start": 24.01,
+          "end": 24.959
+        },
+        {
+          "word": "And",
+          "start": 24.959,
+          "end": 25.187
+        },
+        {
+          "word": "the",
+          "start": 25.187,
+          "end": 25.415
+        },
+        {
+          "word": "target",
+          "start": 25.415,
+          "end": 25.871
+        },
+        {
+          "word": "group",
+          "start": 25.871,
+          "end": 26.251
+        },
+        {
+          "word": "is",
+          "start": 26.251,
+          "end": 26.403
+        },
+        {
+          "word": "clearly",
+          "start": 26.403,
+          "end": 26.935
+        },
+        {
+          "word": "defined",
+          "start": 26.935,
+          "end": 27.467
+        },
+        {
+          "word": "as",
+          "start": 27.467,
+          "end": 27.618
+        },
+        {
+          "word": "the",
+          "start": 27.618,
+          "end": 27.846
+        },
+        {
+          "word": "ageing",
+          "start": 27.846,
+          "end": 28.302
+        },
+        {
+          "word": "or",
+          "start": 28.302,
+          "end": 28.454
+        },
+        {
+          "word": "senior",
+          "start": 28.454,
+          "end": 28.91
+        },
+        {
+          "word": "population.",
+          "start": 28.91,
+          "end": 29.86
+        },
+        {
+          "word": "This",
+          "start": 29.86,
+          "end": 30.164
+        },
+        {
+          "word": "makes",
+          "start": 30.164,
+          "end": 30.544
+        },
+        {
+          "word": "the",
+          "start": 30.544,
+          "end": 30.771
+        },
+        {
+          "word": "Silver",
+          "start": 30.771,
+          "end": 31.227
+        },
+        {
+          "word": "Economy",
+          "start": 31.227,
+          "end": 31.759
+        },
+        {
+          "word": "straightforward",
+          "start": 31.759,
+          "end": 32.899
+        },
+        {
+          "word": "to",
+          "start": 32.899,
+          "end": 33.051
+        },
+        {
+          "word": "distinguish",
+          "start": 33.051,
+          "end": 33.886
+        },
+        {
+          "word": "from",
+          "start": 33.886,
+          "end": 34.19
+        },
+        {
+          "word": "the",
+          "start": 34.19,
+          "end": 34.418
+        },
+        {
+          "word": "broader",
+          "start": 34.418,
+          "end": 34.95
+        },
+        {
+          "word": "White",
+          "start": 34.95,
+          "end": 35.33
+        },
+        {
+          "word": "Economy",
+          "start": 35.33,
+          "end": 35.862
+        },
+        {
+          "word": "in",
+          "start": 35.862,
+          "end": 36.014
+        },
+        {
+          "word": "exam",
+          "start": 36.014,
+          "end": 36.318
+        },
+        {
+          "word": "questions.",
+          "start": 36.318,
+          "end": 37.191
+        }
+      ]
+    },
+    {
+      "id": "econ_07_yellow",
+      "chapter": "07",
+      "label": "Yellow Economy",
+      "accent": "#EAB308",
+      "wavFile": "assets/audio/color_economies/econ_07_yellow.wav",
+      "startFrame": 11297,
+      "durationFrames": 1294,
+      "durationSec": 43.143,
+      "text": "Number seven: the Yellow Economy. According to the source, the Yellow Economy focuses on new development models and opportunities in the desert, such as desert tourism, use of renewable energies, sustainable agriculture, and enterprise development. All four elements connect arid and desert environments to economic opportunity. Desert tourism develops responsible visitor experiences around desert landscapes. Renewable energies leverage desert conditions for clean energy generation. Sustainable agriculture introduces cultivation methods suited to arid regions. And enterprise development fosters businesses and livelihoods in desert areas.",
+      "keywords": [
+        "Yellow Economy",
+        "desert",
+        "desert tourism",
+        "renewable energies",
+        "sustainable agriculture",
+        "enterprise development"
+      ],
+      "words": [
+        {
+          "word": "Number",
+          "start": 0.45,
+          "end": 0.891
+        },
+        {
+          "word": "seven:",
+          "start": 0.891,
+          "end": 1.258
+        },
+        {
+          "word": "the",
+          "start": 1.258,
+          "end": 1.479
+        },
+        {
+          "word": "Yellow",
+          "start": 1.479,
+          "end": 1.919
+        },
+        {
+          "word": "Economy.",
+          "start": 1.919,
+          "end": 2.617
+        },
+        {
+          "word": "According",
+          "start": 2.617,
+          "end": 3.279
+        },
+        {
+          "word": "to",
+          "start": 3.279,
+          "end": 3.426
+        },
+        {
+          "word": "the",
+          "start": 3.426,
+          "end": 3.646
+        },
+        {
+          "word": "source,",
+          "start": 3.646,
+          "end": 4.146
+        },
+        {
+          "word": "the",
+          "start": 4.146,
+          "end": 4.366
+        },
+        {
+          "word": "Yellow",
+          "start": 4.366,
+          "end": 4.807
+        },
+        {
+          "word": "Economy",
+          "start": 4.807,
+          "end": 5.321
+        },
+        {
+          "word": "focuses",
+          "start": 5.321,
+          "end": 5.836
+        },
+        {
+          "word": "on",
+          "start": 5.836,
+          "end": 5.982
+        },
+        {
+          "word": "new",
+          "start": 5.982,
+          "end": 6.203
+        },
+        {
+          "word": "development",
+          "start": 6.203,
+          "end": 7.011
+        },
+        {
+          "word": "models",
+          "start": 7.011,
+          "end": 7.452
+        },
+        {
+          "word": "and",
+          "start": 7.452,
+          "end": 7.672
+        },
+        {
+          "word": "opportunities",
+          "start": 7.672,
+          "end": 8.627
+        },
+        {
+          "word": "in",
+          "start": 8.627,
+          "end": 8.774
+        },
+        {
+          "word": "the",
+          "start": 8.774,
+          "end": 8.995
+        },
+        {
+          "word": "desert,",
+          "start": 8.995,
+          "end": 9.494
+        },
+        {
+          "word": "such",
+          "start": 9.494,
+          "end": 9.788
+        },
+        {
+          "word": "as",
+          "start": 9.788,
+          "end": 9.935
+        },
+        {
+          "word": "desert",
+          "start": 9.935,
+          "end": 10.376
+        },
+        {
+          "word": "tourism,",
+          "start": 10.376,
+          "end": 10.949
+        },
+        {
+          "word": "use",
+          "start": 10.949,
+          "end": 11.17
+        },
+        {
+          "word": "of",
+          "start": 11.17,
+          "end": 11.317
+        },
+        {
+          "word": "renewable",
+          "start": 11.317,
+          "end": 11.978
+        },
+        {
+          "word": "energies,",
+          "start": 11.978,
+          "end": 12.624
+        },
+        {
+          "word": "sustainable",
+          "start": 12.624,
+          "end": 13.433
+        },
+        {
+          "word": "agriculture,",
+          "start": 13.433,
+          "end": 14.3
+        },
+        {
+          "word": "and",
+          "start": 14.3,
+          "end": 14.52
+        },
+        {
+          "word": "enterprise",
+          "start": 14.52,
+          "end": 15.255
+        },
+        {
+          "word": "development.",
+          "start": 15.255,
+          "end": 16.247
+        },
+        {
+          "word": "All",
+          "start": 16.247,
+          "end": 16.467
+        },
+        {
+          "word": "four",
+          "start": 16.467,
+          "end": 16.761
+        },
+        {
+          "word": "elements",
+          "start": 16.761,
+          "end": 17.349
+        },
+        {
+          "word": "connect",
+          "start": 17.349,
+          "end": 17.863
+        },
+        {
+          "word": "arid",
+          "start": 17.863,
+          "end": 18.157
+        },
+        {
+          "word": "and",
+          "start": 18.157,
+          "end": 18.377
+        },
+        {
+          "word": "desert",
+          "start": 18.377,
+          "end": 18.818
+        },
+        {
+          "word": "environments",
+          "start": 18.818,
+          "end": 19.7
+        },
+        {
+          "word": "to",
+          "start": 19.7,
+          "end": 19.847
+        },
+        {
+          "word": "economic",
+          "start": 19.847,
+          "end": 20.435
+        },
+        {
+          "word": "opportunity.",
+          "start": 20.435,
+          "end": 21.426
+        },
+        {
+          "word": "Desert",
+          "start": 21.426,
+          "end": 21.867
+        },
+        {
+          "word": "tourism",
+          "start": 21.867,
+          "end": 22.382
+        },
+        {
+          "word": "develops",
+          "start": 22.382,
+          "end": 22.969
+        },
+        {
+          "word": "responsible",
+          "start": 22.969,
+          "end": 23.778
+        },
+        {
+          "word": "visitor",
+          "start": 23.778,
+          "end": 24.292
+        },
+        {
+          "word": "experiences",
+          "start": 24.292,
+          "end": 25.1
+        },
+        {
+          "word": "around",
+          "start": 25.1,
+          "end": 25.541
+        },
+        {
+          "word": "desert",
+          "start": 25.541,
+          "end": 25.982
+        },
+        {
+          "word": "landscapes.",
+          "start": 25.982,
+          "end": 26.9
+        },
+        {
+          "word": "Renewable",
+          "start": 26.9,
+          "end": 27.561
+        },
+        {
+          "word": "energies",
+          "start": 27.561,
+          "end": 28.149
+        },
+        {
+          "word": "leverage",
+          "start": 28.149,
+          "end": 28.737
+        },
+        {
+          "word": "desert",
+          "start": 28.737,
+          "end": 29.178
+        },
+        {
+          "word": "conditions",
+          "start": 29.178,
+          "end": 29.913
+        },
+        {
+          "word": "for",
+          "start": 29.913,
+          "end": 30.133
+        },
+        {
+          "word": "clean",
+          "start": 30.133,
+          "end": 30.5
+        },
+        {
+          "word": "energy",
+          "start": 30.5,
+          "end": 30.941
+        },
+        {
+          "word": "generation.",
+          "start": 30.941,
+          "end": 31.86
+        },
+        {
+          "word": "Sustainable",
+          "start": 31.86,
+          "end": 32.668
+        },
+        {
+          "word": "agriculture",
+          "start": 32.668,
+          "end": 33.476
+        },
+        {
+          "word": "introduces",
+          "start": 33.476,
+          "end": 34.211
+        },
+        {
+          "word": "cultivation",
+          "start": 34.211,
+          "end": 35.019
+        },
+        {
+          "word": "methods",
+          "start": 35.019,
+          "end": 35.533
+        },
+        {
+          "word": "suited",
+          "start": 35.533,
+          "end": 35.974
+        },
+        {
+          "word": "to",
+          "start": 35.974,
+          "end": 36.121
+        },
+        {
+          "word": "arid",
+          "start": 36.121,
+          "end": 36.415
+        },
+        {
+          "word": "regions.",
+          "start": 36.415,
+          "end": 37.113
+        },
+        {
+          "word": "And",
+          "start": 37.113,
+          "end": 37.333
+        },
+        {
+          "word": "enterprise",
+          "start": 37.333,
+          "end": 38.068
+        },
+        {
+          "word": "development",
+          "start": 38.068,
+          "end": 38.876
+        },
+        {
+          "word": "fosters",
+          "start": 38.876,
+          "end": 39.39
+        },
+        {
+          "word": "businesses",
+          "start": 39.39,
+          "end": 40.125
+        },
+        {
+          "word": "and",
+          "start": 40.125,
+          "end": 40.346
+        },
+        {
+          "word": "livelihoods",
+          "start": 40.346,
+          "end": 41.154
+        },
+        {
+          "word": "in",
+          "start": 41.154,
+          "end": 41.301
+        },
+        {
+          "word": "desert",
+          "start": 41.301,
+          "end": 41.742
+        },
+        {
+          "word": "areas.",
+          "start": 41.742,
+          "end": 42.293
+        }
+      ]
+    },
+    {
+      "id": "econ_08_red",
+      "chapter": "08",
+      "label": "Red Economy",
+      "accent": "#EF4444",
+      "wavFile": "assets/audio/color_economies/econ_08_red.wav",
+      "startFrame": 12591,
+      "durationFrames": 1181,
+      "durationSec": 39.377,
+      "text": "Number eight: the Red Economy. In the supplied framework, the Red Economy represents traditional mass production, heavy industry, and resource-intensive consumerism. Its three defining pillars are clear. Traditional mass production focuses on large-scale standardised manufacturing. Heavy industry covers capital-intensive and large industrial sectors. And resource-intensive consumerism reflects consumption patterns driven by heavy use of natural and industrial resources. Keeping these three exact terms in mind makes the Red Economy easy to identify in multiple-choice questions.",
+      "keywords": [
+        "Red Economy",
+        "traditional mass production",
+        "heavy industry",
+        "resource-intensive consumerism"
+      ],
+      "words": [
+        {
+          "word": "Number",
+          "start": 0.45,
+          "end": 0.895
+        },
+        {
+          "word": "eight:",
+          "start": 0.895,
+          "end": 1.267
+        },
+        {
+          "word": "the",
+          "start": 1.267,
+          "end": 1.489
+        },
+        {
+          "word": "Red",
+          "start": 1.489,
+          "end": 1.712
+        },
+        {
+          "word": "Economy.",
+          "start": 1.712,
+          "end": 2.417
+        },
+        {
+          "word": "In",
+          "start": 2.417,
+          "end": 2.566
+        },
+        {
+          "word": "the",
+          "start": 2.566,
+          "end": 2.789
+        },
+        {
+          "word": "supplied",
+          "start": 2.789,
+          "end": 3.382
+        },
+        {
+          "word": "framework,",
+          "start": 3.382,
+          "end": 4.11
+        },
+        {
+          "word": "the",
+          "start": 4.11,
+          "end": 4.333
+        },
+        {
+          "word": "Red",
+          "start": 4.333,
+          "end": 4.555
+        },
+        {
+          "word": "Economy",
+          "start": 4.555,
+          "end": 5.075
+        },
+        {
+          "word": "represents",
+          "start": 5.075,
+          "end": 5.817
+        },
+        {
+          "word": "traditional",
+          "start": 5.817,
+          "end": 6.634
+        },
+        {
+          "word": "mass",
+          "start": 6.634,
+          "end": 6.931
+        },
+        {
+          "word": "production,",
+          "start": 6.931,
+          "end": 7.733
+        },
+        {
+          "word": "heavy",
+          "start": 7.733,
+          "end": 8.104
+        },
+        {
+          "word": "industry,",
+          "start": 8.104,
+          "end": 8.757
+        },
+        {
+          "word": "and",
+          "start": 8.757,
+          "end": 8.98
+        },
+        {
+          "word": "resource-intensive",
+          "start": 8.98,
+          "end": 10.242
+        },
+        {
+          "word": "consumerism.",
+          "start": 10.242,
+          "end": 11.244
+        },
+        {
+          "word": "Its",
+          "start": 11.244,
+          "end": 11.467
+        },
+        {
+          "word": "three",
+          "start": 11.467,
+          "end": 11.838
+        },
+        {
+          "word": "defining",
+          "start": 11.838,
+          "end": 12.432
+        },
+        {
+          "word": "pillars",
+          "start": 12.432,
+          "end": 12.952
+        },
+        {
+          "word": "are",
+          "start": 12.952,
+          "end": 13.175
+        },
+        {
+          "word": "clear.",
+          "start": 13.175,
+          "end": 13.731
+        },
+        {
+          "word": "Traditional",
+          "start": 13.731,
+          "end": 14.548
+        },
+        {
+          "word": "mass",
+          "start": 14.548,
+          "end": 14.845
+        },
+        {
+          "word": "production",
+          "start": 14.845,
+          "end": 15.587
+        },
+        {
+          "word": "focuses",
+          "start": 15.587,
+          "end": 16.107
+        },
+        {
+          "word": "on",
+          "start": 16.107,
+          "end": 16.256
+        },
+        {
+          "word": "large-scale",
+          "start": 16.256,
+          "end": 16.998
+        },
+        {
+          "word": "standardised",
+          "start": 16.998,
+          "end": 17.889
+        },
+        {
+          "word": "manufacturing.",
+          "start": 17.889,
+          "end": 19.039
+        },
+        {
+          "word": "Heavy",
+          "start": 19.039,
+          "end": 19.411
+        },
+        {
+          "word": "industry",
+          "start": 19.411,
+          "end": 20.005
+        },
+        {
+          "word": "covers",
+          "start": 20.005,
+          "end": 20.45
+        },
+        {
+          "word": "capital-intensive",
+          "start": 20.45,
+          "end": 21.638
+        },
+        {
+          "word": "and",
+          "start": 21.638,
+          "end": 21.861
+        },
+        {
+          "word": "large",
+          "start": 21.861,
+          "end": 22.232
+        },
+        {
+          "word": "industrial",
+          "start": 22.232,
+          "end": 22.974
+        },
+        {
+          "word": "sectors.",
+          "start": 22.974,
+          "end": 23.679
+        },
+        {
+          "word": "And",
+          "start": 23.679,
+          "end": 23.902
+        },
+        {
+          "word": "resource-intensive",
+          "start": 23.902,
+          "end": 25.164
+        },
+        {
+          "word": "consumerism",
+          "start": 25.164,
+          "end": 25.981
+        },
+        {
+          "word": "reflects",
+          "start": 25.981,
+          "end": 26.575
+        },
+        {
+          "word": "consumption",
+          "start": 26.575,
+          "end": 27.391
+        },
+        {
+          "word": "patterns",
+          "start": 27.391,
+          "end": 27.985
+        },
+        {
+          "word": "driven",
+          "start": 27.985,
+          "end": 28.431
+        },
+        {
+          "word": "by",
+          "start": 28.431,
+          "end": 28.579
+        },
+        {
+          "word": "heavy",
+          "start": 28.579,
+          "end": 28.95
+        },
+        {
+          "word": "use",
+          "start": 28.95,
+          "end": 29.173
+        },
+        {
+          "word": "of",
+          "start": 29.173,
+          "end": 29.322
+        },
+        {
+          "word": "natural",
+          "start": 29.322,
+          "end": 29.841
+        },
+        {
+          "word": "and",
+          "start": 29.841,
+          "end": 30.064
+        },
+        {
+          "word": "industrial",
+          "start": 30.064,
+          "end": 30.806
+        },
+        {
+          "word": "resources.",
+          "start": 30.806,
+          "end": 31.66
+        },
+        {
+          "word": "Keeping",
+          "start": 31.66,
+          "end": 32.18
+        },
+        {
+          "word": "these",
+          "start": 32.18,
+          "end": 32.551
+        },
+        {
+          "word": "three",
+          "start": 32.551,
+          "end": 32.922
+        },
+        {
+          "word": "exact",
+          "start": 32.922,
+          "end": 33.293
+        },
+        {
+          "word": "terms",
+          "start": 33.293,
+          "end": 33.665
+        },
+        {
+          "word": "in",
+          "start": 33.665,
+          "end": 33.813
+        },
+        {
+          "word": "mind",
+          "start": 33.813,
+          "end": 34.11
+        },
+        {
+          "word": "makes",
+          "start": 34.11,
+          "end": 34.481
+        },
+        {
+          "word": "the",
+          "start": 34.481,
+          "end": 34.704
+        },
+        {
+          "word": "Red",
+          "start": 34.704,
+          "end": 34.927
+        },
+        {
+          "word": "Economy",
+          "start": 34.927,
+          "end": 35.446
+        },
+        {
+          "word": "easy",
+          "start": 35.446,
+          "end": 35.743
+        },
+        {
+          "word": "to",
+          "start": 35.743,
+          "end": 35.892
+        },
+        {
+          "word": "identify",
+          "start": 35.892,
+          "end": 36.486
+        },
+        {
+          "word": "in",
+          "start": 36.486,
+          "end": 36.634
+        },
+        {
+          "word": "multiple-choice",
+          "start": 36.634,
+          "end": 37.674
+        },
+        {
+          "word": "questions.",
+          "start": 37.674,
+          "end": 38.527
+        }
+      ]
+    },
+    {
+      "id": "econ_09_grey",
+      "chapter": "09",
+      "label": "Grey Economy",
+      "accent": "#64748B",
+      "wavFile": "assets/audio/color_economies/econ_09_grey.wav",
+      "startFrame": 13772,
+      "durationFrames": 1058,
+      "durationSec": 35.255,
+      "text": "Number nine: the Grey Economy \u2014 also known as the informal or shadow economy. The source defines it as informal labour, cash-based transactions, and unrecorded legal business activity. Pay close attention to the wording here: it specifically refers to legal business activity that is unrecorded. That means informal workers and cash-based small businesses are not the same as criminal enterprises. Holding this distinction clearly will help you avoid a very common confusion between the Grey Economy and the Black Economy.",
+      "keywords": [
+        "Grey Economy",
+        "informal",
+        "shadow economy",
+        "informal labour",
+        "cash-based transactions",
+        "unrecorded legal business activity"
+      ],
+      "words": [
+        {
+          "word": "Number",
+          "start": 0.45,
+          "end": 0.905
+        },
+        {
+          "word": "nine:",
+          "start": 0.905,
+          "end": 1.208
+        },
+        {
+          "word": "the",
+          "start": 1.208,
+          "end": 1.435
+        },
+        {
+          "word": "Grey",
+          "start": 1.435,
+          "end": 1.738
+        },
+        {
+          "word": "Economy",
+          "start": 1.738,
+          "end": 2.269
+        },
+        {
+          "word": "\u2014",
+          "start": 2.269,
+          "end": 2.42
+        },
+        {
+          "word": "also",
+          "start": 2.42,
+          "end": 2.723
+        },
+        {
+          "word": "known",
+          "start": 2.723,
+          "end": 3.102
+        },
+        {
+          "word": "as",
+          "start": 3.102,
+          "end": 3.254
+        },
+        {
+          "word": "the",
+          "start": 3.254,
+          "end": 3.481
+        },
+        {
+          "word": "informal",
+          "start": 3.481,
+          "end": 4.087
+        },
+        {
+          "word": "or",
+          "start": 4.087,
+          "end": 4.239
+        },
+        {
+          "word": "shadow",
+          "start": 4.239,
+          "end": 4.693
+        },
+        {
+          "word": "economy.",
+          "start": 4.693,
+          "end": 5.413
+        },
+        {
+          "word": "The",
+          "start": 5.413,
+          "end": 5.641
+        },
+        {
+          "word": "source",
+          "start": 5.641,
+          "end": 6.095
+        },
+        {
+          "word": "defines",
+          "start": 6.095,
+          "end": 6.626
+        },
+        {
+          "word": "it",
+          "start": 6.626,
+          "end": 6.777
+        },
+        {
+          "word": "as",
+          "start": 6.777,
+          "end": 6.929
+        },
+        {
+          "word": "informal",
+          "start": 6.929,
+          "end": 7.535
+        },
+        {
+          "word": "labour,",
+          "start": 7.535,
+          "end": 8.05
+        },
+        {
+          "word": "cash-based",
+          "start": 8.05,
+          "end": 8.732
+        },
+        {
+          "word": "transactions,",
+          "start": 8.732,
+          "end": 9.702
+        },
+        {
+          "word": "and",
+          "start": 9.702,
+          "end": 9.929
+        },
+        {
+          "word": "unrecorded",
+          "start": 9.929,
+          "end": 10.687
+        },
+        {
+          "word": "legal",
+          "start": 10.687,
+          "end": 11.066
+        },
+        {
+          "word": "business",
+          "start": 11.066,
+          "end": 11.672
+        },
+        {
+          "word": "activity.",
+          "start": 11.672,
+          "end": 12.468
+        },
+        {
+          "word": "Pay",
+          "start": 12.468,
+          "end": 12.695
+        },
+        {
+          "word": "close",
+          "start": 12.695,
+          "end": 13.074
+        },
+        {
+          "word": "attention",
+          "start": 13.074,
+          "end": 13.756
+        },
+        {
+          "word": "to",
+          "start": 13.756,
+          "end": 13.908
+        },
+        {
+          "word": "the",
+          "start": 13.908,
+          "end": 14.135
+        },
+        {
+          "word": "wording",
+          "start": 14.135,
+          "end": 14.665
+        },
+        {
+          "word": "here:",
+          "start": 14.665,
+          "end": 14.968
+        },
+        {
+          "word": "it",
+          "start": 14.968,
+          "end": 15.12
+        },
+        {
+          "word": "specifically",
+          "start": 15.12,
+          "end": 16.029
+        },
+        {
+          "word": "refers",
+          "start": 16.029,
+          "end": 16.484
+        },
+        {
+          "word": "to",
+          "start": 16.484,
+          "end": 16.635
+        },
+        {
+          "word": "legal",
+          "start": 16.635,
+          "end": 17.014
+        },
+        {
+          "word": "business",
+          "start": 17.014,
+          "end": 17.621
+        },
+        {
+          "word": "activity",
+          "start": 17.621,
+          "end": 18.227
+        },
+        {
+          "word": "that",
+          "start": 18.227,
+          "end": 18.53
+        },
+        {
+          "word": "is",
+          "start": 18.53,
+          "end": 18.681
+        },
+        {
+          "word": "unrecorded.",
+          "start": 18.681,
+          "end": 19.629
+        },
+        {
+          "word": "That",
+          "start": 19.629,
+          "end": 19.932
+        },
+        {
+          "word": "means",
+          "start": 19.932,
+          "end": 20.311
+        },
+        {
+          "word": "informal",
+          "start": 20.311,
+          "end": 20.917
+        },
+        {
+          "word": "workers",
+          "start": 20.917,
+          "end": 21.447
+        },
+        {
+          "word": "and",
+          "start": 21.447,
+          "end": 21.674
+        },
+        {
+          "word": "cash-based",
+          "start": 21.674,
+          "end": 22.356
+        },
+        {
+          "word": "small",
+          "start": 22.356,
+          "end": 22.735
+        },
+        {
+          "word": "businesses",
+          "start": 22.735,
+          "end": 23.493
+        },
+        {
+          "word": "are",
+          "start": 23.493,
+          "end": 23.72
+        },
+        {
+          "word": "not",
+          "start": 23.72,
+          "end": 23.948
+        },
+        {
+          "word": "the",
+          "start": 23.948,
+          "end": 24.175
+        },
+        {
+          "word": "same",
+          "start": 24.175,
+          "end": 24.478
+        },
+        {
+          "word": "as",
+          "start": 24.478,
+          "end": 24.63
+        },
+        {
+          "word": "criminal",
+          "start": 24.63,
+          "end": 25.236
+        },
+        {
+          "word": "enterprises.",
+          "start": 25.236,
+          "end": 26.259
+        },
+        {
+          "word": "Holding",
+          "start": 26.259,
+          "end": 26.789
+        },
+        {
+          "word": "this",
+          "start": 26.789,
+          "end": 27.092
+        },
+        {
+          "word": "distinction",
+          "start": 27.092,
+          "end": 27.926
+        },
+        {
+          "word": "clearly",
+          "start": 27.926,
+          "end": 28.456
+        },
+        {
+          "word": "will",
+          "start": 28.456,
+          "end": 28.759
+        },
+        {
+          "word": "help",
+          "start": 28.759,
+          "end": 29.063
+        },
+        {
+          "word": "you",
+          "start": 29.063,
+          "end": 29.29
+        },
+        {
+          "word": "avoid",
+          "start": 29.29,
+          "end": 29.669
+        },
+        {
+          "word": "a",
+          "start": 29.669,
+          "end": 29.82
+        },
+        {
+          "word": "very",
+          "start": 29.82,
+          "end": 30.123
+        },
+        {
+          "word": "common",
+          "start": 30.123,
+          "end": 30.578
+        },
+        {
+          "word": "confusion",
+          "start": 30.578,
+          "end": 31.26
+        },
+        {
+          "word": "between",
+          "start": 31.26,
+          "end": 31.79
+        },
+        {
+          "word": "the",
+          "start": 31.79,
+          "end": 32.018
+        },
+        {
+          "word": "Grey",
+          "start": 32.018,
+          "end": 32.321
+        },
+        {
+          "word": "Economy",
+          "start": 32.321,
+          "end": 32.851
+        },
+        {
+          "word": "and",
+          "start": 32.851,
+          "end": 33.079
+        },
+        {
+          "word": "the",
+          "start": 33.079,
+          "end": 33.306
+        },
+        {
+          "word": "Black",
+          "start": 33.306,
+          "end": 33.685
+        },
+        {
+          "word": "Economy.",
+          "start": 33.685,
+          "end": 34.405
+        }
+      ]
+    },
+    {
+      "id": "econ_10_black",
+      "chapter": "10",
+      "label": "Black Economy",
+      "accent": "#DC2626",
+      "wavFile": "assets/audio/color_economies/econ_10_black.wav",
+      "startFrame": 14830,
+      "durationFrames": 1145,
+      "durationSec": 38.159,
+      "text": "Number ten: the Black Economy. The source defines the Black Economy as illegal trade, tax evasion, smuggling, and underground criminal markets. Let us compare the Grey Economy and the Black Economy side by side, because this distinction is frequently tested. The Grey Economy covers informal labour, cash-based transactions, and unrecorded legal business activity. By contrast, the Black Economy covers illegal trade, tax evasion, smuggling, and underground criminal markets. In short, Grey is unrecorded legal activity; Black is illegal and criminal market activity.",
+      "keywords": [
+        "Black Economy",
+        "illegal trade",
+        "tax evasion",
+        "smuggling",
+        "underground criminal markets",
+        "unrecorded legal activity"
+      ],
+      "words": [
+        {
+          "word": "Number",
+          "start": 0.45,
+          "end": 0.899
+        },
+        {
+          "word": "ten:",
+          "start": 0.899,
+          "end": 1.124
+        },
+        {
+          "word": "the",
+          "start": 1.124,
+          "end": 1.348
+        },
+        {
+          "word": "Black",
+          "start": 1.348,
+          "end": 1.723
+        },
+        {
+          "word": "Economy.",
+          "start": 1.723,
+          "end": 2.434
+        },
+        {
+          "word": "The",
+          "start": 2.434,
+          "end": 2.659
+        },
+        {
+          "word": "source",
+          "start": 2.659,
+          "end": 3.108
+        },
+        {
+          "word": "defines",
+          "start": 3.108,
+          "end": 3.632
+        },
+        {
+          "word": "the",
+          "start": 3.632,
+          "end": 3.857
+        },
+        {
+          "word": "Black",
+          "start": 3.857,
+          "end": 4.231
+        },
+        {
+          "word": "Economy",
+          "start": 4.231,
+          "end": 4.755
+        },
+        {
+          "word": "as",
+          "start": 4.755,
+          "end": 4.905
+        },
+        {
+          "word": "illegal",
+          "start": 4.905,
+          "end": 5.429
+        },
+        {
+          "word": "trade,",
+          "start": 5.429,
+          "end": 5.863
+        },
+        {
+          "word": "tax",
+          "start": 5.863,
+          "end": 6.088
+        },
+        {
+          "word": "evasion,",
+          "start": 6.088,
+          "end": 6.672
+        },
+        {
+          "word": "smuggling,",
+          "start": 6.672,
+          "end": 7.405
+        },
+        {
+          "word": "and",
+          "start": 7.405,
+          "end": 7.63
+        },
+        {
+          "word": "underground",
+          "start": 7.63,
+          "end": 8.454
+        },
+        {
+          "word": "criminal",
+          "start": 8.454,
+          "end": 9.053
+        },
+        {
+          "word": "markets.",
+          "start": 9.053,
+          "end": 9.764
+        },
+        {
+          "word": "Let",
+          "start": 9.764,
+          "end": 9.988
+        },
+        {
+          "word": "us",
+          "start": 9.988,
+          "end": 10.138
+        },
+        {
+          "word": "compare",
+          "start": 10.138,
+          "end": 10.662
+        },
+        {
+          "word": "the",
+          "start": 10.662,
+          "end": 10.887
+        },
+        {
+          "word": "Grey",
+          "start": 10.887,
+          "end": 11.186
+        },
+        {
+          "word": "Economy",
+          "start": 11.186,
+          "end": 11.71
+        },
+        {
+          "word": "and",
+          "start": 11.71,
+          "end": 11.935
+        },
+        {
+          "word": "the",
+          "start": 11.935,
+          "end": 12.16
+        },
+        {
+          "word": "Black",
+          "start": 12.16,
+          "end": 12.534
+        },
+        {
+          "word": "Economy",
+          "start": 12.534,
+          "end": 13.058
+        },
+        {
+          "word": "side",
+          "start": 13.058,
+          "end": 13.358
+        },
+        {
+          "word": "by",
+          "start": 13.358,
+          "end": 13.507
+        },
+        {
+          "word": "side,",
+          "start": 13.507,
+          "end": 13.867
+        },
+        {
+          "word": "because",
+          "start": 13.867,
+          "end": 14.391
+        },
+        {
+          "word": "this",
+          "start": 14.391,
+          "end": 14.69
+        },
+        {
+          "word": "distinction",
+          "start": 14.69,
+          "end": 15.514
+        },
+        {
+          "word": "is",
+          "start": 15.514,
+          "end": 15.664
+        },
+        {
+          "word": "frequently",
+          "start": 15.664,
+          "end": 16.412
+        },
+        {
+          "word": "tested.",
+          "start": 16.412,
+          "end": 17.049
+        },
+        {
+          "word": "The",
+          "start": 17.049,
+          "end": 17.273
+        },
+        {
+          "word": "Grey",
+          "start": 17.273,
+          "end": 17.573
+        },
+        {
+          "word": "Economy",
+          "start": 17.573,
+          "end": 18.097
+        },
+        {
+          "word": "covers",
+          "start": 18.097,
+          "end": 18.546
+        },
+        {
+          "word": "informal",
+          "start": 18.546,
+          "end": 19.145
+        },
+        {
+          "word": "labour,",
+          "start": 19.145,
+          "end": 19.654
+        },
+        {
+          "word": "cash-based",
+          "start": 19.654,
+          "end": 20.328
+        },
+        {
+          "word": "transactions,",
+          "start": 20.328,
+          "end": 21.286
+        },
+        {
+          "word": "and",
+          "start": 21.286,
+          "end": 21.511
+        },
+        {
+          "word": "unrecorded",
+          "start": 21.511,
+          "end": 22.26
+        },
+        {
+          "word": "legal",
+          "start": 22.26,
+          "end": 22.634
+        },
+        {
+          "word": "business",
+          "start": 22.634,
+          "end": 23.233
+        },
+        {
+          "word": "activity.",
+          "start": 23.233,
+          "end": 24.019
+        },
+        {
+          "word": "By",
+          "start": 24.019,
+          "end": 24.169
+        },
+        {
+          "word": "contrast,",
+          "start": 24.169,
+          "end": 24.828
+        },
+        {
+          "word": "the",
+          "start": 24.828,
+          "end": 25.052
+        },
+        {
+          "word": "Black",
+          "start": 25.052,
+          "end": 25.427
+        },
+        {
+          "word": "Economy",
+          "start": 25.427,
+          "end": 25.951
+        },
+        {
+          "word": "covers",
+          "start": 25.951,
+          "end": 26.4
+        },
+        {
+          "word": "illegal",
+          "start": 26.4,
+          "end": 26.924
+        },
+        {
+          "word": "trade,",
+          "start": 26.924,
+          "end": 27.358
+        },
+        {
+          "word": "tax",
+          "start": 27.358,
+          "end": 27.583
+        },
+        {
+          "word": "evasion,",
+          "start": 27.583,
+          "end": 28.167
+        },
+        {
+          "word": "smuggling,",
+          "start": 28.167,
+          "end": 28.901
+        },
+        {
+          "word": "and",
+          "start": 28.901,
+          "end": 29.125
+        },
+        {
+          "word": "underground",
+          "start": 29.125,
+          "end": 29.949
+        },
+        {
+          "word": "criminal",
+          "start": 29.949,
+          "end": 30.548
+        },
+        {
+          "word": "markets.",
+          "start": 30.548,
+          "end": 31.259
+        },
+        {
+          "word": "In",
+          "start": 31.259,
+          "end": 31.409
+        },
+        {
+          "word": "short,",
+          "start": 31.409,
+          "end": 31.843
+        },
+        {
+          "word": "Grey",
+          "start": 31.843,
+          "end": 32.143
+        },
+        {
+          "word": "is",
+          "start": 32.143,
+          "end": 32.292
+        },
+        {
+          "word": "unrecorded",
+          "start": 32.292,
+          "end": 33.041
+        },
+        {
+          "word": "legal",
+          "start": 33.041,
+          "end": 33.415
+        },
+        {
+          "word": "activity;",
+          "start": 33.415,
+          "end": 34.202
+        },
+        {
+          "word": "Black",
+          "start": 34.202,
+          "end": 34.576
+        },
+        {
+          "word": "is",
+          "start": 34.576,
+          "end": 34.726
+        },
+        {
+          "word": "illegal",
+          "start": 34.726,
+          "end": 35.25
+        },
+        {
+          "word": "and",
+          "start": 35.25,
+          "end": 35.474
+        },
+        {
+          "word": "criminal",
+          "start": 35.474,
+          "end": 36.073
+        },
+        {
+          "word": "market",
+          "start": 36.073,
+          "end": 36.522
+        },
+        {
+          "word": "activity.",
+          "start": 36.522,
+          "end": 37.309
+        }
+      ]
+    },
+    {
+      "id": "econ_11_gold",
+      "chapter": "11",
+      "label": "Gold Economy",
+      "accent": "#FACC15",
+      "wavFile": "assets/audio/color_economies/econ_11_gold.wav",
+      "startFrame": 15975,
+      "durationFrames": 1051,
+      "durationSec": 35.036,
+      "text": "Number eleven: the Gold Economy. In our framework, the Gold Economy covers wealth management, high-value financial services, bullion, and luxury markets. Wealth management refers to professional management of high-value assets. High-value financial services encompass specialised banking and advisory offerings. Bullion covers precious metals such as gold traded in bar or coin form. And luxury markets represent high-end goods and exclusive services. These four pillars capture the core focus of the Gold Economy.",
+      "keywords": [
+        "Gold Economy",
+        "wealth management",
+        "high-value financial services",
+        "bullion",
+        "luxury markets"
+      ],
+      "words": [
+        {
+          "word": "Number",
+          "start": 0.45,
+          "end": 0.902
+        },
+        {
+          "word": "eleven:",
+          "start": 0.902,
+          "end": 1.354
+        },
+        {
+          "word": "the",
+          "start": 1.354,
+          "end": 1.58
+        },
+        {
+          "word": "Gold",
+          "start": 1.58,
+          "end": 1.882
+        },
+        {
+          "word": "Economy.",
+          "start": 1.882,
+          "end": 2.598
+        },
+        {
+          "word": "In",
+          "start": 2.598,
+          "end": 2.748
+        },
+        {
+          "word": "our",
+          "start": 2.748,
+          "end": 2.974
+        },
+        {
+          "word": "framework,",
+          "start": 2.974,
+          "end": 3.713
+        },
+        {
+          "word": "the",
+          "start": 3.713,
+          "end": 3.939
+        },
+        {
+          "word": "Gold",
+          "start": 3.939,
+          "end": 4.24
+        },
+        {
+          "word": "Economy",
+          "start": 4.24,
+          "end": 4.768
+        },
+        {
+          "word": "covers",
+          "start": 4.768,
+          "end": 5.22
+        },
+        {
+          "word": "wealth",
+          "start": 5.22,
+          "end": 5.672
+        },
+        {
+          "word": "management,",
+          "start": 5.672,
+          "end": 6.486
+        },
+        {
+          "word": "high-value",
+          "start": 6.486,
+          "end": 7.164
+        },
+        {
+          "word": "financial",
+          "start": 7.164,
+          "end": 7.842
+        },
+        {
+          "word": "services,",
+          "start": 7.842,
+          "end": 8.505
+        },
+        {
+          "word": "bullion,",
+          "start": 8.505,
+          "end": 9.093
+        },
+        {
+          "word": "and",
+          "start": 9.093,
+          "end": 9.319
+        },
+        {
+          "word": "luxury",
+          "start": 9.319,
+          "end": 9.771
+        },
+        {
+          "word": "markets.",
+          "start": 9.771,
+          "end": 10.487
+        },
+        {
+          "word": "Wealth",
+          "start": 10.487,
+          "end": 10.939
+        },
+        {
+          "word": "management",
+          "start": 10.939,
+          "end": 11.693
+        },
+        {
+          "word": "refers",
+          "start": 11.693,
+          "end": 12.145
+        },
+        {
+          "word": "to",
+          "start": 12.145,
+          "end": 12.296
+        },
+        {
+          "word": "professional",
+          "start": 12.296,
+          "end": 13.2
+        },
+        {
+          "word": "management",
+          "start": 13.2,
+          "end": 13.953
+        },
+        {
+          "word": "of",
+          "start": 13.953,
+          "end": 14.104
+        },
+        {
+          "word": "high-value",
+          "start": 14.104,
+          "end": 14.782
+        },
+        {
+          "word": "assets.",
+          "start": 14.782,
+          "end": 15.423
+        },
+        {
+          "word": "High-value",
+          "start": 15.423,
+          "end": 16.101
+        },
+        {
+          "word": "financial",
+          "start": 16.101,
+          "end": 16.779
+        },
+        {
+          "word": "services",
+          "start": 16.779,
+          "end": 17.382
+        },
+        {
+          "word": "encompass",
+          "start": 17.382,
+          "end": 18.06
+        },
+        {
+          "word": "specialised",
+          "start": 18.06,
+          "end": 18.889
+        },
+        {
+          "word": "banking",
+          "start": 18.889,
+          "end": 19.417
+        },
+        {
+          "word": "and",
+          "start": 19.417,
+          "end": 19.643
+        },
+        {
+          "word": "advisory",
+          "start": 19.643,
+          "end": 20.245
+        },
+        {
+          "word": "offerings.",
+          "start": 20.245,
+          "end": 21.112
+        },
+        {
+          "word": "Bullion",
+          "start": 21.112,
+          "end": 21.64
+        },
+        {
+          "word": "covers",
+          "start": 21.64,
+          "end": 22.092
+        },
+        {
+          "word": "precious",
+          "start": 22.092,
+          "end": 22.694
+        },
+        {
+          "word": "metals",
+          "start": 22.694,
+          "end": 23.147
+        },
+        {
+          "word": "such",
+          "start": 23.147,
+          "end": 23.448
+        },
+        {
+          "word": "as",
+          "start": 23.448,
+          "end": 23.599
+        },
+        {
+          "word": "gold",
+          "start": 23.599,
+          "end": 23.9
+        },
+        {
+          "word": "traded",
+          "start": 23.9,
+          "end": 24.352
+        },
+        {
+          "word": "in",
+          "start": 24.352,
+          "end": 24.503
+        },
+        {
+          "word": "bar",
+          "start": 24.503,
+          "end": 24.729
+        },
+        {
+          "word": "or",
+          "start": 24.729,
+          "end": 24.88
+        },
+        {
+          "word": "coin",
+          "start": 24.88,
+          "end": 25.181
+        },
+        {
+          "word": "form.",
+          "start": 25.181,
+          "end": 25.671
+        },
+        {
+          "word": "And",
+          "start": 25.671,
+          "end": 25.897
+        },
+        {
+          "word": "luxury",
+          "start": 25.897,
+          "end": 26.349
+        },
+        {
+          "word": "markets",
+          "start": 26.349,
+          "end": 26.877
+        },
+        {
+          "word": "represent",
+          "start": 26.877,
+          "end": 27.555
+        },
+        {
+          "word": "high-end",
+          "start": 27.555,
+          "end": 28.082
+        },
+        {
+          "word": "goods",
+          "start": 28.082,
+          "end": 28.459
+        },
+        {
+          "word": "and",
+          "start": 28.459,
+          "end": 28.685
+        },
+        {
+          "word": "exclusive",
+          "start": 28.685,
+          "end": 29.363
+        },
+        {
+          "word": "services.",
+          "start": 29.363,
+          "end": 30.155
+        },
+        {
+          "word": "These",
+          "start": 30.155,
+          "end": 30.531
+        },
+        {
+          "word": "four",
+          "start": 30.531,
+          "end": 30.833
+        },
+        {
+          "word": "pillars",
+          "start": 30.833,
+          "end": 31.36
+        },
+        {
+          "word": "capture",
+          "start": 31.36,
+          "end": 31.888
+        },
+        {
+          "word": "the",
+          "start": 31.888,
+          "end": 32.114
+        },
+        {
+          "word": "core",
+          "start": 32.114,
+          "end": 32.415
+        },
+        {
+          "word": "focus",
+          "start": 32.415,
+          "end": 32.792
+        },
+        {
+          "word": "of",
+          "start": 32.792,
+          "end": 32.943
+        },
+        {
+          "word": "the",
+          "start": 32.943,
+          "end": 33.169
+        },
+        {
+          "word": "Gold",
+          "start": 33.169,
+          "end": 33.47
+        },
+        {
+          "word": "Economy.",
+          "start": 33.47,
+          "end": 34.186
+        }
+      ]
+    },
+    {
+      "id": "econ_12_brown",
+      "chapter": "12",
+      "label": "Brown Economy",
+      "accent": "#A16207",
+      "wavFile": "assets/audio/color_economies/econ_12_brown.wav",
+      "startFrame": 17026,
+      "durationFrames": 1047,
+      "durationSec": 34.889,
+      "text": "Number twelve: the Brown Economy. According to the source, the Brown Economy relies heavily on fossil fuels \u2014 such as coal, oil, and gas \u2014 and carbon- or resource-intensive industries that carry higher environmental costs. Notice how it stands in sharp contrast to the Green Economy. While the Green Economy centres on renewable energy, low-carbon growth, resource efficiency, and environmental sustainability, the Brown Economy depends on fossil fuels and carbon-intensive production with higher environmental costs.",
+      "keywords": [
+        "Brown Economy",
+        "fossil fuels",
+        "coal, oil, and gas",
+        "carbon- or resource-intensive",
+        "higher environmental costs"
+      ],
+      "words": [
+        {
+          "word": "Number",
+          "start": 0.45,
+          "end": 0.903
+        },
+        {
+          "word": "twelve:",
+          "start": 0.903,
+          "end": 1.357
+        },
+        {
+          "word": "the",
+          "start": 1.357,
+          "end": 1.583
+        },
+        {
+          "word": "Brown",
+          "start": 1.583,
+          "end": 1.961
+        },
+        {
+          "word": "Economy.",
+          "start": 1.961,
+          "end": 2.679
+        },
+        {
+          "word": "According",
+          "start": 2.679,
+          "end": 3.359
+        },
+        {
+          "word": "to",
+          "start": 3.359,
+          "end": 3.51
+        },
+        {
+          "word": "the",
+          "start": 3.51,
+          "end": 3.736
+        },
+        {
+          "word": "source,",
+          "start": 3.736,
+          "end": 4.25
+        },
+        {
+          "word": "the",
+          "start": 4.25,
+          "end": 4.477
+        },
+        {
+          "word": "Brown",
+          "start": 4.477,
+          "end": 4.855
+        },
+        {
+          "word": "Economy",
+          "start": 4.855,
+          "end": 5.383
+        },
+        {
+          "word": "relies",
+          "start": 5.383,
+          "end": 5.837
+        },
+        {
+          "word": "heavily",
+          "start": 5.837,
+          "end": 6.366
+        },
+        {
+          "word": "on",
+          "start": 6.366,
+          "end": 6.517
+        },
+        {
+          "word": "fossil",
+          "start": 6.517,
+          "end": 6.97
+        },
+        {
+          "word": "fuels",
+          "start": 6.97,
+          "end": 7.348
+        },
+        {
+          "word": "\u2014",
+          "start": 7.348,
+          "end": 7.499
+        },
+        {
+          "word": "such",
+          "start": 7.499,
+          "end": 7.801
+        },
+        {
+          "word": "as",
+          "start": 7.801,
+          "end": 7.952
+        },
+        {
+          "word": "coal,",
+          "start": 7.952,
+          "end": 8.315
+        },
+        {
+          "word": "oil,",
+          "start": 8.315,
+          "end": 8.602
+        },
+        {
+          "word": "and",
+          "start": 8.602,
+          "end": 8.828
+        },
+        {
+          "word": "gas",
+          "start": 8.828,
+          "end": 9.055
+        },
+        {
+          "word": "\u2014",
+          "start": 9.055,
+          "end": 9.206
+        },
+        {
+          "word": "and",
+          "start": 9.206,
+          "end": 9.433
+        },
+        {
+          "word": "carbon-",
+          "start": 9.433,
+          "end": 9.886
+        },
+        {
+          "word": "or",
+          "start": 9.886,
+          "end": 10.037
+        },
+        {
+          "word": "resource-intensive",
+          "start": 10.037,
+          "end": 11.322
+        },
+        {
+          "word": "industries",
+          "start": 11.322,
+          "end": 12.077
+        },
+        {
+          "word": "that",
+          "start": 12.077,
+          "end": 12.379
+        },
+        {
+          "word": "carry",
+          "start": 12.379,
+          "end": 12.757
+        },
+        {
+          "word": "higher",
+          "start": 12.757,
+          "end": 13.21
+        },
+        {
+          "word": "environmental",
+          "start": 13.21,
+          "end": 14.192
+        },
+        {
+          "word": "costs.",
+          "start": 14.192,
+          "end": 14.759
+        },
+        {
+          "word": "Notice",
+          "start": 14.759,
+          "end": 15.212
+        },
+        {
+          "word": "how",
+          "start": 15.212,
+          "end": 15.439
+        },
+        {
+          "word": "it",
+          "start": 15.439,
+          "end": 15.59
+        },
+        {
+          "word": "stands",
+          "start": 15.59,
+          "end": 16.043
+        },
+        {
+          "word": "in",
+          "start": 16.043,
+          "end": 16.195
+        },
+        {
+          "word": "sharp",
+          "start": 16.195,
+          "end": 16.572
+        },
+        {
+          "word": "contrast",
+          "start": 16.572,
+          "end": 17.177
+        },
+        {
+          "word": "to",
+          "start": 17.177,
+          "end": 17.328
+        },
+        {
+          "word": "the",
+          "start": 17.328,
+          "end": 17.554
+        },
+        {
+          "word": "Green",
+          "start": 17.554,
+          "end": 17.932
+        },
+        {
+          "word": "Economy.",
+          "start": 17.932,
+          "end": 18.65
+        },
+        {
+          "word": "While",
+          "start": 18.65,
+          "end": 19.028
+        },
+        {
+          "word": "the",
+          "start": 19.028,
+          "end": 19.254
+        },
+        {
+          "word": "Green",
+          "start": 19.254,
+          "end": 19.632
+        },
+        {
+          "word": "Economy",
+          "start": 19.632,
+          "end": 20.161
+        },
+        {
+          "word": "centres",
+          "start": 20.161,
+          "end": 20.69
+        },
+        {
+          "word": "on",
+          "start": 20.69,
+          "end": 20.841
+        },
+        {
+          "word": "renewable",
+          "start": 20.841,
+          "end": 21.521
+        },
+        {
+          "word": "energy,",
+          "start": 21.521,
+          "end": 22.034
+        },
+        {
+          "word": "low-carbon",
+          "start": 22.034,
+          "end": 22.714
+        },
+        {
+          "word": "growth,",
+          "start": 22.714,
+          "end": 23.228
+        },
+        {
+          "word": "resource",
+          "start": 23.228,
+          "end": 23.833
+        },
+        {
+          "word": "efficiency,",
+          "start": 23.833,
+          "end": 24.648
+        },
+        {
+          "word": "and",
+          "start": 24.648,
+          "end": 24.875
+        },
+        {
+          "word": "environmental",
+          "start": 24.875,
+          "end": 25.857
+        },
+        {
+          "word": "sustainability,",
+          "start": 25.857,
+          "end": 26.975
+        },
+        {
+          "word": "the",
+          "start": 26.975,
+          "end": 27.202
+        },
+        {
+          "word": "Brown",
+          "start": 27.202,
+          "end": 27.58
+        },
+        {
+          "word": "Economy",
+          "start": 27.58,
+          "end": 28.109
+        },
+        {
+          "word": "depends",
+          "start": 28.109,
+          "end": 28.638
+        },
+        {
+          "word": "on",
+          "start": 28.638,
+          "end": 28.789
+        },
+        {
+          "word": "fossil",
+          "start": 28.789,
+          "end": 29.242
+        },
+        {
+          "word": "fuels",
+          "start": 29.242,
+          "end": 29.62
+        },
+        {
+          "word": "and",
+          "start": 29.62,
+          "end": 29.846
+        },
+        {
+          "word": "carbon-intensive",
+          "start": 29.846,
+          "end": 30.98
+        },
+        {
+          "word": "production",
+          "start": 30.98,
+          "end": 31.735
+        },
+        {
+          "word": "with",
+          "start": 31.735,
+          "end": 32.037
+        },
+        {
+          "word": "higher",
+          "start": 32.037,
+          "end": 32.491
+        },
+        {
+          "word": "environmental",
+          "start": 32.491,
+          "end": 33.473
+        },
+        {
+          "word": "costs.",
+          "start": 33.473,
+          "end": 34.039
+        }
+      ]
+    },
+    {
+      "id": "recap",
+      "chapter": "RECAP",
+      "label": "All 12 Colour Economies Compared",
+      "accent": "#38BDF8",
+      "wavFile": "assets/audio/color_economies/recap.wav",
+      "startFrame": 18073,
+      "durationFrames": 2559,
+      "durationSec": 85.284,
+      "text": "Let us do a quick comparative recap of all twelve colour-coded economies. Orange: creativity, arts, culture, media, design, video games, and intellectual property. Purple: disability inclusion and accessibility; care work and gender equality; culture and diversity. Green: renewable energy, low-carbon growth, resource efficiency, and environmental sustainability. Blue: sustainable use of ocean, marine, and coastal resources for growth and livelihoods. White: healthcare, pharmaceuticals, medical technology, wellness, and social care. Silver: goods, services, housing, and healthcare for the ageing or senior population. Yellow: desert tourism, renewable energies, sustainable agriculture, and enterprise development. Red: traditional mass production, heavy industry, and resource-intensive consumerism. Grey: informal labour, cash-based transactions, and unrecorded legal business activity. Black: illegal trade, tax evasion, smuggling, and underground criminal markets. Gold: wealth management, high-value financial services, bullion, and luxury markets. Brown: fossil fuels and carbon- or resource-intensive industries with higher environmental costs. Remember: these classifications are not universally standardised, and their meanings may vary across institutions and policy contexts.",
+      "keywords": [
+        "comparative recap",
+        "all twelve",
+        "not universally standardised",
+        "institutions and policy contexts"
+      ],
+      "words": [
+        {
+          "word": "Let",
+          "start": 0.45,
+          "end": 0.672
+        },
+        {
+          "word": "us",
+          "start": 0.672,
+          "end": 0.82
+        },
+        {
+          "word": "do",
+          "start": 0.82,
+          "end": 0.969
+        },
+        {
+          "word": "a",
+          "start": 0.969,
+          "end": 1.117
+        },
+        {
+          "word": "quick",
+          "start": 1.117,
+          "end": 1.487
+        },
+        {
+          "word": "comparative",
+          "start": 1.487,
+          "end": 2.302
+        },
+        {
+          "word": "recap",
+          "start": 2.302,
+          "end": 2.673
+        },
+        {
+          "word": "of",
+          "start": 2.673,
+          "end": 2.821
+        },
+        {
+          "word": "all",
+          "start": 2.821,
+          "end": 3.043
+        },
+        {
+          "word": "twelve",
+          "start": 3.043,
+          "end": 3.488
+        },
+        {
+          "word": "colour-coded",
+          "start": 3.488,
+          "end": 4.302
+        },
+        {
+          "word": "economies.",
+          "start": 4.302,
+          "end": 5.154
+        },
+        {
+          "word": "Orange:",
+          "start": 5.154,
+          "end": 5.599
+        },
+        {
+          "word": "creativity,",
+          "start": 5.599,
+          "end": 6.399
+        },
+        {
+          "word": "arts,",
+          "start": 6.399,
+          "end": 6.755
+        },
+        {
+          "word": "culture,",
+          "start": 6.755,
+          "end": 7.333
+        },
+        {
+          "word": "media,",
+          "start": 7.333,
+          "end": 7.762
+        },
+        {
+          "word": "design,",
+          "start": 7.762,
+          "end": 8.266
+        },
+        {
+          "word": "video",
+          "start": 8.266,
+          "end": 8.636
+        },
+        {
+          "word": "games,",
+          "start": 8.636,
+          "end": 9.066
+        },
+        {
+          "word": "and",
+          "start": 9.066,
+          "end": 9.288
+        },
+        {
+          "word": "intellectual",
+          "start": 9.288,
+          "end": 10.177
+        },
+        {
+          "word": "property.",
+          "start": 10.177,
+          "end": 10.955
+        },
+        {
+          "word": "Purple:",
+          "start": 10.955,
+          "end": 11.4
+        },
+        {
+          "word": "disability",
+          "start": 11.4,
+          "end": 12.141
+        },
+        {
+          "word": "inclusion",
+          "start": 12.141,
+          "end": 12.808
+        },
+        {
+          "word": "and",
+          "start": 12.808,
+          "end": 13.03
+        },
+        {
+          "word": "accessibility;",
+          "start": 13.03,
+          "end": 14.178
+        },
+        {
+          "word": "care",
+          "start": 14.178,
+          "end": 14.474
+        },
+        {
+          "word": "work",
+          "start": 14.474,
+          "end": 14.771
+        },
+        {
+          "word": "and",
+          "start": 14.771,
+          "end": 14.993
+        },
+        {
+          "word": "gender",
+          "start": 14.993,
+          "end": 15.438
+        },
+        {
+          "word": "equality;",
+          "start": 15.438,
+          "end": 16.215
+        },
+        {
+          "word": "culture",
+          "start": 16.215,
+          "end": 16.734
+        },
+        {
+          "word": "and",
+          "start": 16.734,
+          "end": 16.956
+        },
+        {
+          "word": "diversity.",
+          "start": 16.956,
+          "end": 17.808
+        },
+        {
+          "word": "Green:",
+          "start": 17.808,
+          "end": 18.179
+        },
+        {
+          "word": "renewable",
+          "start": 18.179,
+          "end": 18.846
+        },
+        {
+          "word": "energy,",
+          "start": 18.846,
+          "end": 19.349
+        },
+        {
+          "word": "low-carbon",
+          "start": 19.349,
+          "end": 20.016
+        },
+        {
+          "word": "growth,",
+          "start": 20.016,
+          "end": 20.52
+        },
+        {
+          "word": "resource",
+          "start": 20.52,
+          "end": 21.113
+        },
+        {
+          "word": "efficiency,",
+          "start": 21.113,
+          "end": 21.913
+        },
+        {
+          "word": "and",
+          "start": 21.913,
+          "end": 22.135
+        },
+        {
+          "word": "environmental",
+          "start": 22.135,
+          "end": 23.098
+        },
+        {
+          "word": "sustainability.",
+          "start": 23.098,
+          "end": 24.32
+        },
+        {
+          "word": "Blue:",
+          "start": 24.32,
+          "end": 24.617
+        },
+        {
+          "word": "sustainable",
+          "start": 24.617,
+          "end": 25.432
+        },
+        {
+          "word": "use",
+          "start": 25.432,
+          "end": 25.654
+        },
+        {
+          "word": "of",
+          "start": 25.654,
+          "end": 25.802
+        },
+        {
+          "word": "ocean,",
+          "start": 25.802,
+          "end": 26.232
+        },
+        {
+          "word": "marine,",
+          "start": 26.232,
+          "end": 26.736
+        },
+        {
+          "word": "and",
+          "start": 26.736,
+          "end": 26.958
+        },
+        {
+          "word": "coastal",
+          "start": 26.958,
+          "end": 27.477
+        },
+        {
+          "word": "resources",
+          "start": 27.477,
+          "end": 28.143
+        },
+        {
+          "word": "for",
+          "start": 28.143,
+          "end": 28.366
+        },
+        {
+          "word": "growth",
+          "start": 28.366,
+          "end": 28.81
+        },
+        {
+          "word": "and",
+          "start": 28.81,
+          "end": 29.032
+        },
+        {
+          "word": "livelihoods.",
+          "start": 29.032,
+          "end": 30.033
+        },
+        {
+          "word": "White:",
+          "start": 30.033,
+          "end": 30.403
+        },
+        {
+          "word": "healthcare,",
+          "start": 30.403,
+          "end": 31.203
+        },
+        {
+          "word": "pharmaceuticals,",
+          "start": 31.203,
+          "end": 32.374
+        },
+        {
+          "word": "medical",
+          "start": 32.374,
+          "end": 32.892
+        },
+        {
+          "word": "technology,",
+          "start": 32.892,
+          "end": 33.692
+        },
+        {
+          "word": "wellness,",
+          "start": 33.692,
+          "end": 34.344
+        },
+        {
+          "word": "and",
+          "start": 34.344,
+          "end": 34.567
+        },
+        {
+          "word": "social",
+          "start": 34.567,
+          "end": 35.011
+        },
+        {
+          "word": "care.",
+          "start": 35.011,
+          "end": 35.493
+        },
+        {
+          "word": "Silver:",
+          "start": 35.493,
+          "end": 35.937
+        },
+        {
+          "word": "goods,",
+          "start": 35.937,
+          "end": 36.367
+        },
+        {
+          "word": "services,",
+          "start": 36.367,
+          "end": 37.019
+        },
+        {
+          "word": "housing,",
+          "start": 37.019,
+          "end": 37.597
+        },
+        {
+          "word": "and",
+          "start": 37.597,
+          "end": 37.819
+        },
+        {
+          "word": "healthcare",
+          "start": 37.819,
+          "end": 38.56
+        },
+        {
+          "word": "for",
+          "start": 38.56,
+          "end": 38.782
+        },
+        {
+          "word": "the",
+          "start": 38.782,
+          "end": 39.004
+        },
+        {
+          "word": "ageing",
+          "start": 39.004,
+          "end": 39.449
+        },
+        {
+          "word": "or",
+          "start": 39.449,
+          "end": 39.597
+        },
+        {
+          "word": "senior",
+          "start": 39.597,
+          "end": 40.042
+        },
+        {
+          "word": "population.",
+          "start": 40.042,
+          "end": 40.968
+        },
+        {
+          "word": "Yellow:",
+          "start": 40.968,
+          "end": 41.412
+        },
+        {
+          "word": "desert",
+          "start": 41.412,
+          "end": 41.857
+        },
+        {
+          "word": "tourism,",
+          "start": 41.857,
+          "end": 42.435
+        },
+        {
+          "word": "renewable",
+          "start": 42.435,
+          "end": 43.101
+        },
+        {
+          "word": "energies,",
+          "start": 43.101,
+          "end": 43.753
+        },
+        {
+          "word": "sustainable",
+          "start": 43.753,
+          "end": 44.568
+        },
+        {
+          "word": "agriculture,",
+          "start": 44.568,
+          "end": 45.442
+        },
+        {
+          "word": "and",
+          "start": 45.442,
+          "end": 45.665
+        },
+        {
+          "word": "enterprise",
+          "start": 45.665,
+          "end": 46.406
+        },
+        {
+          "word": "development.",
+          "start": 46.406,
+          "end": 47.406
+        },
+        {
+          "word": "Red:",
+          "start": 47.406,
+          "end": 47.628
+        },
+        {
+          "word": "traditional",
+          "start": 47.628,
+          "end": 48.443
+        },
+        {
+          "word": "mass",
+          "start": 48.443,
+          "end": 48.739
+        },
+        {
+          "word": "production,",
+          "start": 48.739,
+          "end": 49.539
+        },
+        {
+          "word": "heavy",
+          "start": 49.539,
+          "end": 49.91
+        },
+        {
+          "word": "industry,",
+          "start": 49.91,
+          "end": 50.562
+        },
+        {
+          "word": "and",
+          "start": 50.562,
+          "end": 50.784
+        },
+        {
+          "word": "resource-intensive",
+          "start": 50.784,
+          "end": 52.043
+        },
+        {
+          "word": "consumerism.",
+          "start": 52.043,
+          "end": 53.044
+        },
+        {
+          "word": "Grey:",
+          "start": 53.044,
+          "end": 53.34
+        },
+        {
+          "word": "informal",
+          "start": 53.34,
+          "end": 53.933
+        },
+        {
+          "word": "labour,",
+          "start": 53.933,
+          "end": 54.436
+        },
+        {
+          "word": "cash-based",
+          "start": 54.436,
+          "end": 55.103
+        },
+        {
+          "word": "transactions,",
+          "start": 55.103,
+          "end": 56.052
+        },
+        {
+          "word": "and",
+          "start": 56.052,
+          "end": 56.274
+        },
+        {
+          "word": "unrecorded",
+          "start": 56.274,
+          "end": 57.015
+        },
+        {
+          "word": "legal",
+          "start": 57.015,
+          "end": 57.385
+        },
+        {
+          "word": "business",
+          "start": 57.385,
+          "end": 57.978
+        },
+        {
+          "word": "activity.",
+          "start": 57.978,
+          "end": 58.756
+        },
+        {
+          "word": "Black:",
+          "start": 58.756,
+          "end": 59.126
+        },
+        {
+          "word": "illegal",
+          "start": 59.126,
+          "end": 59.645
+        },
+        {
+          "word": "trade,",
+          "start": 59.645,
+          "end": 60.074
+        },
+        {
+          "word": "tax",
+          "start": 60.074,
+          "end": 60.297
+        },
+        {
+          "word": "evasion,",
+          "start": 60.297,
+          "end": 60.875
+        },
+        {
+          "word": "smuggling,",
+          "start": 60.875,
+          "end": 61.601
+        },
+        {
+          "word": "and",
+          "start": 61.601,
+          "end": 61.823
+        },
+        {
+          "word": "underground",
+          "start": 61.823,
+          "end": 62.638
+        },
+        {
+          "word": "criminal",
+          "start": 62.638,
+          "end": 63.23
+        },
+        {
+          "word": "markets.",
+          "start": 63.23,
+          "end": 63.934
+        },
+        {
+          "word": "Gold:",
+          "start": 63.934,
+          "end": 64.231
+        },
+        {
+          "word": "wealth",
+          "start": 64.231,
+          "end": 64.675
+        },
+        {
+          "word": "management,",
+          "start": 64.675,
+          "end": 65.475
+        },
+        {
+          "word": "high-value",
+          "start": 65.475,
+          "end": 66.142
+        },
+        {
+          "word": "financial",
+          "start": 66.142,
+          "end": 66.809
+        },
+        {
+          "word": "services,",
+          "start": 66.809,
+          "end": 67.461
+        },
+        {
+          "word": "bullion,",
+          "start": 67.461,
+          "end": 68.039
+        },
+        {
+          "word": "and",
+          "start": 68.039,
+          "end": 68.261
+        },
+        {
+          "word": "luxury",
+          "start": 68.261,
+          "end": 68.705
+        },
+        {
+          "word": "markets.",
+          "start": 68.705,
+          "end": 69.409
+        },
+        {
+          "word": "Brown:",
+          "start": 69.409,
+          "end": 69.78
+        },
+        {
+          "word": "fossil",
+          "start": 69.78,
+          "end": 70.224
+        },
+        {
+          "word": "fuels",
+          "start": 70.224,
+          "end": 70.595
+        },
+        {
+          "word": "and",
+          "start": 70.595,
+          "end": 70.817
+        },
+        {
+          "word": "carbon-",
+          "start": 70.817,
+          "end": 71.261
+        },
+        {
+          "word": "or",
+          "start": 71.261,
+          "end": 71.41
+        },
+        {
+          "word": "resource-intensive",
+          "start": 71.41,
+          "end": 72.669
+        },
+        {
+          "word": "industries",
+          "start": 72.669,
+          "end": 73.41
+        },
+        {
+          "word": "with",
+          "start": 73.41,
+          "end": 73.706
+        },
+        {
+          "word": "higher",
+          "start": 73.706,
+          "end": 74.151
+        },
+        {
+          "word": "environmental",
+          "start": 74.151,
+          "end": 75.114
+        },
+        {
+          "word": "costs.",
+          "start": 75.114,
+          "end": 75.669
+        },
+        {
+          "word": "Remember:",
+          "start": 75.669,
+          "end": 76.262
+        },
+        {
+          "word": "these",
+          "start": 76.262,
+          "end": 76.633
+        },
+        {
+          "word": "classifications",
+          "start": 76.633,
+          "end": 77.744
+        },
+        {
+          "word": "are",
+          "start": 77.744,
+          "end": 77.966
+        },
+        {
+          "word": "not",
+          "start": 77.966,
+          "end": 78.188
+        },
+        {
+          "word": "universally",
+          "start": 78.188,
+          "end": 79.003
+        },
+        {
+          "word": "standardised,",
+          "start": 79.003,
+          "end": 79.952
+        },
+        {
+          "word": "and",
+          "start": 79.952,
+          "end": 80.174
+        },
+        {
+          "word": "their",
+          "start": 80.174,
+          "end": 80.544
+        },
+        {
+          "word": "meanings",
+          "start": 80.544,
+          "end": 81.137
+        },
+        {
+          "word": "may",
+          "start": 81.137,
+          "end": 81.359
+        },
+        {
+          "word": "vary",
+          "start": 81.359,
+          "end": 81.656
+        },
+        {
+          "word": "across",
+          "start": 81.656,
+          "end": 82.1
+        },
+        {
+          "word": "institutions",
+          "start": 82.1,
+          "end": 82.989
+        },
+        {
+          "word": "and",
+          "start": 82.989,
+          "end": 83.211
+        },
+        {
+          "word": "policy",
+          "start": 83.211,
+          "end": 83.656
+        },
+        {
+          "word": "contexts.",
+          "start": 83.656,
+          "end": 84.434
+        }
+      ]
+    },
+    {
+      "id": "promo",
+      "chapter": "COURSE",
+      "label": "Static GK Course \u2014 CareersCloud",
+      "accent": "#FACC15",
+      "wavFile": "assets/audio/color_economies/promo.wav",
+      "startFrame": 20632,
+      "durationFrames": 1090,
+      "durationSec": 36.345,
+      "text": "Looking to strengthen your Static GK preparation? We have a dedicated Static GK Course to help you prepare for your exams! It covers important topics such as National Parks, Tiger Reserves, Wildlife Sanctuaries, Dams, Rivers, International Organisations, Countries and Capitals, and much more. With topic-wise articles and quizzes, you can learn and test your knowledge in one place. Explore the course at careerscloud.in or through the CareersCloud Android App! For support or queries, check the contact details in the video description.",
+      "keywords": [
+        "Static GK Course",
+        "National Parks",
+        "Tiger Reserves",
+        "Wildlife Sanctuaries",
+        "Dams",
+        "Rivers",
+        "International Organisations",
+        "Countries and Capitals",
+        "careerscloud.in",
+        "CareersCloud Android App"
+      ],
+      "words": [
+        {
+          "word": "Looking",
+          "start": 0.45,
+          "end": 0.978
+        },
+        {
+          "word": "to",
+          "start": 0.978,
+          "end": 1.129
+        },
+        {
+          "word": "strengthen",
+          "start": 1.129,
+          "end": 1.884
+        },
+        {
+          "word": "your",
+          "start": 1.884,
+          "end": 2.186
+        },
+        {
+          "word": "Static",
+          "start": 2.186,
+          "end": 2.639
+        },
+        {
+          "word": "GK",
+          "start": 2.639,
+          "end": 2.79
+        },
+        {
+          "word": "preparation?",
+          "start": 2.79,
+          "end": 3.81
+        },
+        {
+          "word": "We",
+          "start": 3.81,
+          "end": 3.961
+        },
+        {
+          "word": "have",
+          "start": 3.961,
+          "end": 4.263
+        },
+        {
+          "word": "a",
+          "start": 4.263,
+          "end": 4.414
+        },
+        {
+          "word": "dedicated",
+          "start": 4.414,
+          "end": 5.093
+        },
+        {
+          "word": "Static",
+          "start": 5.093,
+          "end": 5.546
+        },
+        {
+          "word": "GK",
+          "start": 5.546,
+          "end": 5.697
+        },
+        {
+          "word": "Course",
+          "start": 5.697,
+          "end": 6.15
+        },
+        {
+          "word": "to",
+          "start": 6.15,
+          "end": 6.301
+        },
+        {
+          "word": "help",
+          "start": 6.301,
+          "end": 6.603
+        },
+        {
+          "word": "you",
+          "start": 6.603,
+          "end": 6.829
+        },
+        {
+          "word": "prepare",
+          "start": 6.829,
+          "end": 7.358
+        },
+        {
+          "word": "for",
+          "start": 7.358,
+          "end": 7.584
+        },
+        {
+          "word": "your",
+          "start": 7.584,
+          "end": 7.886
+        },
+        {
+          "word": "exams!",
+          "start": 7.886,
+          "end": 8.453
+        },
+        {
+          "word": "It",
+          "start": 8.453,
+          "end": 8.604
+        },
+        {
+          "word": "covers",
+          "start": 8.604,
+          "end": 9.057
+        },
+        {
+          "word": "important",
+          "start": 9.057,
+          "end": 9.736
+        },
+        {
+          "word": "topics",
+          "start": 9.736,
+          "end": 10.189
+        },
+        {
+          "word": "such",
+          "start": 10.189,
+          "end": 10.491
+        },
+        {
+          "word": "as",
+          "start": 10.491,
+          "end": 10.642
+        },
+        {
+          "word": "National",
+          "start": 10.642,
+          "end": 11.246
+        },
+        {
+          "word": "Parks,",
+          "start": 11.246,
+          "end": 11.684
+        },
+        {
+          "word": "Tiger",
+          "start": 11.684,
+          "end": 12.061
+        },
+        {
+          "word": "Reserves,",
+          "start": 12.061,
+          "end": 12.726
+        },
+        {
+          "word": "Wildlife",
+          "start": 12.726,
+          "end": 13.33
+        },
+        {
+          "word": "Sanctuaries,",
+          "start": 13.33,
+          "end": 14.22
+        },
+        {
+          "word": "Dams,",
+          "start": 14.22,
+          "end": 14.583
+        },
+        {
+          "word": "Rivers,",
+          "start": 14.583,
+          "end": 15.096
+        },
+        {
+          "word": "International",
+          "start": 15.096,
+          "end": 16.078
+        },
+        {
+          "word": "Organisations,",
+          "start": 16.078,
+          "end": 17.12
+        },
+        {
+          "word": "Countries",
+          "start": 17.12,
+          "end": 17.799
+        },
+        {
+          "word": "and",
+          "start": 17.799,
+          "end": 18.025
+        },
+        {
+          "word": "Capitals,",
+          "start": 18.025,
+          "end": 18.69
+        },
+        {
+          "word": "and",
+          "start": 18.69,
+          "end": 18.916
+        },
+        {
+          "word": "much",
+          "start": 18.916,
+          "end": 19.218
+        },
+        {
+          "word": "more.",
+          "start": 19.218,
+          "end": 19.709
+        },
+        {
+          "word": "With",
+          "start": 19.709,
+          "end": 20.011
+        },
+        {
+          "word": "topic-wise",
+          "start": 20.011,
+          "end": 20.69
+        },
+        {
+          "word": "articles",
+          "start": 20.69,
+          "end": 21.294
+        },
+        {
+          "word": "and",
+          "start": 21.294,
+          "end": 21.521
+        },
+        {
+          "word": "quizzes,",
+          "start": 21.521,
+          "end": 22.11
+        },
+        {
+          "word": "you",
+          "start": 22.11,
+          "end": 22.336
+        },
+        {
+          "word": "can",
+          "start": 22.336,
+          "end": 22.563
+        },
+        {
+          "word": "learn",
+          "start": 22.563,
+          "end": 22.94
+        },
+        {
+          "word": "and",
+          "start": 22.94,
+          "end": 23.167
+        },
+        {
+          "word": "test",
+          "start": 23.167,
+          "end": 23.469
+        },
+        {
+          "word": "your",
+          "start": 23.469,
+          "end": 23.771
+        },
+        {
+          "word": "knowledge",
+          "start": 23.771,
+          "end": 24.45
+        },
+        {
+          "word": "in",
+          "start": 24.45,
+          "end": 24.601
+        },
+        {
+          "word": "one",
+          "start": 24.601,
+          "end": 24.828
+        },
+        {
+          "word": "place.",
+          "start": 24.828,
+          "end": 25.394
+        },
+        {
+          "word": "Explore",
+          "start": 25.394,
+          "end": 25.922
+        },
+        {
+          "word": "the",
+          "start": 25.922,
+          "end": 26.149
+        },
+        {
+          "word": "course",
+          "start": 26.149,
+          "end": 26.602
+        },
+        {
+          "word": "at",
+          "start": 26.602,
+          "end": 26.753
+        },
+        {
+          "word": "careerscloud.in",
+          "start": 26.753,
+          "end": 27.81
+        },
+        {
+          "word": "or",
+          "start": 27.81,
+          "end": 27.961
+        },
+        {
+          "word": "through",
+          "start": 27.961,
+          "end": 28.489
+        },
+        {
+          "word": "the",
+          "start": 28.489,
+          "end": 28.716
+        },
+        {
+          "word": "CareersCloud",
+          "start": 28.716,
+          "end": 29.622
+        },
+        {
+          "word": "Android",
+          "start": 29.622,
+          "end": 30.15
+        },
+        {
+          "word": "App!",
+          "start": 30.15,
+          "end": 30.565
+        },
+        {
+          "word": "For",
+          "start": 30.565,
+          "end": 30.792
+        },
+        {
+          "word": "support",
+          "start": 30.792,
+          "end": 31.32
+        },
+        {
+          "word": "or",
+          "start": 31.32,
+          "end": 31.471
+        },
+        {
+          "word": "queries,",
+          "start": 31.471,
+          "end": 32.06
+        },
+        {
+          "word": "check",
+          "start": 32.06,
+          "end": 32.438
+        },
+        {
+          "word": "the",
+          "start": 32.438,
+          "end": 32.664
+        },
+        {
+          "word": "contact",
+          "start": 32.664,
+          "end": 33.193
+        },
+        {
+          "word": "details",
+          "start": 33.193,
+          "end": 33.721
+        },
+        {
+          "word": "in",
+          "start": 33.721,
+          "end": 33.872
+        },
+        {
+          "word": "the",
+          "start": 33.872,
+          "end": 34.099
+        },
+        {
+          "word": "video",
+          "start": 34.099,
+          "end": 34.476
+        },
+        {
+          "word": "description.",
+          "start": 34.476,
+          "end": 35.495
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "chapter": "OUTRO",
+      "label": "AffairsCloud | CareersCloud",
+      "accent": "#38BDF8",
+      "wavFile": "assets/audio/color_economies/closing.wav",
+      "startFrame": 21722,
+      "durationFrames": 159,
+      "durationSec": 5.297,
+      "text": "Stay updated. Stay prepared. Learn with CareersCloud!",
+      "keywords": [
+        "Stay updated",
+        "Stay prepared",
+        "Learn with CareersCloud"
+      ],
+      "words": [
+        {
+          "word": "Stay",
+          "start": 0.45,
+          "end": 0.76
+        },
+        {
+          "word": "updated.",
+          "start": 0.76,
+          "end": 1.498
+        },
+        {
+          "word": "Stay",
+          "start": 1.498,
+          "end": 1.808
+        },
+        {
+          "word": "prepared.",
+          "start": 1.808,
+          "end": 2.623
+        },
+        {
+          "word": "Learn",
+          "start": 2.623,
+          "end": 3.011
+        },
+        {
+          "word": "with",
+          "start": 3.011,
+          "end": 3.322
+        },
+        {
+          "word": "CareersCloud!",
+          "start": 3.322,
+          "end": 4.447
+        }
+      ]
+    }
+  ]
+}

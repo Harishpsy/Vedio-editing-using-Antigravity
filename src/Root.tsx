@@ -26,10 +26,29 @@ import { NE_TIMELINE } from "./data/northeastTimeline";
 import israelManifest from "./data/israelAudioManifest.json";
 import dholaviraManifest from "./data/dholaviraAudioManifest.json";
 import dholaviraShortManifest from "./data/dholaviraShortAudioManifest.json";
+import { ColorEconomiesVideo, ColorEconomiesManifest } from "./ColorEconomiesVideo";
+import colorEconomiesManifest from "./data/colorEconomiesAudioManifest.json";
+import colorEconomiesImages from "./data/colorEconomiesImages.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="YouTube-StaticGK">
+        <Composition
+          id="ColorEconomiesYouTube"
+          component={ColorEconomiesVideo as unknown as React.FC<Record<string, unknown>>}
+          durationInFrames={Math.max(30, (colorEconomiesManifest as ColorEconomiesManifest).totalFrames)}
+          fps={(colorEconomiesManifest as ColorEconomiesManifest).fps || 30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            manifest: colorEconomiesManifest as ColorEconomiesManifest,
+            images: colorEconomiesImages as Record<string, string>,
+            muteAudio: false,
+          }}
+        />
+      </Folder>
+
       <Folder name="Agent-Dynamic">
         <Composition
           id="DynamicCurrentAffairs"

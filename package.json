@@ -13,6 +13,7 @@
     "render:israel": "remotion render src/index.ts IsraelPMShorts output/israel-pm-2026/video_silent.mp4 --codec=h264 --image-format=png --pixel-format=yuv420p --crf=14 --concurrency=6 && python scripts/mux_israel_audio.py",
     "render:dholavira": "remotion render src/index.ts DholaviraTourismShorts output/dholavira-2026/video_silent.mp4 --codec=h264 --image-format=png --pixel-format=yuv420p --crf=16 --concurrency=6 && python scripts/mux_dholavira_audio.py",
     "render:dholavira-short": "remotion render src/index.ts DholaviraShortReel output/dholavira-2026/video_short_silent.mp4 --codec=h264 --image-format=png --pixel-format=yuv420p --crf=16 --concurrency=6 && python scripts/mux_dholavira_short_audio.py",
+    "render:color-economies": "remotion render src/index.ts ColorEconomiesYouTube youtube-videos/output/color-economies-2026_silent.mp4 --codec=h264 --image-format=jpeg --jpeg-quality=88 --pixel-format=yuv420p --crf=18 --props=youtube-videos/projects/color-economies-2026/props.silent.json --concurrency=2 && python scripts/mux_color_economies_audio.py",
     "dashboard": "python scripts/agent/dashboard_server.py --open",
     "telegram": "python scripts/agent/telegram_bot.py",
     "render:thumb": "remotion still src/index.ts Thumbnail output/sweden-pm-shorts/thumbnail.png --frame=0"
