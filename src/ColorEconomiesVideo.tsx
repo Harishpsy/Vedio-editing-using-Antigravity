@@ -56,9 +56,9 @@ export const ColorEconomiesVideo: React.FC<ColorEconomiesVideoProps> = ({
           volume={(f) => {
             const fadeOutStart = Math.max(0, totalFrames - fps * 5);
             if (f >= fadeOutStart) {
-              return Math.max(0, 0.14 * (1 - (f - fadeOutStart) / (fps * 5)));
+              return Math.max(0, 0.065 * (1 - (f - fadeOutStart) / (fps * 5)));
             }
-            return 0.14;
+            return 0.065;
           }}
         />
       )}

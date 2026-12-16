@@ -5,12 +5,412 @@
   "bgMusicFile": "assets/audio/color_economies/bg_music.wav",
   "segments": [
     {
+      "id": "channel_intro",
+      "chapter": "INTRO",
+      "label": "AffairsCloud \u00d7 CareersCloud",
+      "accent": "#38BDF8",
+      "wavFile": "assets/audio/color_economies/channel_intro.wav",
+      "startFrame": 0,
+      "durationFrames": 1131,
+      "durationSec": 37.695,
+      "text": "Preparing for Banking, Insurance, or other competitive exams? Welcome to AffairsCloud Youtube channel\u2014 your platform for Current Affairs and exam preparation since 2014. On this channel, we regularly upload videos on Current Affairs, Banking Awareness, and important exam-related topics. For detailed PDFs, handwritten notes, and practice quizzes, explore our paid courses at careerscloud.in or through the CareersCloud Android App. For support, check the contact details in the video description. Stay updated. Stay prepared. Learn with CareersCloud!",
+      "keywords": [
+        "AffairsCloud Youtube channel",
+        "since 2014",
+        "careerscloud.in",
+        "CareersCloud Android App",
+        "Learn with CareersCloud"
+      ],
+      "words": [
+        {
+          "word": "Preparing",
+          "start": 0.45,
+          "end": 1.128
+        },
+        {
+          "word": "for",
+          "start": 1.128,
+          "end": 1.354
+        },
+        {
+          "word": "Banking,",
+          "start": 1.354,
+          "end": 1.941
+        },
+        {
+          "word": "Insurance,",
+          "start": 1.941,
+          "end": 2.679
+        },
+        {
+          "word": "or",
+          "start": 2.679,
+          "end": 2.83
+        },
+        {
+          "word": "other",
+          "start": 2.83,
+          "end": 3.207
+        },
+        {
+          "word": "competitive",
+          "start": 3.207,
+          "end": 4.035
+        },
+        {
+          "word": "exams?",
+          "start": 4.035,
+          "end": 4.6
+        },
+        {
+          "word": "Welcome",
+          "start": 4.6,
+          "end": 5.127
+        },
+        {
+          "word": "to",
+          "start": 5.127,
+          "end": 5.278
+        },
+        {
+          "word": "AffairsCloud",
+          "start": 5.278,
+          "end": 6.182
+        },
+        {
+          "word": "Youtube",
+          "start": 6.182,
+          "end": 6.709
+        },
+        {
+          "word": "channel\u2014",
+          "start": 6.709,
+          "end": 7.236
+        },
+        {
+          "word": "your",
+          "start": 7.236,
+          "end": 7.538
+        },
+        {
+          "word": "platform",
+          "start": 7.538,
+          "end": 8.14
+        },
+        {
+          "word": "for",
+          "start": 8.14,
+          "end": 8.366
+        },
+        {
+          "word": "Current",
+          "start": 8.366,
+          "end": 8.893
+        },
+        {
+          "word": "Affairs",
+          "start": 8.893,
+          "end": 9.421
+        },
+        {
+          "word": "and",
+          "start": 9.421,
+          "end": 9.647
+        },
+        {
+          "word": "exam",
+          "start": 9.647,
+          "end": 9.948
+        },
+        {
+          "word": "preparation",
+          "start": 9.948,
+          "end": 10.776
+        },
+        {
+          "word": "since",
+          "start": 10.776,
+          "end": 11.153
+        },
+        {
+          "word": "2014.",
+          "start": 11.153,
+          "end": 11.643
+        },
+        {
+          "word": "On",
+          "start": 11.643,
+          "end": 11.793
+        },
+        {
+          "word": "this",
+          "start": 11.793,
+          "end": 12.094
+        },
+        {
+          "word": "channel,",
+          "start": 12.094,
+          "end": 12.682
+        },
+        {
+          "word": "we",
+          "start": 12.682,
+          "end": 12.833
+        },
+        {
+          "word": "regularly",
+          "start": 12.833,
+          "end": 13.51
+        },
+        {
+          "word": "upload",
+          "start": 13.51,
+          "end": 13.962
+        },
+        {
+          "word": "videos",
+          "start": 13.962,
+          "end": 14.414
+        },
+        {
+          "word": "on",
+          "start": 14.414,
+          "end": 14.565
+        },
+        {
+          "word": "Current",
+          "start": 14.565,
+          "end": 15.092
+        },
+        {
+          "word": "Affairs,",
+          "start": 15.092,
+          "end": 15.68
+        },
+        {
+          "word": "Banking",
+          "start": 15.68,
+          "end": 16.207
+        },
+        {
+          "word": "Awareness,",
+          "start": 16.207,
+          "end": 16.945
+        },
+        {
+          "word": "and",
+          "start": 16.945,
+          "end": 17.171
+        },
+        {
+          "word": "important",
+          "start": 17.171,
+          "end": 17.849
+        },
+        {
+          "word": "exam-related",
+          "start": 17.849,
+          "end": 18.677
+        },
+        {
+          "word": "topics.",
+          "start": 18.677,
+          "end": 19.318
+        },
+        {
+          "word": "For",
+          "start": 19.318,
+          "end": 19.544
+        },
+        {
+          "word": "detailed",
+          "start": 19.544,
+          "end": 20.146
+        },
+        {
+          "word": "PDFs,",
+          "start": 20.146,
+          "end": 20.508
+        },
+        {
+          "word": "handwritten",
+          "start": 20.508,
+          "end": 21.336
+        },
+        {
+          "word": "notes,",
+          "start": 21.336,
+          "end": 21.773
+        },
+        {
+          "word": "and",
+          "start": 21.773,
+          "end": 21.999
+        },
+        {
+          "word": "practice",
+          "start": 21.999,
+          "end": 22.602
+        },
+        {
+          "word": "quizzes,",
+          "start": 22.602,
+          "end": 23.189
+        },
+        {
+          "word": "explore",
+          "start": 23.189,
+          "end": 23.716
+        },
+        {
+          "word": "our",
+          "start": 23.716,
+          "end": 23.942
+        },
+        {
+          "word": "paid",
+          "start": 23.942,
+          "end": 24.244
+        },
+        {
+          "word": "courses",
+          "start": 24.244,
+          "end": 24.771
+        },
+        {
+          "word": "at",
+          "start": 24.771,
+          "end": 24.921
+        },
+        {
+          "word": "careerscloud.in",
+          "start": 24.921,
+          "end": 25.976
+        },
+        {
+          "word": "or",
+          "start": 25.976,
+          "end": 26.127
+        },
+        {
+          "word": "through",
+          "start": 26.127,
+          "end": 26.654
+        },
+        {
+          "word": "the",
+          "start": 26.654,
+          "end": 26.88
+        },
+        {
+          "word": "CareersCloud",
+          "start": 26.88,
+          "end": 27.784
+        },
+        {
+          "word": "Android",
+          "start": 27.784,
+          "end": 28.311
+        },
+        {
+          "word": "App.",
+          "start": 28.311,
+          "end": 28.725
+        },
+        {
+          "word": "For",
+          "start": 28.725,
+          "end": 28.951
+        },
+        {
+          "word": "support,",
+          "start": 28.951,
+          "end": 29.539
+        },
+        {
+          "word": "check",
+          "start": 29.539,
+          "end": 29.915
+        },
+        {
+          "word": "the",
+          "start": 29.915,
+          "end": 30.141
+        },
+        {
+          "word": "contact",
+          "start": 30.141,
+          "end": 30.668
+        },
+        {
+          "word": "details",
+          "start": 30.668,
+          "end": 31.196
+        },
+        {
+          "word": "in",
+          "start": 31.196,
+          "end": 31.346
+        },
+        {
+          "word": "the",
+          "start": 31.346,
+          "end": 31.572
+        },
+        {
+          "word": "video",
+          "start": 31.572,
+          "end": 31.949
+        },
+        {
+          "word": "description.",
+          "start": 31.949,
+          "end": 32.966
+        },
+        {
+          "word": "Stay",
+          "start": 32.966,
+          "end": 33.267
+        },
+        {
+          "word": "updated.",
+          "start": 33.267,
+          "end": 33.982
+        },
+        {
+          "word": "Stay",
+          "start": 33.982,
+          "end": 34.284
+        },
+        {
+          "word": "prepared.",
+          "start": 34.284,
+          "end": 35.075
+        },
+        {
+          "word": "Learn",
+          "start": 35.075,
+          "end": 35.451
+        },
+        {
+          "word": "with",
+          "start": 35.451,
+          "end": 35.752
+        },
+        {
+          "word": "CareersCloud!",
+          "start": 35.752,
+          "end": 36.845
+        }
+      ]
+    },
+    {
       "id": "hook",
       "chapter": "OPENING",
       "label": "Colour-Coded Economic Frameworks",
       "accent": "#F59E0B",
       "wavFile": "assets/audio/color_economies/hook.wav",
-      "startFrame": 0,
+      "startFrame": 1131,
       "durationFrames": 1274,
       "durationSec": 42.476,
       "text": "Welcome to a complete Static GK documentary on Colour-Coded Economic Frameworks \u2014 understanding twelve different colour economies. Colour-coded economies are conceptual frameworks that use colours to represent economic activities, development models, and sectoral priorities. They help explain the relationship between economic growth, environmental sustainability, technological innovation, social inclusion, and resource utilisation. Before we begin, keep one important qualification in mind for competitive exams: these classifications are not universally standardised. Their meanings may vary across institutions and policy contexts.",
@@ -414,406 +814,6 @@
           "word": "contexts.",
           "start": 40.861,
           "end": 41.626
-        }
-      ]
-    },
-    {
-      "id": "channel_intro",
-      "chapter": "INTRO",
-      "label": "AffairsCloud \u00d7 CareersCloud",
-      "accent": "#38BDF8",
-      "wavFile": "assets/audio/color_economies/channel_intro.wav",
-      "startFrame": 1274,
-      "durationFrames": 1131,
-      "durationSec": 37.695,
-      "text": "Preparing for Banking, Insurance, or other competitive exams? Welcome to AffairsCloud Youtube channel\u2014 your platform for Current Affairs and exam preparation since 2014. On this channel, we regularly upload videos on Current Affairs, Banking Awareness, and important exam-related topics. For detailed PDFs, handwritten notes, and practice quizzes, explore our paid courses at careerscloud.in or through the CareersCloud Android App. For support, check the contact details in the video description. Stay updated. Stay prepared. Learn with CareersCloud!",
-      "keywords": [
-        "AffairsCloud Youtube channel",
-        "since 2014",
-        "careerscloud.in",
-        "CareersCloud Android App",
-        "Learn with CareersCloud"
-      ],
-      "words": [
-        {
-          "word": "Preparing",
-          "start": 0.45,
-          "end": 1.128
-        },
-        {
-          "word": "for",
-          "start": 1.128,
-          "end": 1.354
-        },
-        {
-          "word": "Banking,",
-          "start": 1.354,
-          "end": 1.941
-        },
-        {
-          "word": "Insurance,",
-          "start": 1.941,
-          "end": 2.679
-        },
-        {
-          "word": "or",
-          "start": 2.679,
-          "end": 2.83
-        },
-        {
-          "word": "other",
-          "start": 2.83,
-          "end": 3.207
-        },
-        {
-          "word": "competitive",
-          "start": 3.207,
-          "end": 4.035
-        },
-        {
-          "word": "exams?",
-          "start": 4.035,
-          "end": 4.6
-        },
-        {
-          "word": "Welcome",
-          "start": 4.6,
-          "end": 5.127
-        },
-        {
-          "word": "to",
-          "start": 5.127,
-          "end": 5.278
-        },
-        {
-          "word": "AffairsCloud",
-          "start": 5.278,
-          "end": 6.182
-        },
-        {
-          "word": "Youtube",
-          "start": 6.182,
-          "end": 6.709
-        },
-        {
-          "word": "channel\u2014",
-          "start": 6.709,
-          "end": 7.236
-        },
-        {
-          "word": "your",
-          "start": 7.236,
-          "end": 7.538
-        },
-        {
-          "word": "platform",
-          "start": 7.538,
-          "end": 8.14
-        },
-        {
-          "word": "for",
-          "start": 8.14,
-          "end": 8.366
-        },
-        {
-          "word": "Current",
-          "start": 8.366,
-          "end": 8.893
-        },
-        {
-          "word": "Affairs",
-          "start": 8.893,
-          "end": 9.421
-        },
-        {
-          "word": "and",
-          "start": 9.421,
-          "end": 9.647
-        },
-        {
-          "word": "exam",
-          "start": 9.647,
-          "end": 9.948
-        },
-        {
-          "word": "preparation",
-          "start": 9.948,
-          "end": 10.776
-        },
-        {
-          "word": "since",
-          "start": 10.776,
-          "end": 11.153
-        },
-        {
-          "word": "2014.",
-          "start": 11.153,
-          "end": 11.643
-        },
-        {
-          "word": "On",
-          "start": 11.643,
-          "end": 11.793
-        },
-        {
-          "word": "this",
-          "start": 11.793,
-          "end": 12.094
-        },
-        {
-          "word": "channel,",
-          "start": 12.094,
-          "end": 12.682
-        },
-        {
-          "word": "we",
-          "start": 12.682,
-          "end": 12.833
-        },
-        {
-          "word": "regularly",
-          "start": 12.833,
-          "end": 13.51
-        },
-        {
-          "word": "upload",
-          "start": 13.51,
-          "end": 13.962
-        },
-        {
-          "word": "videos",
-          "start": 13.962,
-          "end": 14.414
-        },
-        {
-          "word": "on",
-          "start": 14.414,
-          "end": 14.565
-        },
-        {
-          "word": "Current",
-          "start": 14.565,
-          "end": 15.092
-        },
-        {
-          "word": "Affairs,",
-          "start": 15.092,
-          "end": 15.68
-        },
-        {
-          "word": "Banking",
-          "start": 15.68,
-          "end": 16.207
-        },
-        {
-          "word": "Awareness,",
-          "start": 16.207,
-          "end": 16.945
-        },
-        {
-          "word": "and",
-          "start": 16.945,
-          "end": 17.171
-        },
-        {
-          "word": "important",
-          "start": 17.171,
-          "end": 17.849
-        },
-        {
-          "word": "exam-related",
-          "start": 17.849,
-          "end": 18.677
-        },
-        {
-          "word": "topics.",
-          "start": 18.677,
-          "end": 19.318
-        },
-        {
-          "word": "For",
-          "start": 19.318,
-          "end": 19.544
-        },
-        {
-          "word": "detailed",
-          "start": 19.544,
-          "end": 20.146
-        },
-        {
-          "word": "PDFs,",
-          "start": 20.146,
-          "end": 20.508
-        },
-        {
-          "word": "handwritten",
-          "start": 20.508,
-          "end": 21.336
-        },
-        {
-          "word": "notes,",
-          "start": 21.336,
-          "end": 21.773
-        },
-        {
-          "word": "and",
-          "start": 21.773,
-          "end": 21.999
-        },
-        {
-          "word": "practice",
-          "start": 21.999,
-          "end": 22.602
-        },
-        {
-          "word": "quizzes,",
-          "start": 22.602,
-          "end": 23.189
-        },
-        {
-          "word": "explore",
-          "start": 23.189,
-          "end": 23.716
-        },
-        {
-          "word": "our",
-          "start": 23.716,
-          "end": 23.942
-        },
-        {
-          "word": "paid",
-          "start": 23.942,
-          "end": 24.244
-        },
-        {
-          "word": "courses",
-          "start": 24.244,
-          "end": 24.771
-        },
-        {
-          "word": "at",
-          "start": 24.771,
-          "end": 24.921
-        },
-        {
-          "word": "careerscloud.in",
-          "start": 24.921,
-          "end": 25.976
-        },
-        {
-          "word": "or",
-          "start": 25.976,
-          "end": 26.127
-        },
-        {
-          "word": "through",
-          "start": 26.127,
-          "end": 26.654
-        },
-        {
-          "word": "the",
-          "start": 26.654,
-          "end": 26.88
-        },
-        {
-          "word": "CareersCloud",
-          "start": 26.88,
-          "end": 27.784
-        },
-        {
-          "word": "Android",
-          "start": 27.784,
-          "end": 28.311
-        },
-        {
-          "word": "App.",
-          "start": 28.311,
-          "end": 28.725
-        },
-        {
-          "word": "For",
-          "start": 28.725,
-          "end": 28.951
-        },
-        {
-          "word": "support,",
-          "start": 28.951,
-          "end": 29.539
-        },
-        {
-          "word": "check",
-          "start": 29.539,
-          "end": 29.915
-        },
-        {
-          "word": "the",
-          "start": 29.915,
-          "end": 30.141
-        },
-        {
-          "word": "contact",
-          "start": 30.141,
-          "end": 30.668
-        },
-        {
-          "word": "details",
-          "start": 30.668,
-          "end": 31.196
-        },
-        {
-          "word": "in",
-          "start": 31.196,
-          "end": 31.346
-        },
-        {
-          "word": "the",
-          "start": 31.346,
-          "end": 31.572
-        },
-        {
-          "word": "video",
-          "start": 31.572,
-          "end": 31.949
-        },
-        {
-          "word": "description.",
-          "start": 31.949,
-          "end": 32.966
-        },
-        {
-          "word": "Stay",
-          "start": 32.966,
-          "end": 33.267
-        },
-        {
-          "word": "updated.",
-          "start": 33.267,
-          "end": 33.982
-        },
-        {
-          "word": "Stay",
-          "start": 33.982,
-          "end": 34.284
-        },
-        {
-          "word": "prepared.",
-          "start": 34.284,
-          "end": 35.075
-        },
-        {
-          "word": "Learn",
-          "start": 35.075,
-          "end": 35.451
-        },
-        {
-          "word": "with",
-          "start": 35.451,
-          "end": 35.752
-        },
-        {
-          "word": "CareersCloud!",
-          "start": 35.752,
-          "end": 36.845
         }
       ]
     },

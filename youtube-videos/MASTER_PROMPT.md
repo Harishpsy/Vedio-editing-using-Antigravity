@@ -55,3 +55,4 @@
 - **Visuals:** Authentic high-resolution real-world photos, aerial/wildlife/landmark footage, maps, and clean motion graphics. No watermarks or fabricated facts/interfaces.
 - **Subtitles:** Progressive word-by-word sync in central/upper-middle safe zone. White (normal), Golden Yellow (key exam facts), Cyan (secondary highlights). Never cover the logo, faces, or maps.
 - **Audio:** Clear narration always on top; copyright-cleared music ducked under speech; subtle ambient SFX and smooth fades.
+- **No Overwrite Rule:** Never overwrite previously rendered MP4 files; always version new exports (`_v2.mp4`, `_v3.mp4`, etc.).

@@ -2,19 +2,13 @@
   "projectId": "color-economies-2026",
   "title": "COLOUR-CODED ECONOMIC FRAMEWORKS — 12 TYPES EXPLAINED",
   "subtitle": "Understanding 12 Different Colour Economies",
-  "resolution": { "width": 1920, "height": 1080 },
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
   "fps": 30,
   "voiceProfile": "voices/shashmitha/voice_config.json",
   "segments": [
-    {
-      "id": "hook",
-      "chapter": "OPENING",
-      "label": "Colour-Coded Economic Frameworks",
-      "accent": "#F59E0B",
-      "emphasis": "high",
-      "text": "Welcome to a complete Static GK documentary on Colour-Coded Economic Frameworks — understanding twelve different colour economies. Colour-coded economies are conceptual frameworks that use colours to represent economic activities, development models, and sectoral priorities. They help explain the relationship between economic growth, environmental sustainability, technological innovation, social inclusion, and resource utilisation. Before we begin, keep one important qualification in mind for competitive exams: these classifications are not universally standardised. Their meanings may vary across institutions and policy contexts.",
-      "keywords": ["Colour-Coded Economic Frameworks", "twelve different colour economies", "economic growth", "environmental sustainability", "technological innovation", "social inclusion", "resource utilisation", "not universally standardised"]
-    },
     {
       "id": "channel_intro",
       "chapter": "INTRO",
@@ -22,7 +16,31 @@
       "accent": "#38BDF8",
       "emphasis": "high",
       "text": "Preparing for Banking, Insurance, or other competitive exams? Welcome to AffairsCloud Youtube channel— your platform for Current Affairs and exam preparation since 2014. On this channel, we regularly upload videos on Current Affairs, Banking Awareness, and important exam-related topics. For detailed PDFs, handwritten notes, and practice quizzes, explore our paid courses at careerscloud.in or through the CareersCloud Android App. For support, check the contact details in the video description. Stay updated. Stay prepared. Learn with CareersCloud!",
-      "keywords": ["AffairsCloud Youtube channel", "since 2014", "careerscloud.in", "CareersCloud Android App", "Learn with CareersCloud"]
+      "keywords": [
+        "AffairsCloud Youtube channel",
+        "since 2014",
+        "careerscloud.in",
+        "CareersCloud Android App",
+        "Learn with CareersCloud"
+      ]
+    },
+    {
+      "id": "hook",
+      "chapter": "OPENING",
+      "label": "Colour-Coded Economic Frameworks",
+      "accent": "#F59E0B",
+      "emphasis": "high",
+      "text": "Welcome to a complete Static GK documentary on Colour-Coded Economic Frameworks — understanding twelve different colour economies. Colour-coded economies are conceptual frameworks that use colours to represent economic activities, development models, and sectoral priorities. They help explain the relationship between economic growth, environmental sustainability, technological innovation, social inclusion, and resource utilisation. Before we begin, keep one important qualification in mind for competitive exams: these classifications are not universally standardised. Their meanings may vary across institutions and policy contexts.",
+      "keywords": [
+        "Colour-Coded Economic Frameworks",
+        "twelve different colour economies",
+        "economic growth",
+        "environmental sustainability",
+        "technological innovation",
+        "social inclusion",
+        "resource utilisation",
+        "not universally standardised"
+      ]
     },
     {
       "id": "econ_01_orange",
@@ -31,9 +49,26 @@
       "accent": "#F97316",
       "emphasis": "normal",
       "definition": "Creativity, arts, culture, media, design, video games, and intellectual property.",
-      "sectors": ["Creativity", "Arts", "Culture", "Media", "Design", "Video Games", "Intellectual Property"],
+      "sectors": [
+        "Creativity",
+        "Arts",
+        "Culture",
+        "Media",
+        "Design",
+        "Video Games",
+        "Intellectual Property"
+      ],
       "text": "Number one: the Orange Economy. In our framework, the Orange Economy is defined by creativity, arts, culture, media, design, video games, and intellectual property. Each of these sectors represents a core part of the creative and cultural economy. First, creativity — the generation of original ideas, concepts, and expressions that fuel economic activity. Second, arts — visual arts, performing arts, and artistic creation. Third, culture — cultural traditions, heritage, and creative expression that carry social and economic value. Fourth, media — broadcasting, film, publishing, and digital content platforms. Fifth, design — graphic, industrial, product, and architectural design. Sixth, video games — interactive digital entertainment blending storytelling, art, and technology. And seventh, intellectual property — the legal protection and economic value of original creative works. Together, these seven pillars define the Orange Economy.",
-      "keywords": ["Orange Economy", "creativity", "arts", "culture", "media", "design", "video games", "intellectual property"]
+      "keywords": [
+        "Orange Economy",
+        "creativity",
+        "arts",
+        "culture",
+        "media",
+        "design",
+        "video games",
+        "intellectual property"
+      ]
     },
     {
       "id": "econ_02_purple",
@@ -42,9 +77,31 @@
       "accent": "#A855F7",
       "emphasis": "normal",
       "definition": "1. Disability Inclusion & Accessibility | 2. Care Work & Gender Equality | 3. Culture & Diversity",
-      "sectors": ["Disability Inclusion & Accessibility", "Universal Design", "Purple Pound/Dollar", "Paid & Unpaid Childcare", "Eldercare", "Social Infrastructure", "Gender Equality", "Culture & Diversity", "Cultural Sustainability"],
+      "sectors": [
+        "Disability Inclusion & Accessibility",
+        "Universal Design",
+        "Purple Pound/Dollar",
+        "Paid & Unpaid Childcare",
+        "Eldercare",
+        "Social Infrastructure",
+        "Gender Equality",
+        "Culture & Diversity",
+        "Cultural Sustainability"
+      ],
       "text": "Number two: the Purple Economy. In the supplied framework, the Purple Economy has three distinct dimensions. Do not merge them into a single vague idea — remember each one separately. Dimension one is Disability Inclusion and Accessibility. This focuses on universal design and the concept known as the Purple Pound or Purple Dollar, reflecting accessibility and the participation of persons with disabilities in the economy. Dimension two is Care Work and Gender Equality. This covers paid and unpaid childcare, eldercare, and broader social infrastructure that supports equality and economic participation. Dimension three is Culture and Diversity. This means embedding cultural sustainability across all economic sectors, not treating culture as an isolated field. Together, Disability Inclusion and Accessibility, Care Work and Gender Equality, and Culture and Diversity form the three dimensions of the Purple Economy.",
-      "keywords": ["Purple Economy", "Disability Inclusion and Accessibility", "universal design", "Purple Pound", "Purple Dollar", "Care Work and Gender Equality", "paid and unpaid childcare", "eldercare", "social infrastructure", "Culture and Diversity", "cultural sustainability"]
+      "keywords": [
+        "Purple Economy",
+        "Disability Inclusion and Accessibility",
+        "universal design",
+        "Purple Pound",
+        "Purple Dollar",
+        "Care Work and Gender Equality",
+        "paid and unpaid childcare",
+        "eldercare",
+        "social infrastructure",
+        "Culture and Diversity",
+        "cultural sustainability"
+      ]
     },
     {
       "id": "econ_03_green",
@@ -53,9 +110,20 @@
       "accent": "#22C55E",
       "emphasis": "normal",
       "definition": "Renewable energy, low-carbon growth, resource efficiency, and environmental sustainability.",
-      "sectors": ["Renewable Energy", "Low-Carbon Growth", "Resource Efficiency", "Environmental Sustainability"],
+      "sectors": [
+        "Renewable Energy",
+        "Low-Carbon Growth",
+        "Resource Efficiency",
+        "Environmental Sustainability"
+      ],
       "text": "Number three: the Green Economy. According to the source definition, the Green Economy focuses on renewable energy, low-carbon growth, resource efficiency, and environmental sustainability. First, renewable energy — harnessing clean, replenishable energy sources instead of relying solely on finite fuels. Second, low-carbon growth — pursuing economic development while lowering carbon intensity. Third, resource efficiency — using materials, energy, and natural inputs responsibly to minimise waste. And fourth, environmental sustainability — aligning economic progress with the long-term health of the natural environment. Remember these four exact focus areas whenever the Green Economy appears in competitive examinations.",
-      "keywords": ["Green Economy", "renewable energy", "low-carbon growth", "resource efficiency", "environmental sustainability"]
+      "keywords": [
+        "Green Economy",
+        "renewable energy",
+        "low-carbon growth",
+        "resource efficiency",
+        "environmental sustainability"
+      ]
     },
     {
       "id": "econ_04_blue",
@@ -64,9 +132,23 @@
       "accent": "#0EA5E9",
       "emphasis": "normal",
       "definition": "Sustainable use of ocean, marine, and coastal resources for growth and livelihoods.",
-      "sectors": ["Ocean Resources", "Marine Resources", "Coastal Resources", "Sustainable Use", "Economic Growth", "Livelihoods"],
+      "sectors": [
+        "Ocean Resources",
+        "Marine Resources",
+        "Coastal Resources",
+        "Sustainable Use",
+        "Economic Growth",
+        "Livelihoods"
+      ],
       "text": "Number four: the Blue Economy. The source defines the Blue Economy as the sustainable use of ocean, marine, and coastal resources for growth and livelihoods. Notice the three resource domains mentioned here: ocean resources, marine resources, and coastal resources. The guiding principle is sustainable use — balancing economic activity with the preservation of marine and coastal environments. And the twin outcomes highlighted in the framework are economic growth and livelihoods, showing how responsible stewardship of ocean and coastal systems supports both the economy and communities who depend on them.",
-      "keywords": ["Blue Economy", "sustainable use", "ocean", "marine", "coastal resources", "growth and livelihoods"]
+      "keywords": [
+        "Blue Economy",
+        "sustainable use",
+        "ocean",
+        "marine",
+        "coastal resources",
+        "growth and livelihoods"
+      ]
     },
     {
       "id": "econ_05_white",
@@ -75,9 +157,22 @@
       "accent": "#E2E8F0",
       "emphasis": "normal",
       "definition": "Healthcare, pharmaceuticals, medical technology, wellness, and social care.",
-      "sectors": ["Healthcare", "Pharmaceuticals", "Medical Technology", "Wellness", "Social Care"],
+      "sectors": [
+        "Healthcare",
+        "Pharmaceuticals",
+        "Medical Technology",
+        "Wellness",
+        "Social Care"
+      ],
       "text": "Number five: the White Economy. In this framework, the White Economy covers healthcare, pharmaceuticals, medical technology, wellness, and social care. Five closely connected sectors define it. Healthcare includes clinical services, hospitals, and medical professionals. Pharmaceuticals cover the development and provision of medicines. Medical technology encompasses diagnostic tools, equipment, and clinical innovations. Wellness focuses on preventive health and well-being services. And social care addresses structured support services for individuals and communities. Together, these five sectors form the core focus of the White Economy.",
-      "keywords": ["White Economy", "healthcare", "pharmaceuticals", "medical technology", "wellness", "social care"]
+      "keywords": [
+        "White Economy",
+        "healthcare",
+        "pharmaceuticals",
+        "medical technology",
+        "wellness",
+        "social care"
+      ]
     },
     {
       "id": "econ_06_silver",
@@ -86,9 +181,23 @@
       "accent": "#94A3B8",
       "emphasis": "normal",
       "definition": "Goods, services, housing, and healthcare tailored for the aging/senior population.",
-      "sectors": ["Goods", "Services", "Housing", "Healthcare", "Ageing / Senior Population"],
+      "sectors": [
+        "Goods",
+        "Services",
+        "Housing",
+        "Healthcare",
+        "Ageing / Senior Population"
+      ],
       "text": "Number six: the Silver Economy. The source defines the Silver Economy as goods, services, housing, and healthcare tailored for the ageing or senior population. Notice the two key parts of this definition: what is provided, and for whom. What is provided covers four areas — goods designed for older adults, specialised services, age-friendly housing, and dedicated healthcare. And the target group is clearly defined as the ageing or senior population. This makes the Silver Economy straightforward to distinguish from the broader White Economy in exam questions.",
-      "keywords": ["Silver Economy", "goods", "services", "housing", "healthcare", "ageing", "senior population"]
+      "keywords": [
+        "Silver Economy",
+        "goods",
+        "services",
+        "housing",
+        "healthcare",
+        "ageing",
+        "senior population"
+      ]
     },
     {
       "id": "econ_07_yellow",
@@ -97,9 +206,21 @@
       "accent": "#EAB308",
       "emphasis": "normal",
       "definition": "New development models and opportunities in the desert, such as desert tourism, use of renewable energies, sustainable agriculture and enterprise development.",
-      "sectors": ["Desert Tourism", "Renewable Energies", "Sustainable Agriculture", "Enterprise Development"],
+      "sectors": [
+        "Desert Tourism",
+        "Renewable Energies",
+        "Sustainable Agriculture",
+        "Enterprise Development"
+      ],
       "text": "Number seven: the Yellow Economy. According to the source, the Yellow Economy focuses on new development models and opportunities in the desert, such as desert tourism, use of renewable energies, sustainable agriculture, and enterprise development. All four elements connect arid and desert environments to economic opportunity. Desert tourism develops responsible visitor experiences around desert landscapes. Renewable energies leverage desert conditions for clean energy generation. Sustainable agriculture introduces cultivation methods suited to arid regions. And enterprise development fosters businesses and livelihoods in desert areas.",
-      "keywords": ["Yellow Economy", "desert", "desert tourism", "renewable energies", "sustainable agriculture", "enterprise development"]
+      "keywords": [
+        "Yellow Economy",
+        "desert",
+        "desert tourism",
+        "renewable energies",
+        "sustainable agriculture",
+        "enterprise development"
+      ]
     },
     {
       "id": "econ_08_red",
@@ -108,9 +229,18 @@
       "accent": "#EF4444",
       "emphasis": "normal",
       "definition": "Traditional mass production, heavy industry, and resource-intensive consumerism.",
-      "sectors": ["Traditional Mass Production", "Heavy Industry", "Resource-Intensive Consumerism"],
+      "sectors": [
+        "Traditional Mass Production",
+        "Heavy Industry",
+        "Resource-Intensive Consumerism"
+      ],
       "text": "Number eight: the Red Economy. In the supplied framework, the Red Economy represents traditional mass production, heavy industry, and resource-intensive consumerism. Its three defining pillars are clear. Traditional mass production focuses on large-scale standardised manufacturing. Heavy industry covers capital-intensive and large industrial sectors. And resource-intensive consumerism reflects consumption patterns driven by heavy use of natural and industrial resources. Keeping these three exact terms in mind makes the Red Economy easy to identify in multiple-choice questions.",
-      "keywords": ["Red Economy", "traditional mass production", "heavy industry", "resource-intensive consumerism"]
+      "keywords": [
+        "Red Economy",
+        "traditional mass production",
+        "heavy industry",
+        "resource-intensive consumerism"
+      ]
     },
     {
       "id": "econ_09_grey",
@@ -119,9 +249,20 @@
       "accent": "#64748B",
       "emphasis": "low",
       "definition": "Informal labor, cash-based transactions, and unrecorded legal business activity. Also known as the informal or shadow economy.",
-      "sectors": ["Informal Labour", "Cash-Based Transactions", "Unrecorded Legal Business Activity"],
+      "sectors": [
+        "Informal Labour",
+        "Cash-Based Transactions",
+        "Unrecorded Legal Business Activity"
+      ],
       "text": "Number nine: the Grey Economy — also known as the informal or shadow economy. The source defines it as informal labour, cash-based transactions, and unrecorded legal business activity. Pay close attention to the wording here: it specifically refers to legal business activity that is unrecorded. That means informal workers and cash-based small businesses are not the same as criminal enterprises. Holding this distinction clearly will help you avoid a very common confusion between the Grey Economy and the Black Economy.",
-      "keywords": ["Grey Economy", "informal", "shadow economy", "informal labour", "cash-based transactions", "unrecorded legal business activity"]
+      "keywords": [
+        "Grey Economy",
+        "informal",
+        "shadow economy",
+        "informal labour",
+        "cash-based transactions",
+        "unrecorded legal business activity"
+      ]
     },
     {
       "id": "econ_10_black",
@@ -130,9 +271,21 @@
       "accent": "#DC2626",
       "emphasis": "low",
       "definition": "Illegal trade, tax evasion, smuggling, and underground criminal markets.",
-      "sectors": ["Illegal Trade", "Tax Evasion", "Smuggling", "Underground Criminal Markets"],
+      "sectors": [
+        "Illegal Trade",
+        "Tax Evasion",
+        "Smuggling",
+        "Underground Criminal Markets"
+      ],
       "text": "Number ten: the Black Economy. The source defines the Black Economy as illegal trade, tax evasion, smuggling, and underground criminal markets. Let us compare the Grey Economy and the Black Economy side by side, because this distinction is frequently tested. The Grey Economy covers informal labour, cash-based transactions, and unrecorded legal business activity. By contrast, the Black Economy covers illegal trade, tax evasion, smuggling, and underground criminal markets. In short, Grey is unrecorded legal activity; Black is illegal and criminal market activity.",
-      "keywords": ["Black Economy", "illegal trade", "tax evasion", "smuggling", "underground criminal markets", "unrecorded legal activity"]
+      "keywords": [
+        "Black Economy",
+        "illegal trade",
+        "tax evasion",
+        "smuggling",
+        "underground criminal markets",
+        "unrecorded legal activity"
+      ]
     },
     {
       "id": "econ_11_gold",
@@ -141,9 +294,20 @@
       "accent": "#FACC15",
       "emphasis": "normal",
       "definition": "Wealth management, high-value financial services, bullion, and luxury markets.",
-      "sectors": ["Wealth Management", "High-Value Financial Services", "Bullion", "Luxury Markets"],
+      "sectors": [
+        "Wealth Management",
+        "High-Value Financial Services",
+        "Bullion",
+        "Luxury Markets"
+      ],
       "text": "Number eleven: the Gold Economy. In our framework, the Gold Economy covers wealth management, high-value financial services, bullion, and luxury markets. Wealth management refers to professional management of high-value assets. High-value financial services encompass specialised banking and advisory offerings. Bullion covers precious metals such as gold traded in bar or coin form. And luxury markets represent high-end goods and exclusive services. These four pillars capture the core focus of the Gold Economy.",
-      "keywords": ["Gold Economy", "wealth management", "high-value financial services", "bullion", "luxury markets"]
+      "keywords": [
+        "Gold Economy",
+        "wealth management",
+        "high-value financial services",
+        "bullion",
+        "luxury markets"
+      ]
     },
     {
       "id": "econ_12_brown",
@@ -152,9 +316,20 @@
       "accent": "#A16207",
       "emphasis": "low",
       "definition": "Relies heavily on fossil fuels (like coal, oil, and gas) and carbon- or resource-intensive industries that carry higher environmental costs.",
-      "sectors": ["Fossil Fuels (Coal, Oil, Gas)", "Carbon-Intensive Industries", "Resource-Intensive Industries", "Higher Environmental Costs"],
+      "sectors": [
+        "Fossil Fuels (Coal, Oil, Gas)",
+        "Carbon-Intensive Industries",
+        "Resource-Intensive Industries",
+        "Higher Environmental Costs"
+      ],
       "text": "Number twelve: the Brown Economy. According to the source, the Brown Economy relies heavily on fossil fuels — such as coal, oil, and gas — and carbon- or resource-intensive industries that carry higher environmental costs. Notice how it stands in sharp contrast to the Green Economy. While the Green Economy centres on renewable energy, low-carbon growth, resource efficiency, and environmental sustainability, the Brown Economy depends on fossil fuels and carbon-intensive production with higher environmental costs.",
-      "keywords": ["Brown Economy", "fossil fuels", "coal, oil, and gas", "carbon- or resource-intensive", "higher environmental costs"]
+      "keywords": [
+        "Brown Economy",
+        "fossil fuels",
+        "coal, oil, and gas",
+        "carbon- or resource-intensive",
+        "higher environmental costs"
+      ]
     },
     {
       "id": "recap",
@@ -163,7 +338,12 @@
       "accent": "#38BDF8",
       "emphasis": "high",
       "text": "Let us do a quick comparative recap of all twelve colour-coded economies. Orange: creativity, arts, culture, media, design, video games, and intellectual property. Purple: disability inclusion and accessibility; care work and gender equality; culture and diversity. Green: renewable energy, low-carbon growth, resource efficiency, and environmental sustainability. Blue: sustainable use of ocean, marine, and coastal resources for growth and livelihoods. White: healthcare, pharmaceuticals, medical technology, wellness, and social care. Silver: goods, services, housing, and healthcare for the ageing or senior population. Yellow: desert tourism, renewable energies, sustainable agriculture, and enterprise development. Red: traditional mass production, heavy industry, and resource-intensive consumerism. Grey: informal labour, cash-based transactions, and unrecorded legal business activity. Black: illegal trade, tax evasion, smuggling, and underground criminal markets. Gold: wealth management, high-value financial services, bullion, and luxury markets. Brown: fossil fuels and carbon- or resource-intensive industries with higher environmental costs. Remember: these classifications are not universally standardised, and their meanings may vary across institutions and policy contexts.",
-      "keywords": ["comparative recap", "all twelve", "not universally standardised", "institutions and policy contexts"]
+      "keywords": [
+        "comparative recap",
+        "all twelve",
+        "not universally standardised",
+        "institutions and policy contexts"
+      ]
     },
     {
       "id": "promo",
@@ -172,7 +352,18 @@
       "accent": "#FACC15",
       "emphasis": "high",
       "text": "Looking to strengthen your Static GK preparation? We have a dedicated Static GK Course to help you prepare for your exams! It covers important topics such as National Parks, Tiger Reserves, Wildlife Sanctuaries, Dams, Rivers, International Organisations, Countries and Capitals, and much more. With topic-wise articles and quizzes, you can learn and test your knowledge in one place. Explore the course at careerscloud.in or through the CareersCloud Android App! For support or queries, check the contact details in the video description.",
-      "keywords": ["Static GK Course", "National Parks", "Tiger Reserves", "Wildlife Sanctuaries", "Dams", "Rivers", "International Organisations", "Countries and Capitals", "careerscloud.in", "CareersCloud Android App"]
+      "keywords": [
+        "Static GK Course",
+        "National Parks",
+        "Tiger Reserves",
+        "Wildlife Sanctuaries",
+        "Dams",
+        "Rivers",
+        "International Organisations",
+        "Countries and Capitals",
+        "careerscloud.in",
+        "CareersCloud Android App"
+      ]
     },
     {
       "id": "closing",
@@ -181,7 +372,11 @@
       "accent": "#38BDF8",
       "emphasis": "high",
       "text": "Stay updated. Stay prepared. Learn with CareersCloud!",
-      "keywords": ["Stay updated", "Stay prepared", "Learn with CareersCloud"]
+      "keywords": [
+        "Stay updated",
+        "Stay prepared",
+        "Learn with CareersCloud"
+      ]
     }
   ]
 }

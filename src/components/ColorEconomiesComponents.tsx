@@ -96,12 +96,61 @@ export const DocumentaryBackdrop: React.FC<{
       {/* Content-driven color grade & atmospheric vignette */}
       <AbsoluteFill
         style={{
-          background: `radial-gradient(circle at 78% 20%, ${theme.accent}33 0%, ${theme.bgBase}00 50%), radial-gradient(circle at 12% 88%, ${theme.secondary}1F 0%, ${theme.bgBase}00 45%), linear-gradient(180deg, ${theme.bgBase}${Math.round(Math.min(0.95, dimOpacity + 0.22) * 255).toString(16).padStart(2, "0")} 0%, ${theme.bgBase}${Math.round(Math.max(0.2, dimOpacity - 0.14) * 255).toString(16).padStart(2, "0")} 50%, ${theme.bgBase}${Math.round(Math.min(0.96, dimOpacity + 0.30) * 255).toString(16).padStart(2, "0")} 100%)`,
+          background: `radial-gradient(circle at 78% 20%, ${theme.accent}38 0%, ${theme.bgBase}00 52%), radial-gradient(circle at 12% 88%, ${theme.secondary}26 0%, ${theme.bgBase}00 46%), linear-gradient(180deg, ${theme.bgBase}${Math.round(Math.min(0.95, dimOpacity + 0.20) * 255).toString(16).padStart(2, "0")} 0%, ${theme.bgBase}${Math.round(Math.max(0.18, dimOpacity - 0.16) * 255).toString(16).padStart(2, "0")} 50%, ${theme.bgBase}${Math.round(Math.min(0.96, dimOpacity + 0.28) * 255).toString(16).padStart(2, "0")} 100%)`,
         }}
       />
       <AbsoluteFill
         style={{
-          background: `linear-gradient(90deg, ${theme.bgBase}CC 0%, ${theme.bgBase}33 56%, ${theme.bgBase}7A 100%)`,
+          background: `linear-gradient(90deg, ${theme.bgBase}CC 0%, ${theme.bgBase}2E 56%, ${theme.bgBase}78 100%)`,
+        }}
+      />
+
+      {/* Organic floating ambient light motes for living documentary feel */}
+      <AbsoluteFill style={{ pointerEvents: "none", overflow: "hidden" }}>
+        {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => {
+          const speed = 0.004 + (i % 4) * 0.0018;
+          const x = ((i * 197 + frame * (0.28 + (i % 3) * 0.14)) % 1920);
+          const y = 140 + ((i * 131) % 820) + Math.sin(frame * speed * 12 + i * 1.4) * 32;
+          const size = 4 + (i % 3) * 4;
+          const alpha = 0.12 + 0.10 * Math.sin(frame * 0.04 + i * 1.7);
+          return (
+            <div
+              key={i}
+              style={{
+                position: "absolute",
+                left: x,
+                top: y,
+                width: size,
+                height: size,
+                borderRadius: "50%",
+                backgroundColor: i % 2 === 0 ? theme.accent : theme.secondary,
+                opacity: alpha,
+                boxShadow: `0 0 ${size * 3}px ${theme.accent}`,
+                filter: "blur(1px)",
+              }}
+            />
+          );
+        })}
+      </AbsoluteFill>
+
+      {/* Subtle cinematic film vignette & warm soft edge falloff */}
+      <AbsoluteFill
+        style={{
+          boxShadow: "inset 0 0 180px rgba(0, 0, 0, 0.58)",
+          pointerEvents: "none",
+        }}
+      />
+      {/* Gentle breathing fade envelope at scene start/end */}
+      <AbsoluteFill
+        style={{
+          backgroundColor: theme.bgBase,
+          opacity: interpolate(
+            frame,
+            [0, 12, Math.max(13, durationInFrames - 10), durationInFrames],
+            [0.85, 0, 0, 0.72],
+            { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
+          ),
+          pointerEvents: "none",
         }}
       />
     </AbsoluteFill>
@@ -235,9 +284,9 @@ export const SubtitleSafeZone: React.FC<{
     <div
       style={{
         position: "absolute",
-        left: 160,
-        right: 160,
-        top: "52%",
+        left: 100,
+        right: 100,
+        top: "54%",
         transform: "translateY(-50%)",
         display: "flex",
         justifyContent: "center",
@@ -250,9 +299,9 @@ export const SubtitleSafeZone: React.FC<{
           backgroundColor: theme.surfaceTint,
           backdropFilter: "blur(8px)",
           border: `1px solid ${theme.accent}55`,
-          borderRadius: 16,
-          padding: "16px 32px",
-          maxWidth: 1320,
+          borderRadius: 18,
+          padding: "20px 38px",
+          maxWidth: 1520,
           textAlign: "center",
           boxShadow: "0 14px 36px rgba(0,0,0,0.48)",
         }}
@@ -260,14 +309,14 @@ export const SubtitleSafeZone: React.FC<{
         <div
           style={{
             fontFamily: FONT_SANS,
-            fontSize: 36,
+            fontSize: 46,
             fontWeight: 800,
-            lineHeight: 1.38,
+            lineHeight: 1.32,
             letterSpacing: 0.2,
             display: "flex",
             flexWrap: "wrap",
             justifyContent: "center",
-            gap: "6px 12px",
+            gap: "8px 14px",
           }}
         >
           {visibleWords.map((item, i) => {
