@@ -26,6 +26,7 @@ youtube-videos/output/*.wav
 youtube-videos/output/*.mp3
 youtube-videos/output/*.png
 public/assets/audio/seg_*
+reference short's/
 
 # Logs & Environment
 *.log
