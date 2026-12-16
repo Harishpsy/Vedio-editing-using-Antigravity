@@ -18,9 +18,13 @@ output/*.mp4
 output/*.wav
 output/*.mp3
 output/*.png
+output/watch_report/
+output/video_memory/
+output/visual_checks/
 youtube-videos/output/*.mp4
 youtube-videos/output/*.wav
 youtube-videos/output/*.mp3
+youtube-videos/output/*.png
 public/assets/audio/seg_*
 
 # Logs & Environment
