@@ -373,94 +373,67 @@ export const IndiaFlyoverMap: React.FC<IndiaFlyoverMapProps> = ({
         );
       })}
 
-      {/* Overview / Outro Header Signboard + Indian Flag (matching reference video 00:00 & 00:42) */}
+      {/* Overview / Outro Header Signboard (centered, no flag) */}
       {(mode === "overview" || mode === "outro") && (
-        <>
-          {/* Wooden signboard with two support posts */}
+        <div
+          style={{
+            position: "absolute",
+            top: 215,
+            left: 110,
+            right: 110,
+            padding: "18px 28px",
+            borderRadius: 16,
+            background: "linear-gradient(180deg, rgba(84, 52, 28, 0.96), rgba(46, 28, 16, 0.98))",
+            border: "2.5px solid rgba(251, 191, 36, 0.72)",
+            boxShadow: "0 18px 44px rgba(0,0,0,0.72)",
+            textAlign: "center",
+          }}
+        >
+          {/* Left & Right wooden support posts */}
           <div
             style={{
               position: "absolute",
-              top: 215,
-              left: 110,
-              right: 145,
-              padding: "18px 28px",
-              borderRadius: 16,
-              background: "linear-gradient(180deg, rgba(84, 52, 28, 0.96), rgba(46, 28, 16, 0.98))",
-              border: "2.5px solid rgba(251, 191, 36, 0.72)",
-              boxShadow: "0 18px 44px rgba(0,0,0,0.72)",
-              textAlign: "center",
+              bottom: -58,
+              left: "24%",
+              width: 12,
+              height: 58,
+              background: "linear-gradient(90deg, #4A2B16, #6B4022, #3A2010)",
+              zIndex: -1,
             }}
-          >
-            {/* Left & Right wooden support posts */}
-            <div
-              style={{
-                position: "absolute",
-                bottom: -58,
-                left: "24%",
-                width: 12,
-                height: 58,
-                background: "linear-gradient(90deg, #4A2B16, #6B4022, #3A2010)",
-                zIndex: -1,
-              }}
-            />
-            <div
-              style={{
-                position: "absolute",
-                bottom: -58,
-                right: "24%",
-                width: 12,
-                height: 58,
-                background: "linear-gradient(90deg, #4A2B16, #6B4022, #3A2010)",
-                zIndex: -1,
-              }}
-            />
-            <div
-              style={{
-                fontSize: 40,
-                fontWeight: 900,
-                color: "#FFFFFF",
-                letterSpacing: 1.5,
-                lineHeight: 1.1,
-              }}
-            >
-              {overviewTitle}
-            </div>
-            <div
-              style={{
-                marginTop: 7,
-                fontSize: 22,
-                fontWeight: 700,
-                color: "#FCD34D",
-              }}
-            >
-              {overviewSubtitle}
-            </div>
-          </div>
-
-          {/* Indian Tricolor Flag on silver pole (top-right next to signboard) */}
-          <svg
-            width={118}
-            height={180}
-            viewBox="0 0 118 180"
+          />
+          <div
             style={{
               position: "absolute",
-              top: 215,
-              right: 18,
-              filter: "drop-shadow(0 8px 16px rgba(0,0,0,0.65))",
+              bottom: -58,
+              right: "24%",
+              width: 12,
+              height: 58,
+              background: "linear-gradient(90deg, #4A2B16, #6B4022, #3A2010)",
+              zIndex: -1,
+            }}
+          />
+          <div
+            style={{
+              fontSize: 40,
+              fontWeight: 900,
+              color: "#FFFFFF",
+              letterSpacing: 1.5,
+              lineHeight: 1.1,
             }}
           >
-            {/* Silver flagpole */}
-            <rect x={8} y={6} width={5} height={170} rx={2.5} fill="#CBD5E1" />
-            <circle cx={10.5} cy={6} r={5} fill="#FCD34D" />
-            {/* Flag Tricolor */}
-            <rect x={13} y={10} width={96} height={21} fill="#FF9933" />
-            <rect x={13} y={31} width={96} height={21} fill="#FFFFFF" />
-            <rect x={13} y={52} width={96} height={21} fill="#138808" />
-            {/* Ashoka Chakra */}
-            <circle cx={61} cy={41.5} r={8} fill="none" stroke="#000080" strokeWidth={1.6} />
-            <circle cx={61} cy={41.5} r={1.8} fill="#000080" />
-          </svg>
-        </>
+            {overviewTitle}
+          </div>
+          <div
+            style={{
+              marginTop: 7,
+              fontSize: 22,
+              fontWeight: 700,
+              color: "#FCD34D",
+            }}
+          >
+            {overviewSubtitle}
+          </div>
+        </div>
       )}
 
       {/* Floating Callout Pin Card directly above glowing State/UT */}

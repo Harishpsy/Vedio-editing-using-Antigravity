@@ -58,7 +58,7 @@ const GEO_TOUR_ORDER = [
   "Mizoram",
 ];
 
-const INTRO_FRAMES = 105; // 3.5s
+const INTRO_FRAMES = 30;  // 1.0s
 const ITEM_FRAMES = 75;   // 2.5s per State/UT
 const OUTRO_FRAMES = 150; // 5.0s
 
@@ -175,8 +175,8 @@ export const CMGovernorsFullVideo: React.FC = () => {
         sceneDuration={sceneDuration}
         overviewTitle="CMs & GOVERNORS"
         overviewSubtitle="All 28 States & 8 Union Territories (2026)"
-        ctaText="All 28 States & 8 UTs Covered!"
-        ctaSub="Save & Follow AffairsCloud"
+        ctaText="Follow Careers Cloud For More Current Affairs"
+        ctaSub="Save & Share"
         pinNames={[]}
         outroPins={outroPins}
       />
