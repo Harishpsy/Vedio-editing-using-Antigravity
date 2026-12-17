@@ -4,6 +4,7 @@ import { BrandLogo } from "./components/BrandLogo";
 import { BroadcastTag } from "./components/CMGovernorsComponents";
 import { FlyoverCardInfo, IndiaFlyoverMap } from "./components/IndiaFlyoverMap";
 import manifestData from "./data/cmGovernorsManifest.json";
+import fullAudioManifest from "./data/cmGovernorsFullAudioManifest.json";
 
 interface RawEntry {
   kind: "state" | "ut";
@@ -58,11 +59,11 @@ const GEO_TOUR_ORDER = [
   "Mizoram",
 ];
 
-const INTRO_FRAMES = 30;  // 1.0s
-const ITEM_FRAMES = 75;   // 2.5s per State/UT
-const OUTRO_FRAMES = 150; // 5.0s
+const INTRO_FRAMES = fullAudioManifest.introFrames;
+const OUTRO_START = fullAudioManifest.outroStartFrame;
+const OUTRO_FRAMES = fullAudioManifest.outroFrames;
 
-export const CMGovernorsFullDuration = INTRO_FRAMES + GEO_TOUR_ORDER.length * ITEM_FRAMES + OUTRO_FRAMES;
+export const CMGovernorsFullDuration = fullAudioManifest.totalFrames;
 
 export const CMGovernorsFullVideo: React.FC = () => {
   const frame = useCurrentFrame();
@@ -104,7 +105,7 @@ export const CMGovernorsFullVideo: React.FC = () => {
     return list;
   }, []);
 
-  const totalItemsEnd = INTRO_FRAMES + orderedEntries.length * ITEM_FRAMES;
+  const totalItemsEnd = OUTRO_START;
 
   let mode: "overview" | "focus" | "outro" = "overview";
   let localFrame = frame;
@@ -122,13 +123,15 @@ export const CMGovernorsFullVideo: React.FC = () => {
     litNames = [];
   } else if (frame < totalItemsEnd) {
     mode = "focus";
-    const idx = Math.min(
-      orderedEntries.length - 1,
-      Math.floor((frame - INTRO_FRAMES) / ITEM_FRAMES)
+    const timingItems = fullAudioManifest.items;
+    let idx = timingItems.findIndex(
+      (t) => frame >= t.startFrame && frame < t.startFrame + t.durationFrames
     );
-    const cur = orderedEntries[idx];
-    localFrame = frame - (INTRO_FRAMES + idx * ITEM_FRAMES);
-    sceneDuration = ITEM_FRAMES;
+    if (idx === -1) idx = timingItems.length - 1;
+    const timing = timingItems[idx];
+    const cur = orderedEntries.find((e) => e.name === timing.name) || orderedEntries[idx];
+    localFrame = Math.max(0, frame - timing.startFrame);
+    sceneDuration = timing.durationFrames;
     activeName = cur.name;
     prevName = idx > 0 ? orderedEntries[idx - 1].name : undefined;
     litNames = orderedEntries.slice(0, idx).map((e) => e.name);

@@ -1,0 +1,225 @@
+{
+  "fps": 30,
+  "introFrames": 30,
+  "outroStartFrame": 6371,
+  "outroFrames": 120,
+  "totalFrames": 6491,
+  "items": [
+    {
+      "index": 1,
+      "name": "Ladakh",
+      "startFrame": 30,
+      "durationFrames": 110
+    },
+    {
+      "index": 2,
+      "name": "Jammu & Kashmir",
+      "startFrame": 140,
+      "durationFrames": 225
+    },
+    {
+      "index": 3,
+      "name": "Himachal Pradesh",
+      "startFrame": 365,
+      "durationFrames": 186
+    },
+    {
+      "index": 4,
+      "name": "Punjab",
+      "startFrame": 551,
+      "durationFrames": 179
+    },
+    {
+      "index": 5,
+      "name": "Chandigarh",
+      "startFrame": 730,
+      "durationFrames": 130
+    },
+    {
+      "index": 6,
+      "name": "Uttarakhand",
+      "startFrame": 860,
+      "durationFrames": 242
+    },
+    {
+      "index": 7,
+      "name": "Haryana",
+      "startFrame": 1102,
+      "durationFrames": 174
+    },
+    {
+      "index": 8,
+      "name": "Delhi",
+      "startFrame": 1276,
+      "durationFrames": 184
+    },
+    {
+      "index": 9,
+      "name": "Uttar Pradesh",
+      "startFrame": 1460,
+      "durationFrames": 189
+    },
+    {
+      "index": 10,
+      "name": "Rajasthan",
+      "startFrame": 1649,
+      "durationFrames": 180
+    },
+    {
+      "index": 11,
+      "name": "Gujarat",
+      "startFrame": 1829,
+      "durationFrames": 175
+    },
+    {
+      "index": 12,
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "startFrame": 2004,
+      "durationFrames": 162
+    },
+    {
+      "index": 13,
+      "name": "Madhya Pradesh",
+      "startFrame": 2166,
+      "durationFrames": 186
+    },
+    {
+      "index": 14,
+      "name": "Chhattisgarh",
+      "startFrame": 2352,
+      "durationFrames": 158
+    },
+    {
+      "index": 15,
+      "name": "Maharashtra",
+      "startFrame": 2510,
+      "durationFrames": 172
+    },
+    {
+      "index": 16,
+      "name": "Goa",
+      "startFrame": 2682,
+      "durationFrames": 174
+    },
+    {
+      "index": 17,
+      "name": "Telangana",
+      "startFrame": 2856,
+      "durationFrames": 174
+    },
+    {
+      "index": 18,
+      "name": "Andhra Pradesh",
+      "startFrame": 3030,
+      "durationFrames": 186
+    },
+    {
+      "index": 19,
+      "name": "Karnataka",
+      "startFrame": 3216,
+      "durationFrames": 163
+    },
+    {
+      "index": 20,
+      "name": "Keralam",
+      "startFrame": 3379,
+      "durationFrames": 184
+    },
+    {
+      "index": 21,
+      "name": "Lakshadweep",
+      "startFrame": 3563,
+      "durationFrames": 119
+    },
+    {
+      "index": 22,
+      "name": "Tamil Nadu",
+      "startFrame": 3682,
+      "durationFrames": 187
+    },
+    {
+      "index": 23,
+      "name": "Puducherry",
+      "startFrame": 3869,
+      "durationFrames": 187
+    },
+    {
+      "index": 24,
+      "name": "Andaman & Nicobar Islands",
+      "startFrame": 4056,
+      "durationFrames": 208
+    },
+    {
+      "index": 25,
+      "name": "Odisha",
+      "startFrame": 4264,
+      "durationFrames": 170
+    },
+    {
+      "index": 26,
+      "name": "Jharkhand",
+      "startFrame": 4434,
+      "durationFrames": 169
+    },
+    {
+      "index": 27,
+      "name": "Bihar",
+      "startFrame": 4603,
+      "durationFrames": 196
+    },
+    {
+      "index": 28,
+      "name": "West Bengal",
+      "startFrame": 4799,
+      "durationFrames": 162
+    },
+    {
+      "index": 29,
+      "name": "Sikkim",
+      "startFrame": 4961,
+      "durationFrames": 163
+    },
+    {
+      "index": 30,
+      "name": "Assam",
+      "startFrame": 5124,
+      "durationFrames": 186
+    },
+    {
+      "index": 31,
+      "name": "Meghalaya",
+      "startFrame": 5310,
+      "durationFrames": 170
+    },
+    {
+      "index": 32,
+      "name": "Arunachal Pradesh",
+      "startFrame": 5480,
+      "durationFrames": 213
+    },
+    {
+      "index": 33,
+      "name": "Nagaland",
+      "startFrame": 5693,
+      "durationFrames": 160
+    },
+    {
+      "index": 34,
+      "name": "Manipur",
+      "startFrame": 5853,
+      "durationFrames": 175
+    },
+    {
+      "index": 35,
+      "name": "Tripura",
+      "startFrame": 6028,
+      "durationFrames": 174
+    },
+    {
+      "index": 36,
+      "name": "Mizoram",
+      "startFrame": 6202,
+      "durationFrames": 169
+    }
+  ]
+}
