@@ -14,13 +14,8 @@ __pycache__/
 *.pyo
 
 # Intermediate & Rendered Media
-output/*.mp4
-output/*.wav
-output/*.mp3
-output/*.png
-output/watch_report/
-output/video_memory/
-output/visual_checks/
+output/
+AFFAIRSCLOUD_CM_GOVERNORS_REELS/01_Final_Videos/
 youtube-videos/output/*.mp4
 youtube-videos/output/*.wav
 youtube-videos/output/*.mp3
@@ -37,3 +32,8 @@ reference short's/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Leader Cutouts & Temp Images
+public/assets/images/cm_governors/leaders/
+scripts/leader_bodies/
+scripts/temp_group/

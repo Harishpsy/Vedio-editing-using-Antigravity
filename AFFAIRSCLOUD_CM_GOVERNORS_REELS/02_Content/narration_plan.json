@@ -1,0 +1,818 @@
+{
+  "series_title": "CMs & Governors of Indian States & Union Territories",
+  "total_reels": 4,
+  "total_states": 28,
+  "total_uts": 8,
+  "reels": [
+    {
+      "part": 1,
+      "id": "Part_01",
+      "title": "India at a Glance + Northern & Central India",
+      "subtitle": "Part 01 of 04 • 7 States",
+      "theme": "northern_central",
+      "scenes": [
+        {
+          "id": "p1_intro",
+          "type": "intro_3d",
+          "title": "Cinematic Intro — Earth to India",
+          "narration": "Chief Ministers and Governors of Indian States and Union Territories. Essential revision for Banking, SSC, and UPSC.",
+          "visual": "3D Earth rotating into India with glowing state boundaries & CareersCloud brand reveal.",
+          "lead_in": 0.35,
+          "tail_pad": 0.45
+        },
+        {
+          "id": "p1_glance",
+          "type": "glance_3d",
+          "title": "India at a Glance",
+          "narration": "India comprises 28 States and 8 Union Territories. In Part 1, we cover Northern and Central India.",
+          "visual": "3D India map with animated counters: 28 States, 8 Union Territories, Northern & Central region highlight.",
+          "lead_in": 0.25,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p1_s_5",
+          "type": "state_card",
+          "title": "Chhattisgarh (Central India)",
+          "data": {
+            "index": 5,
+            "type": "State",
+            "name": "Chhattisgarh",
+            "region": "Central India",
+            "capital": "Raipur",
+            "chief_minister": "Vishnu Deo Sai",
+            "governor": "Ramen Deka",
+            "administrator": null
+          },
+          "narration": "Chhattisgarh. Capital: Raipur. Chief Minister: Vishnu Deo Sai. Governor: Ramen Deka.",
+          "visual": "3D map zoom to Chhattisgarh, capital pin at Raipur, floating glass card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p1_s_8",
+          "type": "state_card",
+          "title": "Haryana (Northern India)",
+          "data": {
+            "index": 8,
+            "type": "State",
+            "name": "Haryana",
+            "region": "Northern India",
+            "capital": "Chandigarh",
+            "chief_minister": "Nayab Singh Saini",
+            "governor": "Ashim Kumar Ghosh",
+            "administrator": null
+          },
+          "narration": "Haryana. Capital: Chandigarh. Chief Minister: Nayab Singh Saini. Governor: Ashim Kumar Ghosh.",
+          "visual": "3D map zoom to Haryana, capital pin at Chandigarh, floating glass card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p1_s_9",
+          "type": "state_card",
+          "title": "Himachal Pradesh (Northern India)",
+          "data": {
+            "index": 9,
+            "type": "State",
+            "name": "Himachal Pradesh",
+            "region": "Northern India",
+            "capital": "Shimla",
+            "chief_minister": "Sukhvinder Singh Sukhu",
+            "governor": "Kavinder Gupta",
+            "administrator": null
+          },
+          "narration": "Himachal Pradesh. Capital: Shimla. Chief Minister: Sukhvinder Singh Sukhu. Governor: Kavinder Gupta.",
+          "visual": "3D map zoom to Himachal Pradesh, capital pin at Shimla, floating glass card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p1_s_13",
+          "type": "state_card",
+          "title": "Madhya Pradesh (Central India)",
+          "data": {
+            "index": 13,
+            "type": "State",
+            "name": "Madhya Pradesh",
+            "region": "Central India",
+            "capital": "Bhopal",
+            "chief_minister": "Mohan Yadav",
+            "governor": "Mangubhai chhaganbhai Patel",
+            "administrator": null
+          },
+          "narration": "Madhya Pradesh. Capital: Bhopal. Chief Minister: Mohan Yadav. Governor: Mangubhai chhaganbhai Patel.",
+          "visual": "3D map zoom to Madhya Pradesh, capital pin at Bhopal, floating glass card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p1_s_20",
+          "type": "state_card",
+          "title": "Punjab (Northern India)",
+          "data": {
+            "index": 20,
+            "type": "State",
+            "name": "Punjab",
+            "region": "Northern India",
+            "capital": "Chandigarh",
+            "chief_minister": "Bhagwant Singh Mann",
+            "governor": "Gulab Chand Kataria",
+            "administrator": null
+          },
+          "narration": "Punjab. Capital: Chandigarh. Chief Minister: Bhagwant Singh Mann. Governor: Gulab Chand Kataria.",
+          "visual": "3D map zoom to Punjab, capital pin at Chandigarh, floating glass card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p1_s_26",
+          "type": "state_card",
+          "title": "Uttar Pradesh (Northern India)",
+          "data": {
+            "index": 26,
+            "type": "State",
+            "name": "Uttar Pradesh",
+            "region": "Northern India",
+            "capital": "Lucknow",
+            "chief_minister": "Yogi Adityanath",
+            "governor": "Anandiben Mafatbhai Patel",
+            "administrator": null
+          },
+          "narration": "Uttar Pradesh. Capital: Lucknow. Chief Minister: Yogi Adityanath. Governor: Anandiben Mafatbhai Patel.",
+          "visual": "3D map zoom to Uttar Pradesh, capital pin at Lucknow, floating glass card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p1_s_27",
+          "type": "state_card",
+          "title": "Uttarakhand (Northern India)",
+          "data": {
+            "index": 27,
+            "type": "State",
+            "name": "Uttarakhand",
+            "region": "Northern India",
+            "capital": "Bhararisain/Gairsain(summer), Dehradun(Winter)",
+            "chief_minister": "Pushkar Singh dhami",
+            "governor": "Dal Singh Bisen",
+            "administrator": null
+          },
+          "narration": "Uttarakhand. Capital: Bhararisain/Gairsain(summer), Dehradun(Winter). Chief Minister: Pushkar Singh dhami. Governor: Dal Singh Bisen.",
+          "visual": "3D map zoom to Uttarakhand, capital pin at Bhararisain/Gairsain(summer), Dehradun(Winter), floating glass card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p1_outro",
+          "type": "part_outro",
+          "title": "Continue to Part 02",
+          "narration": "Next in Part 2: Western and Southern India. Follow AffairsCloud for daily current affairs.",
+          "visual": "3D India map panning south-west + Part 02 preview badge + CareersCloud logo.",
+          "lead_in": 0.25,
+          "tail_pad": 0.9
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "id": "Part_02",
+      "title": "Western & Southern India",
+      "subtitle": "Part 02 of 04 • 9 States",
+      "theme": "western_southern",
+      "scenes": [
+        {
+          "id": "p2_intro",
+          "type": "part_intro",
+          "title": "Part 02 Opening — Western & Southern India",
+          "narration": "Part 2: Chief Ministers and Governors of Western and Southern India.",
+          "visual": "3D India map highlighting Western & Southern states with Part 02 badge.",
+          "lead_in": 0.3,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p2_s_1",
+          "type": "state_card",
+          "title": "Andhra Pradesh (Southern India)",
+          "data": {
+            "index": 1,
+            "type": "State",
+            "name": "Andhra Pradesh",
+            "region": "Southern India",
+            "capital": "Amaravati",
+            "chief_minister": "N. Chandrababu Naidu",
+            "governor": "S. Abdul Nazeer",
+            "administrator": null
+          },
+          "narration": "Andhra Pradesh. Capital: Amaravati. Chief Minister: N. Chandrababu Naidu. Governor: S. Abdul Nazeer.",
+          "visual": "3D map zoom to Andhra Pradesh, capital pin at Amaravati, kinetic editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p2_s_6",
+          "type": "state_card",
+          "title": "Goa (Western India)",
+          "data": {
+            "index": 6,
+            "type": "State",
+            "name": "Goa",
+            "region": "Western India",
+            "capital": "Panaji",
+            "chief_minister": "Pramod sawant",
+            "governor": "Pusapati Ashok Gajapathi Raju",
+            "administrator": null
+          },
+          "narration": "Goa. Capital: Panaji. Chief Minister: Pramod sawant. Governor: Pusapati Ashok Gajapathi Raju.",
+          "visual": "3D map zoom to Goa, capital pin at Panaji, kinetic editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p2_s_7",
+          "type": "state_card",
+          "title": "Gujarat (Western India)",
+          "data": {
+            "index": 7,
+            "type": "State",
+            "name": "Gujarat",
+            "region": "Western India",
+            "capital": "Gandhinagar",
+            "chief_minister": "Bhupendrabhai Patel",
+            "governor": "Acharya Devvrat",
+            "administrator": null
+          },
+          "narration": "Gujarat. Capital: Gandhinagar. Chief Minister: Bhupendrabhai Patel. Governor: Acharya Devvrat.",
+          "visual": "3D map zoom to Gujarat, capital pin at Gandhinagar, kinetic editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p2_s_11",
+          "type": "state_card",
+          "title": "Karnataka (Southern India)",
+          "data": {
+            "index": 11,
+            "type": "State",
+            "name": "Karnataka",
+            "region": "Southern India",
+            "capital": "Bengaluru",
+            "chief_minister": "D. K. Shivakumar",
+            "governor": "Sudha Yadav",
+            "administrator": null
+          },
+          "narration": "Karnataka. Capital: Bengaluru. Chief Minister: D. K. Shivakumar. Governor: Sudha Yadav.",
+          "visual": "3D map zoom to Karnataka, capital pin at Bengaluru, kinetic editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p2_s_12",
+          "type": "state_card",
+          "title": "Keralam (Southern India)",
+          "data": {
+            "index": 12,
+            "type": "State",
+            "name": "Keralam",
+            "region": "Southern India",
+            "capital": "Thiruvananthapuram",
+            "chief_minister": "V. D. Satheesan",
+            "governor": "Om Prakash Mathur",
+            "administrator": null
+          },
+          "narration": "Keralam. Capital: Thiruvananthapuram. Chief Minister: V. D. Satheesan. Governor: Om Prakash Mathur.",
+          "visual": "3D map zoom to Keralam, capital pin at Thiruvananthapuram, kinetic editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p2_s_14",
+          "type": "state_card",
+          "title": "Maharashtra (Western India)",
+          "data": {
+            "index": 14,
+            "type": "State",
+            "name": "Maharashtra",
+            "region": "Western India",
+            "capital": "Mumbai",
+            "chief_minister": "Devendra Fadnavis",
+            "governor": "Jishnu Dev Varma",
+            "administrator": null
+          },
+          "narration": "Maharashtra. Capital: Mumbai. Chief Minister: Devendra Fadnavis. Governor: Jishnu Dev Varma.",
+          "visual": "3D map zoom to Maharashtra, capital pin at Mumbai, kinetic editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p2_s_21",
+          "type": "state_card",
+          "title": "Rajasthan (Western India)",
+          "data": {
+            "index": 21,
+            "type": "State",
+            "name": "Rajasthan",
+            "region": "Western India",
+            "capital": "Jaipur",
+            "chief_minister": "Bhajan Lal Sharma",
+            "governor": "Haribhau Kisanrao Bagde",
+            "administrator": null
+          },
+          "narration": "Rajasthan. Capital: Jaipur. Chief Minister: Bhajan Lal Sharma. Governor: Haribhau Kisanrao Bagde.",
+          "visual": "3D map zoom to Rajasthan, capital pin at Jaipur, kinetic editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p2_s_23",
+          "type": "state_card",
+          "title": "Tamil Nadu (Southern India)",
+          "data": {
+            "index": 23,
+            "type": "State",
+            "name": "Tamil Nadu",
+            "region": "Southern India",
+            "capital": "Chennai",
+            "chief_minister": "C. Joseph Vijay",
+            "governor": "Rajendra Vishwanath Arlekar",
+            "administrator": null
+          },
+          "narration": "Tamil Nadu. Capital: Chennai. Chief Minister: C. Joseph Vijay. Governor: Rajendra Vishwanath Arlekar.",
+          "visual": "3D map zoom to Tamil Nadu, capital pin at Chennai, kinetic editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p2_s_24",
+          "type": "state_card",
+          "title": "Telangana (Southern India)",
+          "data": {
+            "index": 24,
+            "type": "State",
+            "name": "Telangana",
+            "region": "Southern India",
+            "capital": "Hyderabad",
+            "chief_minister": "A Revanth Reddy",
+            "governor": "Shiv Pratap Shukla",
+            "administrator": null
+          },
+          "narration": "Telangana. Capital: Hyderabad. Chief Minister: A Revanth Reddy. Governor: Shiv Pratap Shukla.",
+          "visual": "3D map zoom to Telangana, capital pin at Hyderabad, kinetic editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p2_outro",
+          "type": "part_outro",
+          "title": "Continue to Part 03",
+          "narration": "Next in Part 3: Eastern and North-Eastern India. Follow AffairsCloud to continue.",
+          "visual": "3D India map panning east + Part 03 preview badge + CareersCloud logo.",
+          "lead_in": 0.25,
+          "tail_pad": 0.9
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "id": "Part_03",
+      "title": "Eastern & North-Eastern India",
+      "subtitle": "Part 03 of 04 • 12 States",
+      "theme": "eastern_northeast",
+      "scenes": [
+        {
+          "id": "p3_intro",
+          "type": "part_intro",
+          "title": "Part 03 Opening — Eastern & North-Eastern India",
+          "narration": "Part 3: Chief Ministers and Governors of Eastern and North-Eastern India.",
+          "visual": "3D India map highlighting Eastern & Seven-Sisters + Sikkim region with Part 03 badge.",
+          "lead_in": 0.3,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_s_2",
+          "type": "state_card",
+          "title": "Arunachal Pradesh (North-Eastern India)",
+          "data": {
+            "index": 2,
+            "type": "State",
+            "name": "Arunachal Pradesh",
+            "region": "North-Eastern India",
+            "capital": "Itanagar",
+            "chief_minister": "Pema Khandu",
+            "governor": "Lt. General Kaiwalya Trivikram Parnaik",
+            "administrator": null
+          },
+          "narration": "Arunachal Pradesh. Capital: Itanagar. Chief Minister: Pema Khandu. Governor: Lieutenant General Kaiwalya Trivikram Parnaik.",
+          "visual": "3D map zoom to Arunachal Pradesh, capital pin at Itanagar, layered editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_s_3",
+          "type": "state_card",
+          "title": "Assam (North-Eastern India)",
+          "data": {
+            "index": 3,
+            "type": "State",
+            "name": "Assam",
+            "region": "North-Eastern India",
+            "capital": "Dispur",
+            "chief_minister": "Himanta Biswa Sarma",
+            "governor": "Shri Lakshman Prasad Acharya",
+            "administrator": null
+          },
+          "narration": "Assam. Capital: Dispur. Chief Minister: Himanta Biswa Sarma. Governor: Shri Lakshman Prasad Acharya.",
+          "visual": "3D map zoom to Assam, capital pin at Dispur, layered editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_s_4",
+          "type": "state_card",
+          "title": "Bihar (Eastern India)",
+          "data": {
+            "index": 4,
+            "type": "State",
+            "name": "Bihar",
+            "region": "Eastern India",
+            "capital": "Patna",
+            "chief_minister": "Samrat Choudhary",
+            "governor": "Lt. General (Retired) Syed Ata Hasnain",
+            "administrator": null
+          },
+          "narration": "Bihar. Capital: Patna. Chief Minister: Samrat Choudhary. Governor: Lieutenant General Retired Syed Ata Hasnain.",
+          "visual": "3D map zoom to Bihar, capital pin at Patna, layered editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_s_10",
+          "type": "state_card",
+          "title": "Jharkhand (Eastern India)",
+          "data": {
+            "index": 10,
+            "type": "State",
+            "name": "Jharkhand",
+            "region": "Eastern India",
+            "capital": "Ranchi",
+            "chief_minister": "Hemant Soren",
+            "governor": "Santosh Kumar Gangwar",
+            "administrator": null
+          },
+          "narration": "Jharkhand. Capital: Ranchi. Chief Minister: Hemant Soren. Governor: Santosh Kumar Gangwar.",
+          "visual": "3D map zoom to Jharkhand, capital pin at Ranchi, layered editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_s_15",
+          "type": "state_card",
+          "title": "Manipur (North-Eastern India)",
+          "data": {
+            "index": 15,
+            "type": "State",
+            "name": "Manipur",
+            "region": "North-Eastern India",
+            "capital": "Imphal",
+            "chief_minister": "Yumnam Khemchand Singh",
+            "governor": "Ajay Kumar Bhalla",
+            "administrator": null
+          },
+          "narration": "Manipur. Capital: Imphal. Chief Minister: Yumnam Khemchand Singh. Governor: Ajay Kumar Bhalla.",
+          "visual": "3D map zoom to Manipur, capital pin at Imphal, layered editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_s_16",
+          "type": "state_card",
+          "title": "Meghalaya (North-Eastern India)",
+          "data": {
+            "index": 16,
+            "type": "State",
+            "name": "Meghalaya",
+            "region": "North-Eastern India",
+            "capital": "Shillong",
+            "chief_minister": "Conrad K Sangma",
+            "governor": "C H Vijayashankar",
+            "administrator": null
+          },
+          "narration": "Meghalaya. Capital: Shillong. Chief Minister: Conrad K Sangma. Governor: C H Vijayashankar.",
+          "visual": "3D map zoom to Meghalaya, capital pin at Shillong, layered editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_s_17",
+          "type": "state_card",
+          "title": "Mizoram (North-Eastern India)",
+          "data": {
+            "index": 17,
+            "type": "State",
+            "name": "Mizoram",
+            "region": "North-Eastern India",
+            "capital": "Aizawl",
+            "chief_minister": "PU Lalduhoma",
+            "governor": "(Dr.) Vijay Kumar Singh",
+            "administrator": null
+          },
+          "narration": "Mizoram. Capital: Aizawl. Chief Minister: PU Lalduhoma. Governor: Doctor Vijay Kumar Singh.",
+          "visual": "3D map zoom to Mizoram, capital pin at Aizawl, layered editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_s_18",
+          "type": "state_card",
+          "title": "Nagaland (North-Eastern India)",
+          "data": {
+            "index": 18,
+            "type": "State",
+            "name": "Nagaland",
+            "region": "North-Eastern India",
+            "capital": "Kohima",
+            "chief_minister": "Neiphiu Rio",
+            "governor": "Nand Kishore Yadav",
+            "administrator": null
+          },
+          "narration": "Nagaland. Capital: Kohima. Chief Minister: Neiphiu Rio. Governor: Nand Kishore Yadav.",
+          "visual": "3D map zoom to Nagaland, capital pin at Kohima, layered editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_s_19",
+          "type": "state_card",
+          "title": "Odisha (Eastern India)",
+          "data": {
+            "index": 19,
+            "type": "State",
+            "name": "Odisha",
+            "region": "Eastern India",
+            "capital": "Bhubaneswar",
+            "chief_minister": "Mohan Charan Majhi",
+            "governor": "Braj Mohan Ram",
+            "administrator": null
+          },
+          "narration": "Odisha. Capital: Bhubaneswar. Chief Minister: Mohan Charan Majhi. Governor: Braj Mohan Ram.",
+          "visual": "3D map zoom to Odisha, capital pin at Bhubaneswar, layered editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_s_22",
+          "type": "state_card",
+          "title": "Sikkim (North-Eastern India)",
+          "data": {
+            "index": 22,
+            "type": "State",
+            "name": "Sikkim",
+            "region": "North-Eastern India",
+            "capital": "Gangtok",
+            "chief_minister": "Prem Singh Tamang",
+            "governor": "Dushyant Gautam",
+            "administrator": null
+          },
+          "narration": "Sikkim. Capital: Gangtok. Chief Minister: Prem Singh Tamang. Governor: Dushyant Gautam.",
+          "visual": "3D map zoom to Sikkim, capital pin at Gangtok, layered editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_s_25",
+          "type": "state_card",
+          "title": "Tripura (North-Eastern India)",
+          "data": {
+            "index": 25,
+            "type": "State",
+            "name": "Tripura",
+            "region": "North-Eastern India",
+            "capital": "Agartala",
+            "chief_minister": "Dr. Manik Saha",
+            "governor": "Indra Sena Reddy Nallu",
+            "administrator": null
+          },
+          "narration": "Tripura. Capital: Agartala. Chief Minister: Doctor Manik Saha. Governor: Indra Sena Reddy Nallu.",
+          "visual": "3D map zoom to Tripura, capital pin at Agartala, layered editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_s_28",
+          "type": "state_card",
+          "title": "West Bengal (Eastern India)",
+          "data": {
+            "index": 28,
+            "type": "State",
+            "name": "West Bengal",
+            "region": "Eastern India",
+            "capital": "Kolkata",
+            "chief_minister": "Suvendu Adhikari",
+            "governor": "R. N. Ravi",
+            "administrator": null
+          },
+          "narration": "West Bengal. Capital: Kolkata. Chief Minister: Suvendu Adhikari. Governor: R. N. Ravi.",
+          "visual": "3D map zoom to West Bengal, capital pin at Kolkata, layered editorial card.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p3_outro",
+          "type": "part_outro",
+          "title": "Continue to Part 04",
+          "narration": "Next in Part 4: All 8 Union Territories and Quick Revision. Follow AffairsCloud.",
+          "visual": "3D India map zoom out + Part 04 preview badge + CareersCloud logo.",
+          "lead_in": 0.25,
+          "tail_pad": 0.9
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "id": "Part_04",
+      "title": "Union Territories & Quick Revision",
+      "subtitle": "Part 04 of 04 • 8 UTs + Quiz",
+      "theme": "union_territories",
+      "scenes": [
+        {
+          "id": "p4_intro",
+          "type": "part_intro",
+          "title": "Part 04 Opening — 8 Union Territories",
+          "narration": "Part 4: All 8 Union Territories of India, their capitals, Chief Ministers, Governors, and Administrators.",
+          "visual": "3D India map illuminating all 8 Union Territories with cyan location beacons.",
+          "lead_in": 0.3,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p4_ut_1",
+          "type": "ut_card",
+          "title": "Delhi (Union Territory)",
+          "data": {
+            "index": 1,
+            "type": "Union Territory",
+            "name": "Delhi",
+            "region": "Union Territories",
+            "capital": "New Delhi",
+            "chief_minister": "Rekha Gupta",
+            "governor_or_lg": "Taranjit Singh Sandhu",
+            "administrator": null
+          },
+          "narration": "Delhi. Capital: New Delhi. Chief Minister: Rekha Gupta. Lieutenant Governor: Taranjit Singh Sandhu.",
+          "visual": "3D map focus on Delhi, capital pin at New Delhi, UT administrative badge.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p4_ut_2",
+          "type": "ut_card",
+          "title": "Jammu & Kashmir (Union Territory)",
+          "data": {
+            "index": 2,
+            "type": "Union Territory",
+            "name": "Jammu & Kashmir",
+            "region": "Union Territories",
+            "capital": "Jammu(winter), Srinagar(summer)",
+            "chief_minister": "Omar Abdullah",
+            "governor_or_lg": "Manoj Sinha",
+            "administrator": null
+          },
+          "narration": "Jammu and Kashmir. Capital: Jammu(winter), Srinagar(summer). Chief Minister: Omar Abdullah. Lieutenant Governor: Manoj Sinha.",
+          "visual": "3D map focus on Jammu & Kashmir, capital pin at Jammu(winter), Srinagar(summer), UT administrative badge.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p4_ut_3",
+          "type": "ut_card",
+          "title": "Puducherry (Union Territory)",
+          "data": {
+            "index": 3,
+            "type": "Union Territory",
+            "name": "Puducherry",
+            "region": "Union Territories",
+            "capital": "Puducherry",
+            "chief_minister": "N. Rangasamy",
+            "governor_or_lg": "K. Kailashnathan",
+            "administrator": null
+          },
+          "narration": "Puducherry. Capital: Puducherry. Chief Minister: N. Rangasamy. Lieutenant Governor: K. Kailashnathan.",
+          "visual": "3D map focus on Puducherry, capital pin at Puducherry, UT administrative badge.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p4_ut_4",
+          "type": "ut_card",
+          "title": "Andaman & Nicobar Islands (Union Territory)",
+          "data": {
+            "index": 4,
+            "type": "Union Territory",
+            "name": "Andaman & Nicobar Islands",
+            "region": "Union Territories",
+            "capital": "Sri Vijaya Puram, Formerly known as Port Blair",
+            "chief_minister": null,
+            "governor_or_lg": null,
+            "administrator": "Dinesh Sharma"
+          },
+          "narration": "Andaman and Nicobar Islands. Capital: Sri Vijaya Puram, formerly known as Port Blair. Administrator: Dinesh Sharma.",
+          "visual": "3D map focus on Andaman & Nicobar Islands, capital pin at Sri Vijaya Puram, Formerly known as Port Blair, UT administrative badge.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p4_ut_5",
+          "type": "ut_card",
+          "title": "Chandigarh (Union Territory)",
+          "data": {
+            "index": 5,
+            "type": "Union Territory",
+            "name": "Chandigarh",
+            "region": "Union Territories",
+            "capital": "Chandigarh",
+            "chief_minister": null,
+            "governor_or_lg": null,
+            "administrator": "Gulab Chand Kataria"
+          },
+          "narration": "Chandigarh. Capital: Chandigarh. Administrator: Gulab Chand Kataria.",
+          "visual": "3D map focus on Chandigarh, capital pin at Chandigarh, UT administrative badge.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p4_ut_6",
+          "type": "ut_card",
+          "title": "Dadra and Nagar Haveli and Daman and Diu (Union Territory)",
+          "data": {
+            "index": 6,
+            "type": "Union Territory",
+            "name": "Dadra and Nagar Haveli and Daman and Diu",
+            "region": "Union Territories",
+            "capital": "Daman",
+            "chief_minister": null,
+            "governor_or_lg": null,
+            "administrator": "Praful Patel"
+          },
+          "narration": "Dadra and Nagar Haveli and Daman and Diu. Capital: Daman. Administrator: Praful Patel.",
+          "visual": "3D map focus on Dadra and Nagar Haveli and Daman and Diu, capital pin at Daman, UT administrative badge.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p4_ut_7",
+          "type": "ut_card",
+          "title": "Lakshadweep (Union Territory)",
+          "data": {
+            "index": 7,
+            "type": "Union Territory",
+            "name": "Lakshadweep",
+            "region": "Union Territories",
+            "capital": "Kavaratti",
+            "chief_minister": null,
+            "governor_or_lg": null,
+            "administrator": "Praful Patel"
+          },
+          "narration": "Lakshadweep. Capital: Kavaratti. Administrator: Praful Patel.",
+          "visual": "3D map focus on Lakshadweep, capital pin at Kavaratti, UT administrative badge.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p4_ut_8",
+          "type": "ut_card",
+          "title": "Ladakh (Union Territory)",
+          "data": {
+            "index": 8,
+            "type": "Union Territory",
+            "name": "Ladakh",
+            "region": "Union Territories",
+            "capital": "Leh",
+            "chief_minister": null,
+            "governor_or_lg": null,
+            "administrator": "Vinai Kumar Saxena"
+          },
+          "narration": "Ladakh. Capital: Leh. Administrator: Vinai Kumar Saxena.",
+          "visual": "3D map focus on Ladakh, capital pin at Leh, UT administrative badge.",
+          "lead_in": 0.2,
+          "tail_pad": 0.4
+        },
+        {
+          "id": "p4_revision",
+          "type": "revision_quiz",
+          "title": "Quick Revision Check",
+          "narration": "Quick Revision! Capital of Andaman and Nicobar Islands: Sri Vijaya Puram. Chief Minister of Delhi: Rekha Gupta. Governor of Tamil Nadu: Rajendra Vishwanath Arlekar.",
+          "visual": "3 animated exam flashcards with rapid-reveal answers.",
+          "lead_in": 0.25,
+          "tail_pad": 0.55
+        },
+        {
+          "id": "p4_closing",
+          "type": "brand_closing",
+          "title": "AffairsCloud Brand Conclusion",
+          "narration": "AffairsCloud, your daily current affairs learning destination. Follow for more.",
+          "visual": "3D India illuminated across all 28 States & 8 UTs -> CareersCloud logo reveal.",
+          "lead_in": 0.25,
+          "tail_pad": 1.35
+        }
+      ]
+    }
+  ]
+}

@@ -30,10 +30,60 @@ import { ColorEconomiesVideo, ColorEconomiesManifest } from "./ColorEconomiesVid
 import { ColorEconomies3DVideo } from "./ColorEconomies3DVideo";
 import colorEconomiesManifest from "./data/colorEconomiesAudioManifest.json";
 import colorEconomiesImages from "./data/colorEconomiesImages.json";
+import { CMGovernorsVideo } from "./CMGovernorsVideo";
+import { CMGovernorsFullVideo, CMGovernorsFullDuration } from "./CMGovernorsFullVideo";
+import cmGovernorsManifest from "./data/cmGovernorsManifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="CMs-Governors-2026">
+        <Composition
+          id="CMGovernorsFull"
+          component={CMGovernorsFullVideo}
+          durationInFrames={CMGovernorsFullDuration}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="CMGovernorsPart01"
+          component={CMGovernorsVideo}
+          durationInFrames={cmGovernorsManifest.reels.Part_01.durationInFrames}
+          fps={cmGovernorsManifest.fps}
+          width={1080}
+          height={1920}
+          defaultProps={{ partId: "Part_01" as const }}
+        />
+        <Composition
+          id="CMGovernorsPart02"
+          component={CMGovernorsVideo}
+          durationInFrames={cmGovernorsManifest.reels.Part_02.durationInFrames}
+          fps={cmGovernorsManifest.fps}
+          width={1080}
+          height={1920}
+          defaultProps={{ partId: "Part_02" as const }}
+        />
+        <Composition
+          id="CMGovernorsPart03"
+          component={CMGovernorsVideo}
+          durationInFrames={cmGovernorsManifest.reels.Part_03.durationInFrames}
+          fps={cmGovernorsManifest.fps}
+          width={1080}
+          height={1920}
+          defaultProps={{ partId: "Part_03" as const }}
+        />
+        <Composition
+          id="CMGovernorsPart04"
+          component={CMGovernorsVideo}
+          durationInFrames={cmGovernorsManifest.reels.Part_04.durationInFrames}
+          fps={cmGovernorsManifest.fps}
+          width={1080}
+          height={1920}
+          defaultProps={{ partId: "Part_04" as const }}
+        />
+      </Folder>
+
       <Folder name="YouTube-StaticGK">
         <Composition
           id="ColorEconomiesYouTube"

@@ -1,0 +1,377 @@
+{
+  "source_file": "CM & Governors 2026 (1).docx",
+  "title": "CMs & Governors of Indian States & UTs",
+  "intro_lines": [
+    "India has 28 states and 8 union territories, led by their respective regional capitals, Chief Ministers(CMs), and governors or lieutenant governors."
+  ],
+  "counts": {
+    "states": 28,
+    "union_territories": 8,
+    "total": 36
+  },
+  "validation_flags": [],
+  "states": [
+    {
+      "index": 1,
+      "type": "State",
+      "name": "Andhra Pradesh",
+      "region": "Southern India",
+      "capital": "Amaravati",
+      "chief_minister": "N. Chandrababu Naidu",
+      "governor": "S. Abdul Nazeer",
+      "administrator": null
+    },
+    {
+      "index": 2,
+      "type": "State",
+      "name": "Arunachal Pradesh",
+      "region": "North-Eastern India",
+      "capital": "Itanagar",
+      "chief_minister": "Pema Khandu",
+      "governor": "Lt. General Kaiwalya Trivikram Parnaik",
+      "administrator": null
+    },
+    {
+      "index": 3,
+      "type": "State",
+      "name": "Assam",
+      "region": "North-Eastern India",
+      "capital": "Dispur",
+      "chief_minister": "Himanta Biswa Sarma",
+      "governor": "Shri Lakshman Prasad Acharya",
+      "administrator": null
+    },
+    {
+      "index": 4,
+      "type": "State",
+      "name": "Bihar",
+      "region": "Eastern India",
+      "capital": "Patna",
+      "chief_minister": "Samrat Choudhary",
+      "governor": "Lt. General (Retired) Syed Ata Hasnain",
+      "administrator": null
+    },
+    {
+      "index": 5,
+      "type": "State",
+      "name": "Chhattisgarh",
+      "region": "Central India",
+      "capital": "Raipur",
+      "chief_minister": "Vishnu Deo Sai",
+      "governor": "Ramen Deka",
+      "administrator": null
+    },
+    {
+      "index": 6,
+      "type": "State",
+      "name": "Goa",
+      "region": "Western India",
+      "capital": "Panaji",
+      "chief_minister": "Pramod sawant",
+      "governor": "Pusapati Ashok Gajapathi Raju",
+      "administrator": null
+    },
+    {
+      "index": 7,
+      "type": "State",
+      "name": "Gujarat",
+      "region": "Western India",
+      "capital": "Gandhinagar",
+      "chief_minister": "Bhupendrabhai Patel",
+      "governor": "Acharya Devvrat",
+      "administrator": null
+    },
+    {
+      "index": 8,
+      "type": "State",
+      "name": "Haryana",
+      "region": "Northern India",
+      "capital": "Chandigarh",
+      "chief_minister": "Nayab Singh Saini",
+      "governor": "Ashim Kumar Ghosh",
+      "administrator": null
+    },
+    {
+      "index": 9,
+      "type": "State",
+      "name": "Himachal Pradesh",
+      "region": "Northern India",
+      "capital": "Shimla",
+      "chief_minister": "Sukhvinder Singh Sukhu",
+      "governor": "Kavinder Gupta",
+      "administrator": null
+    },
+    {
+      "index": 10,
+      "type": "State",
+      "name": "Jharkhand",
+      "region": "Eastern India",
+      "capital": "Ranchi",
+      "chief_minister": "Hemant Soren",
+      "governor": "Santosh Kumar Gangwar",
+      "administrator": null
+    },
+    {
+      "index": 11,
+      "type": "State",
+      "name": "Karnataka",
+      "region": "Southern India",
+      "capital": "Bengaluru",
+      "chief_minister": "D. K. Shivakumar",
+      "governor": "Sudha Yadav",
+      "administrator": null
+    },
+    {
+      "index": 12,
+      "type": "State",
+      "name": "Keralam",
+      "region": "Southern India",
+      "capital": "Thiruvananthapuram",
+      "chief_minister": "V. D. Satheesan",
+      "governor": "Om Prakash Mathur",
+      "administrator": null
+    },
+    {
+      "index": 13,
+      "type": "State",
+      "name": "Madhya Pradesh",
+      "region": "Central India",
+      "capital": "Bhopal",
+      "chief_minister": "Mohan Yadav",
+      "governor": "Mangubhai chhaganbhai Patel",
+      "administrator": null
+    },
+    {
+      "index": 14,
+      "type": "State",
+      "name": "Maharashtra",
+      "region": "Western India",
+      "capital": "Mumbai",
+      "chief_minister": "Devendra Fadnavis",
+      "governor": "Jishnu Dev Varma",
+      "administrator": null
+    },
+    {
+      "index": 15,
+      "type": "State",
+      "name": "Manipur",
+      "region": "North-Eastern India",
+      "capital": "Imphal",
+      "chief_minister": "Yumnam Khemchand Singh",
+      "governor": "Ajay Kumar Bhalla",
+      "administrator": null
+    },
+    {
+      "index": 16,
+      "type": "State",
+      "name": "Meghalaya",
+      "region": "North-Eastern India",
+      "capital": "Shillong",
+      "chief_minister": "Conrad K Sangma",
+      "governor": "C H Vijayashankar",
+      "administrator": null
+    },
+    {
+      "index": 17,
+      "type": "State",
+      "name": "Mizoram",
+      "region": "North-Eastern India",
+      "capital": "Aizawl",
+      "chief_minister": "PU Lalduhoma",
+      "governor": "(Dr.) Vijay Kumar Singh",
+      "administrator": null
+    },
+    {
+      "index": 18,
+      "type": "State",
+      "name": "Nagaland",
+      "region": "North-Eastern India",
+      "capital": "Kohima",
+      "chief_minister": "Neiphiu Rio",
+      "governor": "Nand Kishore Yadav",
+      "administrator": null
+    },
+    {
+      "index": 19,
+      "type": "State",
+      "name": "Odisha",
+      "region": "Eastern India",
+      "capital": "Bhubaneswar",
+      "chief_minister": "Mohan Charan Majhi",
+      "governor": "Braj Mohan Ram",
+      "administrator": null
+    },
+    {
+      "index": 20,
+      "type": "State",
+      "name": "Punjab",
+      "region": "Northern India",
+      "capital": "Chandigarh",
+      "chief_minister": "Bhagwant Singh Mann",
+      "governor": "Gulab Chand Kataria",
+      "administrator": null
+    },
+    {
+      "index": 21,
+      "type": "State",
+      "name": "Rajasthan",
+      "region": "Western India",
+      "capital": "Jaipur",
+      "chief_minister": "Bhajan Lal Sharma",
+      "governor": "Haribhau Kisanrao Bagde",
+      "administrator": null
+    },
+    {
+      "index": 22,
+      "type": "State",
+      "name": "Sikkim",
+      "region": "North-Eastern India",
+      "capital": "Gangtok",
+      "chief_minister": "Prem Singh Tamang",
+      "governor": "Dushyant Gautam",
+      "administrator": null
+    },
+    {
+      "index": 23,
+      "type": "State",
+      "name": "Tamil Nadu",
+      "region": "Southern India",
+      "capital": "Chennai",
+      "chief_minister": "C. Joseph Vijay",
+      "governor": "Rajendra Vishwanath Arlekar",
+      "administrator": null
+    },
+    {
+      "index": 24,
+      "type": "State",
+      "name": "Telangana",
+      "region": "Southern India",
+      "capital": "Hyderabad",
+      "chief_minister": "A Revanth Reddy",
+      "governor": "Shiv Pratap Shukla",
+      "administrator": null
+    },
+    {
+      "index": 25,
+      "type": "State",
+      "name": "Tripura",
+      "region": "North-Eastern India",
+      "capital": "Agartala",
+      "chief_minister": "Dr. Manik Saha",
+      "governor": "Indra Sena Reddy Nallu",
+      "administrator": null
+    },
+    {
+      "index": 26,
+      "type": "State",
+      "name": "Uttar Pradesh",
+      "region": "Northern India",
+      "capital": "Lucknow",
+      "chief_minister": "Yogi Adityanath",
+      "governor": "Anandiben Mafatbhai Patel",
+      "administrator": null
+    },
+    {
+      "index": 27,
+      "type": "State",
+      "name": "Uttarakhand",
+      "region": "Northern India",
+      "capital": "Bhararisain/Gairsain(summer), Dehradun(Winter)",
+      "chief_minister": "Pushkar Singh dhami",
+      "governor": "Dal Singh Bisen",
+      "administrator": null
+    },
+    {
+      "index": 28,
+      "type": "State",
+      "name": "West Bengal",
+      "region": "Eastern India",
+      "capital": "Kolkata",
+      "chief_minister": "Suvendu Adhikari",
+      "governor": "R. N. Ravi",
+      "administrator": null
+    }
+  ],
+  "union_territories": [
+    {
+      "index": 1,
+      "type": "Union Territory",
+      "name": "Delhi",
+      "region": "Union Territories",
+      "capital": "New Delhi",
+      "chief_minister": "Rekha Gupta",
+      "governor_or_lg": "Taranjit Singh Sandhu",
+      "administrator": null
+    },
+    {
+      "index": 2,
+      "type": "Union Territory",
+      "name": "Jammu & Kashmir",
+      "region": "Union Territories",
+      "capital": "Jammu(winter), Srinagar(summer)",
+      "chief_minister": "Omar Abdullah",
+      "governor_or_lg": "Manoj Sinha",
+      "administrator": null
+    },
+    {
+      "index": 3,
+      "type": "Union Territory",
+      "name": "Puducherry",
+      "region": "Union Territories",
+      "capital": "Puducherry",
+      "chief_minister": "N. Rangasamy",
+      "governor_or_lg": "K. Kailashnathan",
+      "administrator": null
+    },
+    {
+      "index": 4,
+      "type": "Union Territory",
+      "name": "Andaman & Nicobar Islands",
+      "region": "Union Territories",
+      "capital": "Sri Vijaya Puram, Formerly known as Port Blair",
+      "chief_minister": null,
+      "governor_or_lg": null,
+      "administrator": "Dinesh Sharma"
+    },
+    {
+      "index": 5,
+      "type": "Union Territory",
+      "name": "Chandigarh",
+      "region": "Union Territories",
+      "capital": "Chandigarh",
+      "chief_minister": null,
+      "governor_or_lg": null,
+      "administrator": "Gulab Chand Kataria"
+    },
+    {
+      "index": 6,
+      "type": "Union Territory",
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "region": "Union Territories",
+      "capital": "Daman",
+      "chief_minister": null,
+      "governor_or_lg": null,
+      "administrator": "Praful Patel"
+    },
+    {
+      "index": 7,
+      "type": "Union Territory",
+      "name": "Lakshadweep",
+      "region": "Union Territories",
+      "capital": "Kavaratti",
+      "chief_minister": null,
+      "governor_or_lg": null,
+      "administrator": "Praful Patel"
+    },
+    {
+      "index": 8,
+      "type": "Union Territory",
+      "name": "Ladakh",
+      "region": "Union Territories",
+      "capital": "Leh",
+      "chief_minister": null,
+      "governor_or_lg": null,
+      "administrator": "Vinai Kumar Saxena"
+    }
+  ]
+}
