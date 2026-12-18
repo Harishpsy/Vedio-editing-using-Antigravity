@@ -27,8 +27,8 @@ REF_10S = VOICE_DIR / VOICE_CFG["ref_file"]
 REF_RAW = VOICE_DIR / VOICE_CFG["raw_file"]
 REF_VOICE = str(REF_10S if REF_10S.exists() else REF_RAW)
 REF_TEXT = VOICE_CFG["ref_text"]
-F5_SPEED = 1.05
-F5_NFE = 10  # Fast, crisp CPU synthesis
+F5_SPEED = 0.88
+F5_NFE = 16  # Higher steps for clearer, crisper pronunciation
 
 FPS = 30
 SR = 44100
@@ -154,23 +154,44 @@ def write_wav_f32(path: Path, samples: np.ndarray):
         w.writeframes(pcm.tobytes())
 
 
+def clean_for_tts(text: str) -> str:
+    """Expand abbreviations and symbols so F5-TTS pronounces every name clearly."""
+    t = text
+    t = t.replace("Lt. General (Retired)", "Lieutenant General Retired")
+    t = t.replace("Lt. General", "Lieutenant General")
+    t = t.replace("(Dr.)", "Doctor")
+    t = t.replace("Dr.", "Doctor")
+    t = t.replace("Prof.", "Professor")
+    t = t.replace("PU Lalduhoma", "Pu Lalduhoma")
+    t = t.replace("Jammu(winter), Srinagar(summer)", "Jammu in winter, and Srinagar in summer")
+    t = t.replace("Bhararisain/Gairsain(summer), Dehradun(Winter)", "Gairsain in summer, and Dehradun in winter")
+    t = t.replace("Sri Vijaya Puram (Formerly known as Port Blair)", "Sri Vijaya Puram, formerly Port Blair")
+    t = t.replace("Sri Vijaya Puram, Formerly known as Port Blair", "Sri Vijaya Puram, formerly Port Blair")
+    t = t.replace("&", "and")
+    # Clean dots after single-letter initials (e.g., "D. K." -> "D K") for smoother flow
+    import re
+    t = re.sub(r"\b([A-Z])\.\s*", r"\1 ", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    return t
+
+
 def build_narration_text(entry: dict) -> str:
-    name = entry["name"]
-    capital = entry.get("capital") or ""
-    cm = entry.get("chief_minister")
-    gov = entry.get("governor") or entry.get("governor_or_lg")
-    adm = entry.get("administrator")
+    name = clean_for_tts(entry["name"])
+    capital = clean_for_tts(entry.get("capital") or "")
+    cm = clean_for_tts(entry.get("chief_minister") or "")
+    gov = clean_for_tts(entry.get("governor") or entry.get("governor_or_lg") or "")
+    adm = clean_for_tts(entry.get("administrator") or "")
 
     parts = [f"{name}."]
     if capital:
-        parts.append(f"Capital: {capital}.")
+        parts.append(f"Capital, {capital}.")
     if cm:
-        parts.append(f"Chief Minister: {cm}.")
+        parts.append(f"Chief Minister, {cm}.")
     if gov:
         role = "Lieutenant Governor" if entry.get("type") != "State" else "Governor"
-        parts.append(f"{role}: {gov}.")
+        parts.append(f"{role}, {gov}.")
     elif adm:
-        parts.append(f"Administrator: {adm}.")
+        parts.append(f"Administrator, {adm}.")
     return " ".join(parts)
 
 
