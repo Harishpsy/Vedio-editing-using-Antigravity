@@ -34,10 +34,22 @@ import { CMGovernorsVideo } from "./CMGovernorsVideo";
 import { CMGovernorsFullVideo, CMGovernorsFullDuration } from "./CMGovernorsFullVideo";
 import cmGovernorsManifest from "./data/cmGovernorsManifest.json";
 import { GaganyaanVideo, GAGANYAAN_MANIFEST } from "./GaganyaanVideo";
+import { PLFSVideo } from "./PLFSVideo";
+import plfsManifest from "./data/plfsAudioManifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="PLFS-Nov-2026">
+        <Composition
+          id="PLFSNov2026"
+          component={PLFSVideo}
+          durationInFrames={plfsManifest.totalFrames}
+          fps={plfsManifest.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
       <Folder name="ISRO-Gaganyaan-2026">
         <Composition
           id="GaganyaanReel"

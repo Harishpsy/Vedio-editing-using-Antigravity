@@ -1,0 +1,1341 @@
+{
+  "fps": 30,
+  "totalSeconds": 82.641,
+  "totalFrames": 2479,
+  "voiceSpeed": 0.9,
+  "scenes": {
+    "scene1": {
+      "startSec": 0.0,
+      "endSec": 3.2,
+      "durationSec": 3.2,
+      "startFrame": 0,
+      "endFrame": 96,
+      "durationFrames": 96
+    },
+    "scene2": {
+      "startSec": 3.2,
+      "endSec": 10.441,
+      "durationSec": 7.241,
+      "startFrame": 96,
+      "endFrame": 313,
+      "durationFrames": 217
+    },
+    "scene3": {
+      "startSec": 10.441,
+      "endSec": 22.385,
+      "durationSec": 11.943,
+      "startFrame": 313,
+      "endFrame": 672,
+      "durationFrames": 359
+    },
+    "scene4": {
+      "startSec": 22.385,
+      "endSec": 39.984,
+      "durationSec": 17.599,
+      "startFrame": 672,
+      "endFrame": 1200,
+      "durationFrames": 528
+    },
+    "scene5": {
+      "startSec": 39.984,
+      "endSec": 52.396,
+      "durationSec": 12.413,
+      "startFrame": 1200,
+      "endFrame": 1572,
+      "durationFrames": 372
+    },
+    "scene6": {
+      "startSec": 52.396,
+      "endSec": 62.943,
+      "durationSec": 10.546,
+      "startFrame": 1572,
+      "endFrame": 1888,
+      "durationFrames": 316
+    },
+    "scene7": {
+      "startSec": 62.943,
+      "endSec": 77.869,
+      "durationSec": 14.926,
+      "startFrame": 1888,
+      "endFrame": 2336,
+      "durationFrames": 448
+    },
+    "scene8": {
+      "startSec": 77.869,
+      "endSec": 82.641,
+      "durationSec": 4.772,
+      "startFrame": 2336,
+      "endFrame": 2479,
+      "durationFrames": 143
+    }
+  },
+  "subtitleChunks": [
+    {
+      "sceneId": "scene2",
+      "startSec": 3.55,
+      "endSec": 7.864,
+      "startFrame": 107,
+      "endFrame": 236,
+      "words": [
+        {
+          "word": "India's",
+          "tag": "normal",
+          "startSec": 3.55,
+          "endSec": 4.192,
+          "startFrame": 107,
+          "endFrame": 126
+        },
+        {
+          "word": "unemployment",
+          "tag": "normal",
+          "startSec": 4.192,
+          "endSec": 5.294,
+          "startFrame": 126,
+          "endFrame": 159
+        },
+        {
+          "word": "rate",
+          "tag": "normal",
+          "startSec": 5.294,
+          "endSec": 5.661,
+          "startFrame": 159,
+          "endFrame": 170
+        },
+        {
+          "word": "has",
+          "tag": "normal",
+          "startSec": 5.661,
+          "endSec": 5.936,
+          "startFrame": 170,
+          "endFrame": 178
+        },
+        {
+          "word": "fallen",
+          "tag": "normal",
+          "startSec": 5.936,
+          "endSec": 6.487,
+          "startFrame": 178,
+          "endFrame": 195
+        },
+        {
+          "word": "to",
+          "tag": "normal",
+          "startSec": 6.487,
+          "endSec": 6.671,
+          "startFrame": 195,
+          "endFrame": 200
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 6.671,
+          "endSec": 6.854,
+          "startFrame": 200,
+          "endFrame": 206
+        },
+        {
+          "word": "12-month",
+          "tag": "normal",
+          "startSec": 6.854,
+          "endSec": 7.588,
+          "startFrame": 206,
+          "endFrame": 228
+        },
+        {
+          "word": "low",
+          "tag": "normal",
+          "startSec": 7.588,
+          "endSec": 7.864,
+          "startFrame": 228,
+          "endFrame": 236
+        }
+      ]
+    },
+    {
+      "sceneId": "scene2",
+      "startSec": 7.864,
+      "endSec": 9.791,
+      "startFrame": 236,
+      "endFrame": 294,
+      "words": [
+        {
+          "word": "of",
+          "tag": "normal",
+          "startSec": 7.864,
+          "endSec": 8.047,
+          "startFrame": 236,
+          "endFrame": 241
+        },
+        {
+          "word": "4.7%",
+          "tag": "cyan",
+          "startSec": 8.047,
+          "endSec": 8.415,
+          "startFrame": 241,
+          "endFrame": 252
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 8.415,
+          "endSec": 8.598,
+          "startFrame": 252,
+          "endFrame": 258
+        },
+        {
+          "word": "November",
+          "tag": "cyan",
+          "startSec": 8.598,
+          "endSec": 9.332,
+          "startFrame": 258,
+          "endFrame": 280
+        },
+        {
+          "word": "2026.",
+          "tag": "normal",
+          "startSec": 9.332,
+          "endSec": 9.791,
+          "startFrame": 280,
+          "endFrame": 294
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 10.791,
+      "endSec": 14.669,
+      "startFrame": 324,
+      "endFrame": 440,
+      "words": [
+        {
+          "word": "The",
+          "tag": "normal",
+          "startSec": 10.791,
+          "endSec": 11.05,
+          "startFrame": 324,
+          "endFrame": 331
+        },
+        {
+          "word": "NSO's",
+          "tag": "gold",
+          "startSec": 11.05,
+          "endSec": 11.481,
+          "startFrame": 331,
+          "endFrame": 344
+        },
+        {
+          "word": "November",
+          "tag": "cyan",
+          "startSec": 11.481,
+          "endSec": 12.17,
+          "startFrame": 344,
+          "endFrame": 365
+        },
+        {
+          "word": "bulletin",
+          "tag": "normal",
+          "startSec": 12.17,
+          "endSec": 12.859,
+          "startFrame": 365,
+          "endFrame": 386
+        },
+        {
+          "word": "covers",
+          "tag": "normal",
+          "startSec": 12.859,
+          "endSec": 13.376,
+          "startFrame": 386,
+          "endFrame": 401
+        },
+        {
+          "word": "people",
+          "tag": "normal",
+          "startSec": 13.376,
+          "endSec": 13.893,
+          "startFrame": 401,
+          "endFrame": 417
+        },
+        {
+          "word": "aged",
+          "tag": "normal",
+          "startSec": 13.893,
+          "endSec": 14.238,
+          "startFrame": 417,
+          "endFrame": 427
+        },
+        {
+          "word": "15",
+          "tag": "cyan",
+          "startSec": 14.238,
+          "endSec": 14.41,
+          "startFrame": 427,
+          "endFrame": 432
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 14.41,
+          "endSec": 14.669,
+          "startFrame": 432,
+          "endFrame": 440
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 14.669,
+      "endSec": 19.063,
+      "startFrame": 440,
+      "endFrame": 572,
+      "words": [
+        {
+          "word": "above,",
+          "tag": "normal",
+          "startSec": 14.669,
+          "endSec": 15.186,
+          "startFrame": 440,
+          "endFrame": 456
+        },
+        {
+          "word": "using",
+          "tag": "normal",
+          "startSec": 15.186,
+          "endSec": 15.617,
+          "startFrame": 456,
+          "endFrame": 469
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 15.617,
+          "endSec": 15.875,
+          "startFrame": 469,
+          "endFrame": 476
+        },
+        {
+          "word": "Current",
+          "tag": "gold",
+          "startSec": 15.875,
+          "endSec": 16.478,
+          "startFrame": 476,
+          "endFrame": 494
+        },
+        {
+          "word": "Weekly",
+          "tag": "gold",
+          "startSec": 16.478,
+          "endSec": 16.995,
+          "startFrame": 494,
+          "endFrame": 510
+        },
+        {
+          "word": "Status",
+          "tag": "gold",
+          "startSec": 16.995,
+          "endSec": 17.512,
+          "startFrame": 510,
+          "endFrame": 525
+        },
+        {
+          "word": "methodology,",
+          "tag": "normal",
+          "startSec": 17.512,
+          "endSec": 18.546,
+          "startFrame": 525,
+          "endFrame": 556
+        },
+        {
+          "word": "with",
+          "tag": "normal",
+          "startSec": 18.546,
+          "endSec": 18.891,
+          "startFrame": 556,
+          "endFrame": 567
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 18.891,
+          "endSec": 19.063,
+          "startFrame": 567,
+          "endFrame": 572
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 19.063,
+      "endSec": 21.735,
+      "startFrame": 572,
+      "endFrame": 652,
+      "words": [
+        {
+          "word": "sample",
+          "tag": "normal",
+          "startSec": 19.063,
+          "endSec": 19.58,
+          "startFrame": 572,
+          "endFrame": 587
+        },
+        {
+          "word": "of",
+          "tag": "normal",
+          "startSec": 19.58,
+          "endSec": 19.753,
+          "startFrame": 587,
+          "endFrame": 593
+        },
+        {
+          "word": "over",
+          "tag": "normal",
+          "startSec": 19.753,
+          "endSec": 20.098,
+          "startFrame": 593,
+          "endFrame": 603
+        },
+        {
+          "word": "3.7",
+          "tag": "cyan",
+          "startSec": 20.098,
+          "endSec": 20.356,
+          "startFrame": 603,
+          "endFrame": 611
+        },
+        {
+          "word": "lakh",
+          "tag": "cyan",
+          "startSec": 20.356,
+          "endSec": 20.701,
+          "startFrame": 611,
+          "endFrame": 621
+        },
+        {
+          "word": "individuals.",
+          "tag": "normal",
+          "startSec": 20.701,
+          "endSec": 21.735,
+          "startFrame": 621,
+          "endFrame": 652
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 22.735,
+      "endSec": 26.857,
+      "startFrame": 682,
+      "endFrame": 806,
+      "words": [
+        {
+          "word": "The",
+          "tag": "normal",
+          "startSec": 22.735,
+          "endSec": 23.06,
+          "startFrame": 682,
+          "endFrame": 692
+        },
+        {
+          "word": "rate",
+          "tag": "normal",
+          "startSec": 23.06,
+          "endSec": 23.494,
+          "startFrame": 692,
+          "endFrame": 705
+        },
+        {
+          "word": "declined",
+          "tag": "normal",
+          "startSec": 23.494,
+          "endSec": 24.362,
+          "startFrame": 705,
+          "endFrame": 731
+        },
+        {
+          "word": "from",
+          "tag": "normal",
+          "startSec": 24.362,
+          "endSec": 24.796,
+          "startFrame": 731,
+          "endFrame": 744
+        },
+        {
+          "word": "4.9%",
+          "tag": "cyan",
+          "startSec": 24.796,
+          "endSec": 25.23,
+          "startFrame": 744,
+          "endFrame": 757
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 25.23,
+          "endSec": 25.447,
+          "startFrame": 757,
+          "endFrame": 763
+        },
+        {
+          "word": "October",
+          "tag": "cyan",
+          "startSec": 25.447,
+          "endSec": 26.206,
+          "startFrame": 763,
+          "endFrame": 786
+        },
+        {
+          "word": "to",
+          "tag": "normal",
+          "startSec": 26.206,
+          "endSec": 26.423,
+          "startFrame": 786,
+          "endFrame": 793
+        },
+        {
+          "word": "4.7%",
+          "tag": "cyan",
+          "startSec": 26.423,
+          "endSec": 26.857,
+          "startFrame": 793,
+          "endFrame": 806
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 26.857,
+      "endSec": 28.051,
+      "startFrame": 806,
+      "endFrame": 842,
+      "words": [
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 26.857,
+          "endSec": 27.074,
+          "startFrame": 806,
+          "endFrame": 812
+        },
+        {
+          "word": "November.",
+          "tag": "normal",
+          "startSec": 27.074,
+          "endSec": 28.051,
+          "startFrame": 812,
+          "endFrame": 842
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 28.051,
+      "endSec": 33.801,
+      "startFrame": 842,
+      "endFrame": 1014,
+      "words": [
+        {
+          "word": "Male",
+          "tag": "normal",
+          "startSec": 28.051,
+          "endSec": 28.485,
+          "startFrame": 842,
+          "endFrame": 855
+        },
+        {
+          "word": "unemployment",
+          "tag": "normal",
+          "startSec": 28.485,
+          "endSec": 29.787,
+          "startFrame": 855,
+          "endFrame": 894
+        },
+        {
+          "word": "stood",
+          "tag": "normal",
+          "startSec": 29.787,
+          "endSec": 30.329,
+          "startFrame": 894,
+          "endFrame": 910
+        },
+        {
+          "word": "at",
+          "tag": "normal",
+          "startSec": 30.329,
+          "endSec": 30.546,
+          "startFrame": 910,
+          "endFrame": 916
+        },
+        {
+          "word": "4.6%,",
+          "tag": "cyan",
+          "startSec": 30.546,
+          "endSec": 31.089,
+          "startFrame": 916,
+          "endFrame": 933
+        },
+        {
+          "word": "female",
+          "tag": "normal",
+          "startSec": 31.089,
+          "endSec": 31.739,
+          "startFrame": 933,
+          "endFrame": 952
+        },
+        {
+          "word": "unemployment",
+          "tag": "normal",
+          "startSec": 31.739,
+          "endSec": 33.041,
+          "startFrame": 952,
+          "endFrame": 991
+        },
+        {
+          "word": "at",
+          "tag": "normal",
+          "startSec": 33.041,
+          "endSec": 33.258,
+          "startFrame": 991,
+          "endFrame": 998
+        },
+        {
+          "word": "4.7%,",
+          "tag": "cyan",
+          "startSec": 33.258,
+          "endSec": 33.801,
+          "startFrame": 998,
+          "endFrame": 1014
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 33.801,
+      "endSec": 39.334,
+      "startFrame": 1014,
+      "endFrame": 1180,
+      "words": [
+        {
+          "word": "rural",
+          "tag": "normal",
+          "startSec": 33.801,
+          "endSec": 34.343,
+          "startFrame": 1014,
+          "endFrame": 1030
+        },
+        {
+          "word": "unemployment",
+          "tag": "normal",
+          "startSec": 34.343,
+          "endSec": 35.645,
+          "startFrame": 1030,
+          "endFrame": 1069
+        },
+        {
+          "word": "at",
+          "tag": "normal",
+          "startSec": 35.645,
+          "endSec": 35.862,
+          "startFrame": 1069,
+          "endFrame": 1076
+        },
+        {
+          "word": "3.9%,",
+          "tag": "cyan",
+          "startSec": 35.862,
+          "endSec": 36.405,
+          "startFrame": 1076,
+          "endFrame": 1092
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 36.405,
+          "endSec": 36.73,
+          "startFrame": 1092,
+          "endFrame": 1102
+        },
+        {
+          "word": "urban",
+          "tag": "normal",
+          "startSec": 36.73,
+          "endSec": 37.273,
+          "startFrame": 1102,
+          "endFrame": 1118
+        },
+        {
+          "word": "unemployment",
+          "tag": "normal",
+          "startSec": 37.273,
+          "endSec": 38.574,
+          "startFrame": 1118,
+          "endFrame": 1157
+        },
+        {
+          "word": "at",
+          "tag": "normal",
+          "startSec": 38.574,
+          "endSec": 38.791,
+          "startFrame": 1157,
+          "endFrame": 1164
+        },
+        {
+          "word": "6.3%.",
+          "tag": "normal",
+          "startSec": 38.791,
+          "endSec": 39.334,
+          "startFrame": 1164,
+          "endFrame": 1180
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 40.334,
+      "endSec": 46.04,
+      "startFrame": 1210,
+      "endFrame": 1381,
+      "words": [
+        {
+          "word": "Labour",
+          "tag": "gold",
+          "startSec": 40.334,
+          "endSec": 40.886,
+          "startFrame": 1210,
+          "endFrame": 1227
+        },
+        {
+          "word": "force",
+          "tag": "gold",
+          "startSec": 40.886,
+          "endSec": 41.346,
+          "startFrame": 1227,
+          "endFrame": 1240
+        },
+        {
+          "word": "participation",
+          "tag": "gold",
+          "startSec": 41.346,
+          "endSec": 42.543,
+          "startFrame": 1240,
+          "endFrame": 1276
+        },
+        {
+          "word": "reached",
+          "tag": "normal",
+          "startSec": 42.543,
+          "endSec": 43.187,
+          "startFrame": 1276,
+          "endFrame": 1296
+        },
+        {
+          "word": "56.3%,",
+          "tag": "cyan",
+          "startSec": 43.187,
+          "endSec": 43.739,
+          "startFrame": 1296,
+          "endFrame": 1312
+        },
+        {
+          "word": "increasing",
+          "tag": "normal",
+          "startSec": 43.739,
+          "endSec": 44.66,
+          "startFrame": 1312,
+          "endFrame": 1340
+        },
+        {
+          "word": "by",
+          "tag": "normal",
+          "startSec": 44.66,
+          "endSec": 44.844,
+          "startFrame": 1340,
+          "endFrame": 1345
+        },
+        {
+          "word": "0.6",
+          "tag": "cyan",
+          "startSec": 44.844,
+          "endSec": 45.12,
+          "startFrame": 1345,
+          "endFrame": 1354
+        },
+        {
+          "word": "percentage",
+          "tag": "cyan",
+          "startSec": 45.12,
+          "endSec": 46.04,
+          "startFrame": 1354,
+          "endFrame": 1381
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 46.04,
+      "endSec": 47.329,
+      "startFrame": 1381,
+      "endFrame": 1420,
+      "words": [
+        {
+          "word": "points",
+          "tag": "cyan",
+          "startSec": 46.04,
+          "endSec": 46.592,
+          "startFrame": 1381,
+          "endFrame": 1398
+        },
+        {
+          "word": "monthly.",
+          "tag": "normal",
+          "startSec": 46.592,
+          "endSec": 47.329,
+          "startFrame": 1398,
+          "endFrame": 1420
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 47.329,
+      "endSec": 51.746,
+      "startFrame": 1420,
+      "endFrame": 1552,
+      "words": [
+        {
+          "word": "Female",
+          "tag": "normal",
+          "startSec": 47.329,
+          "endSec": 47.881,
+          "startFrame": 1420,
+          "endFrame": 1436
+        },
+        {
+          "word": "participation",
+          "tag": "normal",
+          "startSec": 47.881,
+          "endSec": 49.077,
+          "startFrame": 1436,
+          "endFrame": 1472
+        },
+        {
+          "word": "reached",
+          "tag": "normal",
+          "startSec": 49.077,
+          "endSec": 49.722,
+          "startFrame": 1472,
+          "endFrame": 1492
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 49.722,
+          "endSec": 49.906,
+          "startFrame": 1492,
+          "endFrame": 1497
+        },
+        {
+          "word": "12-month",
+          "tag": "normal",
+          "startSec": 49.906,
+          "endSec": 50.642,
+          "startFrame": 1497,
+          "endFrame": 1519
+        },
+        {
+          "word": "high",
+          "tag": "normal",
+          "startSec": 50.642,
+          "endSec": 51.01,
+          "startFrame": 1519,
+          "endFrame": 1530
+        },
+        {
+          "word": "of",
+          "tag": "normal",
+          "startSec": 51.01,
+          "endSec": 51.194,
+          "startFrame": 1530,
+          "endFrame": 1536
+        },
+        {
+          "word": "36.1%.",
+          "tag": "normal",
+          "startSec": 51.194,
+          "endSec": 51.746,
+          "startFrame": 1536,
+          "endFrame": 1552
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 52.746,
+      "endSec": 57.782,
+      "startFrame": 1582,
+      "endFrame": 1733,
+      "words": [
+        {
+          "word": "The",
+          "tag": "normal",
+          "startSec": 52.746,
+          "endSec": 53.061,
+          "startFrame": 1582,
+          "endFrame": 1592
+        },
+        {
+          "word": "Worker",
+          "tag": "gold",
+          "startSec": 53.061,
+          "endSec": 53.691,
+          "startFrame": 1592,
+          "endFrame": 1611
+        },
+        {
+          "word": "Population",
+          "tag": "gold",
+          "startSec": 53.691,
+          "endSec": 54.74,
+          "startFrame": 1611,
+          "endFrame": 1642
+        },
+        {
+          "word": "Ratio",
+          "tag": "gold",
+          "startSec": 54.74,
+          "endSec": 55.264,
+          "startFrame": 1642,
+          "endFrame": 1658
+        },
+        {
+          "word": "increased",
+          "tag": "normal",
+          "startSec": 55.264,
+          "endSec": 56.208,
+          "startFrame": 1658,
+          "endFrame": 1686
+        },
+        {
+          "word": "from",
+          "tag": "normal",
+          "startSec": 56.208,
+          "endSec": 56.628,
+          "startFrame": 1686,
+          "endFrame": 1699
+        },
+        {
+          "word": "53%",
+          "tag": "cyan",
+          "startSec": 56.628,
+          "endSec": 56.943,
+          "startFrame": 1699,
+          "endFrame": 1708
+        },
+        {
+          "word": "to",
+          "tag": "normal",
+          "startSec": 56.943,
+          "endSec": 57.152,
+          "startFrame": 1708,
+          "endFrame": 1715
+        },
+        {
+          "word": "53.7%,",
+          "tag": "cyan",
+          "startSec": 57.152,
+          "endSec": 57.782,
+          "startFrame": 1715,
+          "endFrame": 1733
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 57.782,
+      "endSec": 62.293,
+      "startFrame": 1733,
+      "endFrame": 1869,
+      "words": [
+        {
+          "word": "with",
+          "tag": "normal",
+          "startSec": 57.782,
+          "endSec": 58.201,
+          "startFrame": 1733,
+          "endFrame": 1746
+        },
+        {
+          "word": "female",
+          "tag": "normal",
+          "startSec": 58.201,
+          "endSec": 58.831,
+          "startFrame": 1746,
+          "endFrame": 1765
+        },
+        {
+          "word": "WPR",
+          "tag": "gold",
+          "startSec": 58.831,
+          "endSec": 59.146,
+          "startFrame": 1765,
+          "endFrame": 1774
+        },
+        {
+          "word": "reaching",
+          "tag": "normal",
+          "startSec": 59.146,
+          "endSec": 59.985,
+          "startFrame": 1774,
+          "endFrame": 1800
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 59.985,
+          "endSec": 60.195,
+          "startFrame": 1800,
+          "endFrame": 1806
+        },
+        {
+          "word": "12-month",
+          "tag": "normal",
+          "startSec": 60.195,
+          "endSec": 61.034,
+          "startFrame": 1806,
+          "endFrame": 1831
+        },
+        {
+          "word": "high",
+          "tag": "normal",
+          "startSec": 61.034,
+          "endSec": 61.454,
+          "startFrame": 1831,
+          "endFrame": 1844
+        },
+        {
+          "word": "of",
+          "tag": "normal",
+          "startSec": 61.454,
+          "endSec": 61.663,
+          "startFrame": 1844,
+          "endFrame": 1850
+        },
+        {
+          "word": "34.4%.",
+          "tag": "normal",
+          "startSec": 61.663,
+          "endSec": 62.293,
+          "startFrame": 1850,
+          "endFrame": 1869
+        }
+      ]
+    },
+    {
+      "sceneId": "scene7",
+      "startSec": 63.293,
+      "endSec": 67.817,
+      "startFrame": 1899,
+      "endFrame": 2034,
+      "words": [
+        {
+          "word": "UR",
+          "tag": "gold",
+          "startSec": 63.293,
+          "endSec": 63.47,
+          "startFrame": 1899,
+          "endFrame": 1904
+        },
+        {
+          "word": "measures",
+          "tag": "normal",
+          "startSec": 63.47,
+          "endSec": 64.18,
+          "startFrame": 1904,
+          "endFrame": 1925
+        },
+        {
+          "word": "unemployment",
+          "tag": "normal",
+          "startSec": 64.18,
+          "endSec": 65.244,
+          "startFrame": 1925,
+          "endFrame": 1957
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 65.244,
+          "endSec": 65.422,
+          "startFrame": 1957,
+          "endFrame": 1963
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 65.422,
+          "endSec": 65.688,
+          "startFrame": 1963,
+          "endFrame": 1971
+        },
+        {
+          "word": "labour",
+          "tag": "normal",
+          "startSec": 65.688,
+          "endSec": 66.22,
+          "startFrame": 1971,
+          "endFrame": 1987
+        },
+        {
+          "word": "force,",
+          "tag": "normal",
+          "startSec": 66.22,
+          "endSec": 66.752,
+          "startFrame": 1987,
+          "endFrame": 2003
+        },
+        {
+          "word": "LFPR",
+          "tag": "gold",
+          "startSec": 66.752,
+          "endSec": 67.107,
+          "startFrame": 2003,
+          "endFrame": 2013
+        },
+        {
+          "word": "measures",
+          "tag": "normal",
+          "startSec": 67.107,
+          "endSec": 67.817,
+          "startFrame": 2013,
+          "endFrame": 2034
+        }
+      ]
+    },
+    {
+      "sceneId": "scene7",
+      "startSec": 67.817,
+      "endSec": 72.606,
+      "startFrame": 2034,
+      "endFrame": 2178,
+      "words": [
+        {
+          "word": "labour",
+          "tag": "gold",
+          "startSec": 67.817,
+          "endSec": 68.349,
+          "startFrame": 2034,
+          "endFrame": 2050
+        },
+        {
+          "word": "force",
+          "tag": "gold",
+          "startSec": 68.349,
+          "endSec": 68.792,
+          "startFrame": 2050,
+          "endFrame": 2064
+        },
+        {
+          "word": "participation,",
+          "tag": "gold",
+          "startSec": 68.792,
+          "endSec": 70.034,
+          "startFrame": 2064,
+          "endFrame": 2101
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 70.034,
+          "endSec": 70.3,
+          "startFrame": 2101,
+          "endFrame": 2109
+        },
+        {
+          "word": "WPR",
+          "tag": "gold",
+          "startSec": 70.3,
+          "endSec": 70.566,
+          "startFrame": 2109,
+          "endFrame": 2117
+        },
+        {
+          "word": "measures",
+          "tag": "normal",
+          "startSec": 70.566,
+          "endSec": 71.276,
+          "startFrame": 2117,
+          "endFrame": 2138
+        },
+        {
+          "word": "employment",
+          "tag": "normal",
+          "startSec": 71.276,
+          "endSec": 72.163,
+          "startFrame": 2138,
+          "endFrame": 2165
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 72.163,
+          "endSec": 72.34,
+          "startFrame": 2165,
+          "endFrame": 2170
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 72.34,
+          "endSec": 72.606,
+          "startFrame": 2170,
+          "endFrame": 2178
+        }
+      ]
+    },
+    {
+      "sceneId": "scene7",
+      "startSec": 72.606,
+      "endSec": 73.582,
+      "startFrame": 2178,
+      "endFrame": 2207,
+      "words": [
+        {
+          "word": "population.",
+          "tag": "normal",
+          "startSec": 72.606,
+          "endSec": 73.582,
+          "startFrame": 2178,
+          "endFrame": 2207
+        }
+      ]
+    },
+    {
+      "sceneId": "scene7",
+      "startSec": 73.582,
+      "endSec": 77.219,
+      "startFrame": 2207,
+      "endFrame": 2317,
+      "words": [
+        {
+          "word": "MoSPI's",
+          "tag": "gold",
+          "startSec": 73.582,
+          "endSec": 74.203,
+          "startFrame": 2207,
+          "endFrame": 2226
+        },
+        {
+          "word": "Minister",
+          "tag": "normal",
+          "startSec": 74.203,
+          "endSec": 74.913,
+          "startFrame": 2226,
+          "endFrame": 2247
+        },
+        {
+          "word": "of",
+          "tag": "normal",
+          "startSec": 74.913,
+          "endSec": 75.09,
+          "startFrame": 2247,
+          "endFrame": 2253
+        },
+        {
+          "word": "State",
+          "tag": "normal",
+          "startSec": 75.09,
+          "endSec": 75.534,
+          "startFrame": 2253,
+          "endFrame": 2266
+        },
+        {
+          "word": "is",
+          "tag": "normal",
+          "startSec": 75.534,
+          "endSec": 75.711,
+          "startFrame": 2266,
+          "endFrame": 2271
+        },
+        {
+          "word": "Rao",
+          "tag": "normal",
+          "startSec": 75.711,
+          "endSec": 75.977,
+          "startFrame": 2271,
+          "endFrame": 2279
+        },
+        {
+          "word": "Inderjit",
+          "tag": "normal",
+          "startSec": 75.977,
+          "endSec": 76.687,
+          "startFrame": 2279,
+          "endFrame": 2301
+        },
+        {
+          "word": "Singh.",
+          "tag": "normal",
+          "startSec": 76.687,
+          "endSec": 77.219,
+          "startFrame": 2301,
+          "endFrame": 2317
+        }
+      ]
+    },
+    {
+      "sceneId": "scene8",
+      "startSec": 78.219,
+      "endSec": 80.991,
+      "startFrame": 2347,
+      "endFrame": 2430,
+      "words": [
+        {
+          "word": "Follow",
+          "tag": "normal",
+          "startSec": 78.219,
+          "endSec": 78.635,
+          "startFrame": 2347,
+          "endFrame": 2359
+        },
+        {
+          "word": "CareersCloud",
+          "tag": "gold",
+          "startSec": 78.635,
+          "endSec": 79.466,
+          "startFrame": 2359,
+          "endFrame": 2384
+        },
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 79.466,
+          "endSec": 79.674,
+          "startFrame": 2384,
+          "endFrame": 2390
+        },
+        {
+          "word": "more",
+          "tag": "normal",
+          "startSec": 79.674,
+          "endSec": 79.951,
+          "startFrame": 2390,
+          "endFrame": 2399
+        },
+        {
+          "word": "current",
+          "tag": "normal",
+          "startSec": 79.951,
+          "endSec": 80.436,
+          "startFrame": 2399,
+          "endFrame": 2413
+        },
+        {
+          "word": "affairs.",
+          "tag": "normal",
+          "startSec": 80.436,
+          "endSec": 80.991,
+          "startFrame": 2413,
+          "endFrame": 2430
+        }
+      ]
+    }
+  ]
+}
