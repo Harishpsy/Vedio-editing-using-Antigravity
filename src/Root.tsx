@@ -6,6 +6,10 @@ import { DefenceVideo } from "./DefenceVideo";
 import { AiibClimateVideo } from "./AiibClimateVideo";
 import { IssfEshaSinghVideo } from "./IssfEshaSinghVideo";
 import { SnowLeopardVideo } from "./SnowLeopardVideo";
+import { PavanKapoorVideo } from "./PavanKapoorVideo";
+import { WorldChess2026Video } from "./WorldChess2026Video";
+import { IndiaQatarVideo } from "./IndiaQatarVideo";
+import { BhutanMalariaVideo } from "./BhutanMalariaVideo";
 import { Thumbnail } from "./Thumbnail";
 import { TIMELINE } from "./data/timeline";
 import { SOIL_TIMELINE } from "./data/soilTimeline";
@@ -13,10 +17,54 @@ import { DEFENCE_TIMELINE } from "./data/defenceTimeline";
 import { AIIB_TIMELINE } from "./data/aiibTimeline";
 import { ISSF_TIMELINE } from "./data/issfTimeline";
 import { SNOW_LEOPARD_TIMELINE } from "./data/snowLeopardTimeline";
+import { PAVAN_KAPOOR_TIMELINE } from "./data/pavanKapoorTimeline";
+import { CHESS_TIMELINE } from "./data/chessTimeline";
+import { INDIA_QATAR_TIMELINE } from "./data/indiaQatarTimeline";
+import { BHUTAN_MALARIA_TIMELINE } from "./data/bhutanMalariaTimeline";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Bhutan-Malaria-Free-2026">
+        <Composition
+          id="BhutanMalariaFree2026"
+          component={BhutanMalariaVideo}
+          durationInFrames={BHUTAN_MALARIA_TIMELINE.totalFrames}
+          fps={BHUTAN_MALARIA_TIMELINE.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+      <Folder name="India-Qatar-BIA-2026">
+        <Composition
+          id="IndiaQatarBIA2026"
+          component={IndiaQatarVideo}
+          durationInFrames={INDIA_QATAR_TIMELINE.totalFrames}
+          fps={INDIA_QATAR_TIMELINE.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+      <Folder name="World-Chess-Championship-2026">
+        <Composition
+          id="WorldChessChampionship2026"
+          component={WorldChess2026Video}
+          durationInFrames={CHESS_TIMELINE.totalFrames}
+          fps={CHESS_TIMELINE.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+      <Folder name="Pavan-Kapoor-Foreign-Secretary-2026">
+        <Composition
+          id="PavanKapoorShorts"
+          component={PavanKapoorVideo}
+          durationInFrames={PAVAN_KAPOOR_TIMELINE.totalFrames}
+          fps={PAVAN_KAPOOR_TIMELINE.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
       <Folder name="ISSF-Esha-Singh-2026">
         <Composition
           id="ISSFEshaSinghShorts"

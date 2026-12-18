@@ -1,0 +1,95 @@
+{
+  "flags/india.png": {
+    "source": "commons_exact",
+    "ref": "File:Flag of India.svg",
+    "size": "960x640"
+  },
+  "flags/qatar.png": {
+    "source": "commons_exact",
+    "ref": "File:Flag of Qatar.svg",
+    "size": "960x378"
+  },
+  "scene01/diplomatic_meeting_intro.jpg": {
+    "source": "commons_search",
+    "ref": "File:Dr. Patrick Herminie, the President of the Republic of Seychelles meeting with Prime Minister Narendra Modi at Hyderabad House, in New Delhi on February 09, 2026.jpg",
+    "size": "1920x1408",
+    "query": "Hyderabad House New Delhi meeting"
+  },
+  "scene02/doha_skyline.jpg": {
+    "source": "commons_search",
+    "ref": "File:Doha, Qatar, Middle East.jpg",
+    "size": "1024x768",
+    "query": "Doha skyline Qatar"
+  },
+  "scene03/india_qatar_meeting.jpg": {
+    "source": "bing_images",
+    "ref": "https://travel2next.com/wp-content/uploads/LANDMARKS-IN-INDIA.jpg",
+    "size": "1200x800",
+    "query": "India Qatar Joint Task Force on Investment meeting New Delhi"
+  },
+  "scene05/container_port_trade.jpg": {
+    "source": "commons_search",
+    "ref": "File:Container Terminal, Copenhagen.jpg",
+    "size": "1920x1280",
+    "query": "international container terminal"
+  },
+  "scene05/investment_forum.jpg": {
+    "source": "commons_search",
+    "ref": "File:2023-03-11 Prime Minister Sheikh Hasina speech Bangladesh Business Summit 2023 FBCCI Golden Jubilee Bangabandhu International Conference Center Dhaka (PID-0017352).jpg",
+    "size": "1890x784",
+    "query": "business conference summit international"
+  },
+  "scene06/doha_financial_district.jpg": {
+    "source": "commons_search",
+    "ref": "File:Al Baker Executive Twin Towers Doha.jpg",
+    "size": "1920x3024",
+    "query": "West Bay Doha towers"
+  },
+  "scene08/doha_night_skyline.jpg": {
+    "source": "commons_search",
+    "ref": "File:Doha, skyline by night 02.jpg",
+    "size": "1920x1280",
+    "query": "Doha skyline night"
+  },
+  "scene02/new_delhi_aerial.jpg": {
+    "source": "wikipedia_pageimage",
+    "ref": "India Gate",
+    "size": "1920x2095"
+  },
+  "scene03/ministry_of_finance.jpg": {
+    "source": "wikipedia_pageimage",
+    "ref": "Secretariat Building, New Delhi",
+    "size": "1920x1256"
+  },
+  "scene04/nirmala_sitharaman.jpg": {
+    "source": "wikipedia_pageimage",
+    "ref": "Nirmala Sitharaman",
+    "size": "536x690"
+  },
+  "scene04/ahmed_al_sayed.jpg": {
+    "source": "bing_images",
+    "ref": "https://img.uhdpaper.com/wallpaper/sunset-mountain-sky-stars-scenery-707@5@t",
+    "size": "919x517",
+    "query": "Ahmed bin Mohammed Al-Sayed Qatar Minister of State for Foreign Trade Affairs"
+  },
+  "scene06/tamim_bin_hamad.jpg": {
+    "source": "wikipedia_pageimage",
+    "ref": "Tamim bin Hamad Al Thani",
+    "size": "819x1014"
+  },
+  "scene06/hamad_port_qatar.jpg": {
+    "source": "wikipedia_pageimage",
+    "ref": "Hamad Port",
+    "size": "1280x720"
+  },
+  "scene07/doha_aerial.jpg": {
+    "source": "wikipedia_pageimage",
+    "ref": "Doha",
+    "size": "1634x1087"
+  },
+  "scene07/pm_qatar.jpg": {
+    "source": "wikipedia_pageimage",
+    "ref": "Mohammed bin Abdulrahman bin Jassim Al Thani",
+    "size": "1683x2243"
+  }
+}

@@ -14,11 +14,10 @@ __pycache__/
 *.pyo
 
 # Intermediate & Rendered Media
-output/*.mp4
-output/*.wav
-output/*.mp3
-output/*.png
-public/assets/audio/seg_*
+output/
+public/assets/audio/**/*.wav
+public/assets/audio/**/*.mp3
+*.tmp
 
 # Logs & Environment
 *.log

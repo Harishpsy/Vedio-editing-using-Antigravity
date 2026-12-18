@@ -1,0 +1,57 @@
+{
+  "flags/bhutan.png": {
+    "source": "commons_exact",
+    "ref": "File:Flag of Bhutan.svg",
+    "size": "960x640"
+  },
+  "logos/who_logo.png": {
+    "source": "commons_exact",
+    "ref": "File:World Health Organization Logo.svg",
+    "size": "960x294"
+  },
+  "scene07/anopheles_mosquito.jpg": {
+    "source": "commons_exact",
+    "ref": "File:Anopheles albimanus mosquito.jpg",
+    "size": "1920x1268"
+  },
+  "scene02/tiger_nest_bhutan.jpg": {
+    "source": "wiki_pageimage",
+    "ref": "Paro Taktsang",
+    "size": "1920x1257"
+  },
+  "scene04/bhutan_hospital.jpg": {
+    "source": "wiki_pageimage",
+    "ref": "Jigme Dorji Wangchuck National Referral Hospital",
+    "size": "1024x768"
+  },
+  "scene05/bhutan_rural_valley.jpg": {
+    "source": "wiki_pageimage",
+    "ref": "Punakha",
+    "size": "1536x1024"
+  },
+  "scene08/geneva_switzerland.jpg": {
+    "source": "wiki_pageimage",
+    "ref": "Geneva",
+    "size": "1920x1255"
+  },
+  "scene08/tedros_who.jpg": {
+    "source": "wiki_pageimage",
+    "ref": "Tedros Adhanom Ghebreyesus",
+    "size": "884x1108"
+  },
+  "scene09/thimphu_dzong.jpg": {
+    "source": "wiki_pageimage",
+    "ref": "Tashichho Dzong",
+    "size": "1920x1021"
+  },
+  "scene01/himalayan_bhutan.jpg": {
+    "source": "commons_search",
+    "ref": "File:Bhutan - DochuLa Pass (6590269813).jpg",
+    "size": "1920x1372"
+  },
+  "scene03/who_headquarters.jpg": {
+    "source": "commons_search",
+    "ref": "File:Reflecting pool and women walking at World Health Organization, Geneva, 1969.jpg",
+    "size": "414x249"
+  }
+}
