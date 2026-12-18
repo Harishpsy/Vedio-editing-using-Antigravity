@@ -33,10 +33,22 @@ import colorEconomiesImages from "./data/colorEconomiesImages.json";
 import { CMGovernorsVideo } from "./CMGovernorsVideo";
 import { CMGovernorsFullVideo, CMGovernorsFullDuration } from "./CMGovernorsFullVideo";
 import cmGovernorsManifest from "./data/cmGovernorsManifest.json";
+import { GaganyaanVideo, GAGANYAAN_MANIFEST } from "./GaganyaanVideo";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="ISRO-Gaganyaan-2026">
+        <Composition
+          id="GaganyaanReel"
+          component={GaganyaanVideo}
+          durationInFrames={GAGANYAAN_MANIFEST.totalFrames}
+          fps={GAGANYAAN_MANIFEST.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
       <Folder name="CMs-Governors-2026">
         <Composition
           id="CMGovernorsFull"
