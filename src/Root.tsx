@@ -32,6 +32,7 @@ import colorEconomiesManifest from "./data/colorEconomiesAudioManifest.json";
 import colorEconomiesImages from "./data/colorEconomiesImages.json";
 import { CMGovernorsVideo } from "./CMGovernorsVideo";
 import { CMGovernorsFullVideo, CMGovernorsFullDuration } from "./CMGovernorsFullVideo";
+import { CMGovernorsYouTubeVideo, CMGovernorsYouTubeDuration } from "./CMGovernorsYouTubeVideo";
 import cmGovernorsManifest from "./data/cmGovernorsManifest.json";
 import { GaganyaanVideo, GAGANYAAN_MANIFEST } from "./GaganyaanVideo";
 import { PLFSVideo } from "./PLFSVideo";
@@ -62,6 +63,14 @@ export const RemotionRoot: React.FC = () => {
       </Folder>
 
       <Folder name="CMs-Governors-2026">
+        <Composition
+          id="CMGovernorsYouTube"
+          component={CMGovernorsYouTubeVideo}
+          durationInFrames={CMGovernorsYouTubeDuration}
+          fps={30}
+          width={1920}
+          height={1080}
+        />
         <Composition
           id="CMGovernorsFull"
           component={CMGovernorsFullVideo}
