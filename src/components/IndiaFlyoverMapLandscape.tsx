@@ -1,9 +1,9 @@
 import React, { useMemo } from "react";
 import { geoMercator, geoPath } from "d3-geo";
-import { interpolate, random, spring, useVideoConfig } from "remotion";
+import { Img, interpolate, random, spring, staticFile, useVideoConfig } from "remotion";
 import indiaGeo from "../data/indiaStatesGeo.json";
 import { INDIA_CAPITAL_COORDS, normalizeGeoName } from "../data/indiaCapitalsCoords";
-import { StandingLeaderFigure } from "./StandingLeaderFigure";
+import { StandingLeaderFigure, stateNameToLeaderSlug } from "./StandingLeaderFigure";
 import { FlyoverCardInfo } from "./IndiaFlyoverMap";
 import { BrandLogo } from "./BrandLogo";
 
@@ -70,9 +70,15 @@ export const IndiaFlyoverMapLandscape: React.FC<IndiaFlyoverMapLandscapeProps> =
       const norm = normalizeGeoName(k);
       const p = proj(coords);
       if (p) {
-        if (!meta[norm]) meta[norm] = { center: [p[0], p[1]], zoom: 3.3 };
-        if (["delhi", "chandigarh", "puducherry", "lakshadweep", "dadra and nagar haveli and daman and diu"].includes(norm)) {
-          meta[norm] = { center: [p[0], p[1]], zoom: 3.4 };
+        if (!meta[norm]) meta[norm] = { center: [p[0], p[1]], zoom: 3.1 };
+        if (["delhi", "chandigarh", "puducherry", "dadra and nagar haveli and daman and diu"].includes(norm)) {
+          meta[norm] = { center: [p[0], p[1]], zoom: 3.3 };
+        }
+        if (norm === "lakshadweep") {
+          meta[norm] = { center: [p[0], p[1]], zoom: 2.75 };
+        }
+        if (norm === "andaman and nicobar islands") {
+          meta[norm] = { center: [p[0], p[1]], zoom: 2.05 };
         }
       }
     }
@@ -131,9 +137,12 @@ export const IndiaFlyoverMapLandscape: React.FC<IndiaFlyoverMapLandscapeProps> =
 
   const isTinyUT = ["delhi", "chandigarh", "puducherry", "lakshadweep", "dadra and nagar haveli and daman and diu"].includes(normActive);
 
-  // Map viewport center in landscape: x = 560 (left side) during focus/outro, x = 540 during intro
+  // Map viewport center in landscape: x = 540 (left side) during focus, x = 620 during intro/outro
   const mapAnchorX = mode === "focus" ? 540 : 620;
   const mapAnchorY = H * 0.52;
+
+  const activeScreenX = mapAnchorX + (toCam.center[0] - curCx) * curZoom;
+  const activeScreenY = mapAnchorY + (toCam.center[1] - curCy) * curZoom;
 
   return (
     <div
@@ -170,7 +179,7 @@ export const IndiaFlyoverMapLandscape: React.FC<IndiaFlyoverMapLandscapeProps> =
         }}
       >
         <defs>
-          <filter id="ytGoldGlow" x="-35%" y="-35%" width="170%" height="170%">
+          <filter id="ytGoldGlow" x="-150%" y="-150%" width="400%" height="400%">
             <feGaussianBlur stdDeviation="10" result="blur" />
             <feMerge>
               <feMergeNode in="blur" />
@@ -253,21 +262,7 @@ export const IndiaFlyoverMapLandscape: React.FC<IndiaFlyoverMapLandscapeProps> =
             </g>
           )}
 
-          {/* Active Leader Bust Cutout standing on the glowing state */}
-          {mode === "focus" && activeName && stateMeta[normActive] && (
-            <g
-              transform={`translate(${stateMeta[normActive].center[0]}, ${stateMeta[normActive].center[1]})`}
-            >
-              <StandingLeaderFigure
-                index={Number(cardInfo?.badgeNum || 1)}
-                stateName={activeName}
-                personName={cardInfo?.chiefMinister || cardInfo?.governor || cardInfo?.administrator}
-                scale={(1.7 / Math.pow(curZoom, 0.56)) * interpolate(cardPop, [0, 1], [0.45, 1])}
-                opacity={cardPop}
-                showBadge={false}
-              />
-            </g>
-          )}
+          {/* Active leader cutout is rendered crisp as an HTML <Img> layer outside CSS-3D SVG */}
 
           {/* Outro: All 36 leaders standing across the full India map */}
           {mode === "outro" &&
@@ -297,6 +292,36 @@ export const IndiaFlyoverMapLandscape: React.FC<IndiaFlyoverMapLandscapeProps> =
             })}
         </g>
       </svg>
+
+      {/* Crisp High-Res Active Leader Cutout (rendered outside 3D SVG so zero blur) */}
+      {mode === "focus" && activeName && stateMeta[normActive] && (
+        <div
+          style={{
+            position: "absolute",
+            left: activeScreenX,
+            top: activeScreenY,
+            transform: `translate(-50%, ${
+              normActive === "lakshadweep" || normActive === "andaman and nicobar islands"
+                ? "-108%"
+                : "-94%"
+            }) scale(${interpolate(cardPop, [0, 1], [0.65, 1])})`,
+            transformOrigin: "50% 94%",
+            opacity: cardPop,
+            pointerEvents: "none",
+            zIndex: 20,
+          }}
+        >
+          <Img
+            src={staticFile(`assets/images/cm_governors/leaders/${stateNameToLeaderSlug(activeName)}.png`)}
+            style={{
+              height: 235,
+              width: "auto",
+              objectFit: "contain",
+              display: "block",
+            }}
+          />
+        </div>
+      )}
 
       {/* Bottom atmospheric mist & embers */}
       <div

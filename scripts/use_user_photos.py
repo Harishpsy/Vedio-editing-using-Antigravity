@@ -50,7 +50,7 @@ def main():
             continue
 
         raw_bytes = match_path.read_bytes()
-        res = try_make_bust(raw_bytes, target_h=380)
+        res = try_make_bust(raw_bytes, target_h=760)
         if res:
             out_img, _ = res
             out_img.save(out_dir / f"{slug}.png", "PNG")

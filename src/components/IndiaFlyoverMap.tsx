@@ -181,7 +181,7 @@ export const IndiaFlyoverMap: React.FC<IndiaFlyoverMapProps> = ({
         }}
       >
         <defs>
-          <filter id="goldGlow" x="-35%" y="-35%" width="170%" height="170%">
+          <filter id="goldGlow" x="-150%" y="-150%" width="400%" height="400%">
             <feGaussianBlur stdDeviation="10" result="blur" />
             <feMerge>
               <feMergeNode in="blur" />
