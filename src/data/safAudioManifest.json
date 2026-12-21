@@ -1,0 +1,1322 @@
+{
+  "fps": 30,
+  "totalSeconds": 64.779,
+  "totalFrames": 1943,
+  "voiceSpeed": 0.98,
+  "scenes": {
+    "scene1": {
+      "startSec": 0.0,
+      "endSec": 2.0,
+      "durationSec": 2.0,
+      "startFrame": 0,
+      "endFrame": 60,
+      "durationFrames": 60
+    },
+    "scene2": {
+      "startSec": 2.0,
+      "endSec": 11.453,
+      "durationSec": 9.453,
+      "startFrame": 60,
+      "endFrame": 344,
+      "durationFrames": 284
+    },
+    "scene3": {
+      "startSec": 11.453,
+      "endSec": 22.701,
+      "durationSec": 11.248,
+      "startFrame": 344,
+      "endFrame": 681,
+      "durationFrames": 337
+    },
+    "scene4": {
+      "startSec": 22.701,
+      "endSec": 33.591,
+      "durationSec": 10.89,
+      "startFrame": 681,
+      "endFrame": 1008,
+      "durationFrames": 327
+    },
+    "scene5": {
+      "startSec": 33.591,
+      "endSec": 41.813,
+      "durationSec": 8.222,
+      "startFrame": 1008,
+      "endFrame": 1254,
+      "durationFrames": 246
+    },
+    "scene6": {
+      "startSec": 41.813,
+      "endSec": 53.377,
+      "durationSec": 11.564,
+      "startFrame": 1254,
+      "endFrame": 1601,
+      "durationFrames": 347
+    },
+    "scene7": {
+      "startSec": 53.377,
+      "endSec": 61.073,
+      "durationSec": 7.696,
+      "startFrame": 1601,
+      "endFrame": 1832,
+      "durationFrames": 231
+    },
+    "scene8": {
+      "startSec": 61.073,
+      "endSec": 64.779,
+      "durationSec": 3.707,
+      "startFrame": 1832,
+      "endFrame": 1943,
+      "durationFrames": 111
+    }
+  },
+  "subtitleChunks": [
+    {
+      "sceneId": "scene2",
+      "startSec": 2.25,
+      "endSec": 4.898,
+      "startFrame": 68,
+      "endFrame": 147,
+      "words": [
+        {
+          "word": "Air",
+          "tag": "gold",
+          "startSec": 2.25,
+          "endSec": 2.477,
+          "startFrame": 68,
+          "endFrame": 74
+        },
+        {
+          "word": "India",
+          "tag": "gold",
+          "startSec": 2.477,
+          "endSec": 2.855,
+          "startFrame": 74,
+          "endFrame": 86
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 2.855,
+          "endSec": 3.082,
+          "startFrame": 86,
+          "endFrame": 92
+        },
+        {
+          "word": "IndianOil",
+          "tag": "gold",
+          "startSec": 3.082,
+          "endSec": 3.763,
+          "startFrame": 92,
+          "endFrame": 113
+        },
+        {
+          "word": "operated",
+          "tag": "normal",
+          "startSec": 3.763,
+          "endSec": 4.369,
+          "startFrame": 113,
+          "endFrame": 131
+        },
+        {
+          "word": "India's",
+          "tag": "normal",
+          "startSec": 4.369,
+          "endSec": 4.898,
+          "startFrame": 131,
+          "endFrame": 147
+        }
+      ]
+    },
+    {
+      "sceneId": "scene2",
+      "startSec": 4.898,
+      "endSec": 8.0,
+      "startFrame": 147,
+      "endFrame": 240,
+      "words": [
+        {
+          "word": "first",
+          "tag": "gold",
+          "startSec": 4.898,
+          "endSec": 5.277,
+          "startFrame": 147,
+          "endFrame": 158
+        },
+        {
+          "word": "international",
+          "tag": "gold",
+          "startSec": 5.277,
+          "endSec": 6.26,
+          "startFrame": 158,
+          "endFrame": 188
+        },
+        {
+          "word": "commercial",
+          "tag": "gold",
+          "startSec": 6.26,
+          "endSec": 7.017,
+          "startFrame": 188,
+          "endFrame": 211
+        },
+        {
+          "word": "flight",
+          "tag": "gold",
+          "startSec": 7.017,
+          "endSec": 7.471,
+          "startFrame": 211,
+          "endFrame": 224
+        },
+        {
+          "word": "using",
+          "tag": "normal",
+          "startSec": 7.471,
+          "endSec": 7.849,
+          "startFrame": 224,
+          "endFrame": 235
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 7.849,
+          "endSec": 8.0,
+          "startFrame": 235,
+          "endFrame": 240
+        }
+      ]
+    },
+    {
+      "sceneId": "scene2",
+      "startSec": 8.0,
+      "endSec": 11.103,
+      "startFrame": 240,
+      "endFrame": 333,
+      "words": [
+        {
+          "word": "1%",
+          "tag": "cyan",
+          "startSec": 8.0,
+          "endSec": 8.152,
+          "startFrame": 240,
+          "endFrame": 245
+        },
+        {
+          "word": "indigenous",
+          "tag": "gold",
+          "startSec": 8.152,
+          "endSec": 8.908,
+          "startFrame": 245,
+          "endFrame": 267
+        },
+        {
+          "word": "Sustainable",
+          "tag": "gold",
+          "startSec": 8.908,
+          "endSec": 9.741,
+          "startFrame": 267,
+          "endFrame": 292
+        },
+        {
+          "word": "Aviation",
+          "tag": "gold",
+          "startSec": 9.741,
+          "endSec": 10.346,
+          "startFrame": 292,
+          "endFrame": 310
+        },
+        {
+          "word": "Fuel",
+          "tag": "gold",
+          "startSec": 10.346,
+          "endSec": 10.649,
+          "startFrame": 310,
+          "endFrame": 319
+        },
+        {
+          "word": "blend.",
+          "tag": "normal",
+          "startSec": 10.649,
+          "endSec": 11.103,
+          "startFrame": 319,
+          "endFrame": 333
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 11.703,
+      "endSec": 14.866,
+      "startFrame": 351,
+      "endFrame": 446,
+      "words": [
+        {
+          "word": "Produced",
+          "tag": "normal",
+          "startSec": 11.703,
+          "endSec": 12.32,
+          "startFrame": 351,
+          "endFrame": 370
+        },
+        {
+          "word": "at",
+          "tag": "normal",
+          "startSec": 12.32,
+          "endSec": 12.474,
+          "startFrame": 370,
+          "endFrame": 374
+        },
+        {
+          "word": "IndianOil's",
+          "tag": "gold",
+          "startSec": 12.474,
+          "endSec": 13.323,
+          "startFrame": 374,
+          "endFrame": 400
+        },
+        {
+          "word": "Panipat",
+          "tag": "gold",
+          "startSec": 13.323,
+          "endSec": 13.863,
+          "startFrame": 400,
+          "endFrame": 416
+        },
+        {
+          "word": "Refinery",
+          "tag": "gold",
+          "startSec": 13.863,
+          "endSec": 14.48,
+          "startFrame": 416,
+          "endFrame": 434
+        },
+        {
+          "word": "using",
+          "tag": "normal",
+          "startSec": 14.48,
+          "endSec": 14.866,
+          "startFrame": 434,
+          "endFrame": 446
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 14.866,
+      "endSec": 16.024,
+      "startFrame": 446,
+      "endFrame": 481,
+      "words": [
+        {
+          "word": "used",
+          "tag": "gold",
+          "startSec": 14.866,
+          "endSec": 15.175,
+          "startFrame": 446,
+          "endFrame": 455
+        },
+        {
+          "word": "cooking",
+          "tag": "gold",
+          "startSec": 15.175,
+          "endSec": 15.715,
+          "startFrame": 455,
+          "endFrame": 471
+        },
+        {
+          "word": "oil,",
+          "tag": "gold",
+          "startSec": 15.715,
+          "endSec": 16.024,
+          "startFrame": 471,
+          "endFrame": 481
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 16.024,
+      "endSec": 18.184,
+      "startFrame": 481,
+      "endFrame": 546,
+      "words": [
+        {
+          "word": "SAF",
+          "tag": "gold",
+          "startSec": 16.024,
+          "endSec": 16.255,
+          "startFrame": 481,
+          "endFrame": 488
+        },
+        {
+          "word": "is",
+          "tag": "normal",
+          "startSec": 16.255,
+          "endSec": 16.409,
+          "startFrame": 488,
+          "endFrame": 492
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 16.409,
+          "endSec": 16.564,
+          "startFrame": 492,
+          "endFrame": 497
+        },
+        {
+          "word": "renewable",
+          "tag": "normal",
+          "startSec": 16.564,
+          "endSec": 17.258,
+          "startFrame": 497,
+          "endFrame": 518
+        },
+        {
+          "word": "aviation",
+          "tag": "normal",
+          "startSec": 17.258,
+          "endSec": 17.875,
+          "startFrame": 518,
+          "endFrame": 536
+        },
+        {
+          "word": "fuel",
+          "tag": "normal",
+          "startSec": 17.875,
+          "endSec": 18.184,
+          "startFrame": 536,
+          "endFrame": 546
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 18.184,
+      "endSec": 20.885,
+      "startFrame": 546,
+      "endFrame": 627,
+      "words": [
+        {
+          "word": "that",
+          "tag": "normal",
+          "startSec": 18.184,
+          "endSec": 18.493,
+          "startFrame": 546,
+          "endFrame": 555
+        },
+        {
+          "word": "can",
+          "tag": "normal",
+          "startSec": 18.493,
+          "endSec": 18.724,
+          "startFrame": 555,
+          "endFrame": 562
+        },
+        {
+          "word": "reduce",
+          "tag": "normal",
+          "startSec": 18.724,
+          "endSec": 19.187,
+          "startFrame": 562,
+          "endFrame": 576
+        },
+        {
+          "word": "lifecycle",
+          "tag": "normal",
+          "startSec": 19.187,
+          "endSec": 19.882,
+          "startFrame": 576,
+          "endFrame": 596
+        },
+        {
+          "word": "greenhouse",
+          "tag": "normal",
+          "startSec": 19.882,
+          "endSec": 20.653,
+          "startFrame": 596,
+          "endFrame": 620
+        },
+        {
+          "word": "gas",
+          "tag": "normal",
+          "startSec": 20.653,
+          "endSec": 20.885,
+          "startFrame": 620,
+          "endFrame": 627
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 20.885,
+      "endSec": 22.351,
+      "startFrame": 627,
+      "endFrame": 671,
+      "words": [
+        {
+          "word": "emissions",
+          "tag": "normal",
+          "startSec": 20.885,
+          "endSec": 21.579,
+          "startFrame": 627,
+          "endFrame": 647
+        },
+        {
+          "word": "by",
+          "tag": "normal",
+          "startSec": 21.579,
+          "endSec": 21.733,
+          "startFrame": 647,
+          "endFrame": 652
+        },
+        {
+          "word": "up",
+          "tag": "normal",
+          "startSec": 21.733,
+          "endSec": 21.888,
+          "startFrame": 652,
+          "endFrame": 657
+        },
+        {
+          "word": "to",
+          "tag": "normal",
+          "startSec": 21.888,
+          "endSec": 22.042,
+          "startFrame": 657,
+          "endFrame": 661
+        },
+        {
+          "word": "80%.",
+          "tag": "normal",
+          "startSec": 22.042,
+          "endSec": 22.351,
+          "startFrame": 661,
+          "endFrame": 671
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 22.951,
+      "endSec": 25.466,
+      "startFrame": 689,
+      "endFrame": 764,
+      "words": [
+        {
+          "word": "India's",
+          "tag": "normal",
+          "startSec": 22.951,
+          "endSec": 23.484,
+          "startFrame": 689,
+          "endFrame": 705
+        },
+        {
+          "word": "SAF",
+          "tag": "gold",
+          "startSec": 23.484,
+          "endSec": 23.713,
+          "startFrame": 705,
+          "endFrame": 711
+        },
+        {
+          "word": "journey",
+          "tag": "normal",
+          "startSec": 23.713,
+          "endSec": 24.247,
+          "startFrame": 711,
+          "endFrame": 727
+        },
+        {
+          "word": "progressed",
+          "tag": "normal",
+          "startSec": 24.247,
+          "endSec": 25.009,
+          "startFrame": 727,
+          "endFrame": 750
+        },
+        {
+          "word": "from",
+          "tag": "normal",
+          "startSec": 25.009,
+          "endSec": 25.314,
+          "startFrame": 750,
+          "endFrame": 759
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 25.314,
+          "endSec": 25.466,
+          "startFrame": 759,
+          "endFrame": 764
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 25.466,
+      "endSec": 28.058,
+      "startFrame": 764,
+      "endFrame": 842,
+      "words": [
+        {
+          "word": "demonstration",
+          "tag": "gold",
+          "startSec": 25.466,
+          "endSec": 26.457,
+          "startFrame": 764,
+          "endFrame": 794
+        },
+        {
+          "word": "flight",
+          "tag": "gold",
+          "startSec": 26.457,
+          "endSec": 26.914,
+          "startFrame": 794,
+          "endFrame": 807
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 26.914,
+          "endSec": 27.067,
+          "startFrame": 807,
+          "endFrame": 812
+        },
+        {
+          "word": "2018",
+          "tag": "cyan",
+          "startSec": 27.067,
+          "endSec": 27.372,
+          "startFrame": 812,
+          "endFrame": 821
+        },
+        {
+          "word": "to",
+          "tag": "normal",
+          "startSec": 27.372,
+          "endSec": 27.524,
+          "startFrame": 821,
+          "endFrame": 826
+        },
+        {
+          "word": "AirAsia",
+          "tag": "gold",
+          "startSec": 27.524,
+          "endSec": 28.058,
+          "startFrame": 826,
+          "endFrame": 842
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 28.058,
+      "endSec": 30.497,
+      "startFrame": 842,
+      "endFrame": 915,
+      "words": [
+        {
+          "word": "India's",
+          "tag": "gold",
+          "startSec": 28.058,
+          "endSec": 28.591,
+          "startFrame": 842,
+          "endFrame": 858
+        },
+        {
+          "word": "commercial",
+          "tag": "gold",
+          "startSec": 28.591,
+          "endSec": 29.353,
+          "startFrame": 858,
+          "endFrame": 881
+        },
+        {
+          "word": "flight",
+          "tag": "gold",
+          "startSec": 29.353,
+          "endSec": 29.811,
+          "startFrame": 881,
+          "endFrame": 894
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 29.811,
+          "endSec": 29.963,
+          "startFrame": 894,
+          "endFrame": 899
+        },
+        {
+          "word": "2023",
+          "tag": "cyan",
+          "startSec": 29.963,
+          "endSec": 30.268,
+          "startFrame": 899,
+          "endFrame": 908
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 30.268,
+          "endSec": 30.497,
+          "startFrame": 908,
+          "endFrame": 915
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 30.497,
+      "endSec": 33.241,
+      "startFrame": 915,
+      "endFrame": 997,
+      "words": [
+        {
+          "word": "an",
+          "tag": "normal",
+          "startSec": 30.497,
+          "endSec": 30.649,
+          "startFrame": 915,
+          "endFrame": 919
+        },
+        {
+          "word": "Air",
+          "tag": "gold",
+          "startSec": 30.649,
+          "endSec": 30.878,
+          "startFrame": 919,
+          "endFrame": 926
+        },
+        {
+          "word": "India\u2013IndianOil",
+          "tag": "gold",
+          "startSec": 30.878,
+          "endSec": 32.021,
+          "startFrame": 926,
+          "endFrame": 961
+        },
+        {
+          "word": "agreement",
+          "tag": "normal",
+          "startSec": 32.021,
+          "endSec": 32.707,
+          "startFrame": 961,
+          "endFrame": 981
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 32.707,
+          "endSec": 32.86,
+          "startFrame": 981,
+          "endFrame": 986
+        },
+        {
+          "word": "2025.",
+          "tag": "normal",
+          "startSec": 32.86,
+          "endSec": 33.241,
+          "startFrame": 986,
+          "endFrame": 997
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 33.841,
+      "endSec": 37.097,
+      "startFrame": 1015,
+      "endFrame": 1113,
+      "words": [
+        {
+          "word": "India's",
+          "tag": "normal",
+          "startSec": 33.841,
+          "endSec": 34.359,
+          "startFrame": 1015,
+          "endFrame": 1031
+        },
+        {
+          "word": "production",
+          "tag": "normal",
+          "startSec": 34.359,
+          "endSec": 35.099,
+          "startFrame": 1031,
+          "endFrame": 1053
+        },
+        {
+          "word": "potential",
+          "tag": "normal",
+          "startSec": 35.099,
+          "endSec": 35.765,
+          "startFrame": 1053,
+          "endFrame": 1073
+        },
+        {
+          "word": "includes",
+          "tag": "normal",
+          "startSec": 35.765,
+          "endSec": 36.357,
+          "startFrame": 1073,
+          "endFrame": 1091
+        },
+        {
+          "word": "84.76",
+          "tag": "cyan",
+          "startSec": 36.357,
+          "endSec": 36.727,
+          "startFrame": 1091,
+          "endFrame": 1102
+        },
+        {
+          "word": "crore",
+          "tag": "cyan",
+          "startSec": 36.727,
+          "endSec": 37.097,
+          "startFrame": 1102,
+          "endFrame": 1113
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 37.097,
+      "endSec": 38.873,
+      "startFrame": 1113,
+      "endFrame": 1166,
+      "words": [
+        {
+          "word": "litres",
+          "tag": "cyan",
+          "startSec": 37.097,
+          "endSec": 37.541,
+          "startFrame": 1113,
+          "endFrame": 1126
+        },
+        {
+          "word": "of",
+          "tag": "normal",
+          "startSec": 37.541,
+          "endSec": 37.689,
+          "startFrame": 1126,
+          "endFrame": 1131
+        },
+        {
+          "word": "annual",
+          "tag": "normal",
+          "startSec": 37.689,
+          "endSec": 38.133,
+          "startFrame": 1131,
+          "endFrame": 1144
+        },
+        {
+          "word": "SAF",
+          "tag": "gold",
+          "startSec": 38.133,
+          "endSec": 38.355,
+          "startFrame": 1144,
+          "endFrame": 1151
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 38.355,
+          "endSec": 38.577,
+          "startFrame": 1151,
+          "endFrame": 1157
+        },
+        {
+          "word": "over",
+          "tag": "normal",
+          "startSec": 38.577,
+          "endSec": 38.873,
+          "startFrame": 1157,
+          "endFrame": 1166
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 38.873,
+      "endSec": 41.463,
+      "startFrame": 1166,
+      "endFrame": 1244,
+      "words": [
+        {
+          "word": "750",
+          "tag": "cyan",
+          "startSec": 38.873,
+          "endSec": 39.095,
+          "startFrame": 1166,
+          "endFrame": 1173
+        },
+        {
+          "word": "million",
+          "tag": "cyan",
+          "startSec": 39.095,
+          "endSec": 39.613,
+          "startFrame": 1173,
+          "endFrame": 1188
+        },
+        {
+          "word": "tonnes",
+          "tag": "cyan",
+          "startSec": 39.613,
+          "endSec": 40.057,
+          "startFrame": 1188,
+          "endFrame": 1202
+        },
+        {
+          "word": "of",
+          "tag": "normal",
+          "startSec": 40.057,
+          "endSec": 40.205,
+          "startFrame": 1202,
+          "endFrame": 1206
+        },
+        {
+          "word": "available",
+          "tag": "normal",
+          "startSec": 40.205,
+          "endSec": 40.871,
+          "startFrame": 1206,
+          "endFrame": 1226
+        },
+        {
+          "word": "biomass.",
+          "tag": "normal",
+          "startSec": 40.871,
+          "endSec": 41.463,
+          "startFrame": 1226,
+          "endFrame": 1244
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 42.063,
+      "endSec": 45.423,
+      "startFrame": 1262,
+      "endFrame": 1363,
+      "words": [
+        {
+          "word": "India's",
+          "tag": "normal",
+          "startSec": 42.063,
+          "endSec": 42.682,
+          "startFrame": 1262,
+          "endFrame": 1280
+        },
+        {
+          "word": "indicative",
+          "tag": "normal",
+          "startSec": 42.682,
+          "endSec": 43.566,
+          "startFrame": 1280,
+          "endFrame": 1307
+        },
+        {
+          "word": "SAF",
+          "tag": "gold",
+          "startSec": 43.566,
+          "endSec": 43.831,
+          "startFrame": 1307,
+          "endFrame": 1315
+        },
+        {
+          "word": "blending",
+          "tag": "normal",
+          "startSec": 43.831,
+          "endSec": 44.538,
+          "startFrame": 1315,
+          "endFrame": 1336
+        },
+        {
+          "word": "targets",
+          "tag": "normal",
+          "startSec": 44.538,
+          "endSec": 45.157,
+          "startFrame": 1336,
+          "endFrame": 1355
+        },
+        {
+          "word": "are",
+          "tag": "normal",
+          "startSec": 45.157,
+          "endSec": 45.423,
+          "startFrame": 1355,
+          "endFrame": 1363
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 45.423,
+      "endSec": 46.219,
+      "startFrame": 1363,
+      "endFrame": 1387,
+      "words": [
+        {
+          "word": "1%",
+          "tag": "cyan",
+          "startSec": 45.423,
+          "endSec": 45.6,
+          "startFrame": 1363,
+          "endFrame": 1368
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 45.6,
+          "endSec": 45.776,
+          "startFrame": 1368,
+          "endFrame": 1373
+        },
+        {
+          "word": "2027,",
+          "tag": "cyan",
+          "startSec": 45.776,
+          "endSec": 46.219,
+          "startFrame": 1373,
+          "endFrame": 1387
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 46.219,
+      "endSec": 47.545,
+      "startFrame": 1387,
+      "endFrame": 1426,
+      "words": [
+        {
+          "word": "2%",
+          "tag": "cyan",
+          "startSec": 46.219,
+          "endSec": 46.395,
+          "startFrame": 1387,
+          "endFrame": 1392
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 46.395,
+          "endSec": 46.572,
+          "startFrame": 1392,
+          "endFrame": 1397
+        },
+        {
+          "word": "2028",
+          "tag": "cyan",
+          "startSec": 46.572,
+          "endSec": 46.926,
+          "startFrame": 1397,
+          "endFrame": 1408
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 46.926,
+          "endSec": 47.191,
+          "startFrame": 1408,
+          "endFrame": 1416
+        },
+        {
+          "word": "5%",
+          "tag": "cyan",
+          "startSec": 47.191,
+          "endSec": 47.368,
+          "startFrame": 1416,
+          "endFrame": 1421
+        },
+        {
+          "word": "by",
+          "tag": "normal",
+          "startSec": 47.368,
+          "endSec": 47.545,
+          "startFrame": 1421,
+          "endFrame": 1426
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 47.545,
+      "endSec": 47.987,
+      "startFrame": 1426,
+      "endFrame": 1440,
+      "words": [
+        {
+          "word": "2030,",
+          "tag": "cyan",
+          "startSec": 47.545,
+          "endSec": 47.987,
+          "startFrame": 1426,
+          "endFrame": 1440
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 47.987,
+      "endSec": 53.027,
+      "startFrame": 1440,
+      "endFrame": 1591,
+      "words": [
+        {
+          "word": "alongside",
+          "tag": "normal",
+          "startSec": 47.987,
+          "endSec": 48.783,
+          "startFrame": 1440,
+          "endFrame": 1463
+        },
+        {
+          "word": "international",
+          "tag": "normal",
+          "startSec": 48.783,
+          "endSec": 49.932,
+          "startFrame": 1463,
+          "endFrame": 1498
+        },
+        {
+          "word": "aviation",
+          "tag": "normal",
+          "startSec": 49.932,
+          "endSec": 50.64,
+          "startFrame": 1498,
+          "endFrame": 1519
+        },
+        {
+          "word": "sustainability",
+          "tag": "normal",
+          "startSec": 50.64,
+          "endSec": 51.878,
+          "startFrame": 1519,
+          "endFrame": 1556
+        },
+        {
+          "word": "requirements.",
+          "tag": "normal",
+          "startSec": 51.878,
+          "endSec": 53.027,
+          "startFrame": 1556,
+          "endFrame": 1591
+        }
+      ]
+    },
+    {
+      "sceneId": "scene7",
+      "startSec": 53.627,
+      "endSec": 56.114,
+      "startFrame": 1609,
+      "endFrame": 1683,
+      "words": [
+        {
+          "word": "IndianOil",
+          "tag": "gold",
+          "startSec": 53.627,
+          "endSec": 54.285,
+          "startFrame": 1609,
+          "endFrame": 1629
+        },
+        {
+          "word": "is",
+          "tag": "normal",
+          "startSec": 54.285,
+          "endSec": 54.432,
+          "startFrame": 1629,
+          "endFrame": 1633
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 54.432,
+          "endSec": 54.578,
+          "startFrame": 1633,
+          "endFrame": 1637
+        },
+        {
+          "word": "Maharatna",
+          "tag": "gold",
+          "startSec": 54.578,
+          "endSec": 55.236,
+          "startFrame": 1637,
+          "endFrame": 1657
+        },
+        {
+          "word": "public",
+          "tag": "normal",
+          "startSec": 55.236,
+          "endSec": 55.675,
+          "startFrame": 1657,
+          "endFrame": 1670
+        },
+        {
+          "word": "sector",
+          "tag": "normal",
+          "startSec": 55.675,
+          "endSec": 56.114,
+          "startFrame": 1670,
+          "endFrame": 1683
+        }
+      ]
+    },
+    {
+      "sceneId": "scene7",
+      "startSec": 56.114,
+      "endSec": 58.601,
+      "startFrame": 1683,
+      "endFrame": 1758,
+      "words": [
+        {
+          "word": "enterprise",
+          "tag": "normal",
+          "startSec": 56.114,
+          "endSec": 56.846,
+          "startFrame": 1683,
+          "endFrame": 1705
+        },
+        {
+          "word": "headquartered",
+          "tag": "normal",
+          "startSec": 56.846,
+          "endSec": 57.797,
+          "startFrame": 1705,
+          "endFrame": 1734
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 57.797,
+          "endSec": 57.943,
+          "startFrame": 1734,
+          "endFrame": 1738
+        },
+        {
+          "word": "New",
+          "tag": "gold",
+          "startSec": 57.943,
+          "endSec": 58.162,
+          "startFrame": 1738,
+          "endFrame": 1745
+        },
+        {
+          "word": "Delhi,",
+          "tag": "gold",
+          "startSec": 58.162,
+          "endSec": 58.601,
+          "startFrame": 1745,
+          "endFrame": 1758
+        }
+      ]
+    },
+    {
+      "sceneId": "scene7",
+      "startSec": 58.601,
+      "endSec": 60.723,
+      "startFrame": 1758,
+      "endFrame": 1822,
+      "words": [
+        {
+          "word": "established",
+          "tag": "normal",
+          "startSec": 58.601,
+          "endSec": 59.406,
+          "startFrame": 1758,
+          "endFrame": 1782
+        },
+        {
+          "word": "on",
+          "tag": "normal",
+          "startSec": 59.406,
+          "endSec": 59.552,
+          "startFrame": 1782,
+          "endFrame": 1787
+        },
+        {
+          "word": "1",
+          "tag": "cyan",
+          "startSec": 59.552,
+          "endSec": 59.699,
+          "startFrame": 1787,
+          "endFrame": 1791
+        },
+        {
+          "word": "September",
+          "tag": "normal",
+          "startSec": 59.699,
+          "endSec": 60.357,
+          "startFrame": 1791,
+          "endFrame": 1811
+        },
+        {
+          "word": "1964.",
+          "tag": "normal",
+          "startSec": 60.357,
+          "endSec": 60.723,
+          "startFrame": 1811,
+          "endFrame": 1822
+        }
+      ]
+    },
+    {
+      "sceneId": "scene8",
+      "startSec": 61.273,
+      "endSec": 63.679,
+      "startFrame": 1838,
+      "endFrame": 1910,
+      "words": [
+        {
+          "word": "Follow",
+          "tag": "normal",
+          "startSec": 61.273,
+          "endSec": 61.634,
+          "startFrame": 1838,
+          "endFrame": 1849
+        },
+        {
+          "word": "CareersCloud",
+          "tag": "gold",
+          "startSec": 61.634,
+          "endSec": 62.356,
+          "startFrame": 1849,
+          "endFrame": 1871
+        },
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 62.356,
+          "endSec": 62.536,
+          "startFrame": 1871,
+          "endFrame": 1876
+        },
+        {
+          "word": "more",
+          "tag": "normal",
+          "startSec": 62.536,
+          "endSec": 62.777,
+          "startFrame": 1876,
+          "endFrame": 1883
+        },
+        {
+          "word": "current",
+          "tag": "normal",
+          "startSec": 62.777,
+          "endSec": 63.198,
+          "startFrame": 1883,
+          "endFrame": 1896
+        },
+        {
+          "word": "affairs.",
+          "tag": "normal",
+          "startSec": 63.198,
+          "endSec": 63.679,
+          "startFrame": 1896,
+          "endFrame": 1910
+        }
+      ]
+    }
+  ]
+}

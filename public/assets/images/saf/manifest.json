@@ -1,0 +1,98 @@
+{
+  "igi_airport": {
+    "file": "igi_airport.jpg",
+    "title": "File:Inside Terminal 3 at Indira Gandhi International Airport.JPG",
+    "width": 1920,
+    "height": 1440,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Inside_Terminal_3_at_Indira_Gandhi_International_Airport.JPG/1920px-Inside_Terminal_3_at_Indira_Gandhi_International_Airport.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "iocl_corporate": {
+    "file": "iocl_corporate.jpg",
+    "title": "File:Indian oil Petrol Pump in Marthandam.jpg",
+    "width": 1920,
+    "height": 2560,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Indian_oil_Petrol_Pump_in_Marthandam.jpg/1920px-Indian_oil_Petrol_Pump_in_Marthandam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "iocl_logo": {
+    "file": "iocl_logo.png",
+    "title": "File:Indian Oil Logo.svg",
+    "width": 960,
+    "height": 1148,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Indian_Oil_Logo.svg/960px-Indian_Oil_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "flag_india": {
+    "file": "flag_india.png",
+    "title": "File:Flag of India.svg",
+    "width": 960,
+    "height": 640,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/960px-Flag_of_India.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "flag_uk": {
+    "file": "flag_uk.png",
+    "title": "File:Flag of the United Kingdom.svg",
+    "width": 960,
+    "height": 576,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/960px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "flag_eu": {
+    "file": "flag_eu.png",
+    "title": "File:Flag of Europe.svg",
+    "width": 960,
+    "height": 640,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/960px-Flag_of_Europe.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "air_india_hero": {
+    "file": "air_india_hero.jpg",
+    "title": "File:VT-AL? B777 AIC FLT 380 (4508243756).jpg",
+    "width": 1024,
+    "height": 683
+  },
+  "air_india_flight": {
+    "file": "air_india_flight.jpg",
+    "title": "File:Planes on the apron at Heathrow Terminal 3.jpg",
+    "width": 1500,
+    "height": 1999
+  },
+  "london_heathrow": {
+    "file": "london_heathrow.jpg",
+    "title": "File:Cecil Shadbolt collection - 54 - An aerial view showing Stonebridge Road, Stamford Hill, and Seven Sisters Curve, part of the Tottenham and Hampstead Junction Railway, taken from 2000ft.jpg",
+    "width": 512,
+    "height": 512
+  },
+  "jet_engine": {
+    "file": "jet_engine.jpg",
+    "title": "File:General Electric GEnx at Paris Air Show 2013.jpg",
+    "width": 1920,
+    "height": 2560
+  },
+  "panipat_refinery": {
+    "file": "panipat_refinery.jpg",
+    "title": "File:High flames in sky.jpg",
+    "width": 1920,
+    "height": 1440
+  },
+  "saf_biofuel_lab": {
+    "file": "saf_biofuel_lab.jpg",
+    "title": "File:111 DAS Jatropha curcas x integerrima (4635603714).jpg",
+    "width": 652,
+    "height": 1024
+  },
+  "biomass_field": {
+    "file": "biomass_field.jpg",
+    "title": "File:Eucalyptus and wheat.jpg",
+    "width": 1920,
+    "height": 3413
+  },
+  "green_aviation": {
+    "file": "green_aviation.jpg",
+    "title": "File:Wind farms, India (2016).jpg",
+    "width": 1728,
+    "height": 3072
+  },
+  "sunset_aircraft": {
+    "file": "sunset_aircraft.jpg",
+    "title": "File:120619-F-AH628-647 (7448842640).jpg",
+    "width": 1920,
+    "height": 1553
+  }
+}

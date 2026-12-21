@@ -37,10 +37,22 @@ import cmGovernorsManifest from "./data/cmGovernorsManifest.json";
 import { GaganyaanVideo, GAGANYAAN_MANIFEST } from "./GaganyaanVideo";
 import { PLFSVideo } from "./PLFSVideo";
 import plfsManifest from "./data/plfsAudioManifest.json";
+import { AirIndiaSafVideo } from "./AirIndiaSafVideo";
+import safManifest from "./data/safAudioManifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="AirIndia-IOCL-SAF-2026">
+        <Composition
+          id="AirIndiaIOCLSAF2026"
+          component={AirIndiaSafVideo}
+          durationInFrames={safManifest.totalFrames}
+          fps={safManifest.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
       <Folder name="PLFS-Nov-2026">
         <Composition
           id="PLFSNov2026"
