@@ -1,0 +1,10 @@
+{
+  "name": "Andrew",
+  "language": "en-IN",
+  "engine": "edge",
+  "edge_voice": "en-US-AndrewNeural",
+  "rate": "-4%",
+  "pitch": "+0Hz",
+  "gender": "male",
+  "sample": "Here is today's current affairs update, explained clearly for competitive exam aspirants."
+}

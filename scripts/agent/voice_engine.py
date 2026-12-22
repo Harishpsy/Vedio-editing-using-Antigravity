@@ -1,5 +1,6 @@
 """Reusable Shashmitha F5-TTS voiceover, dynamic timing, and progressive subtitle engine."""
 
+import asyncio
 import json
 import os
 import re
@@ -65,6 +66,22 @@ def _normalize_rms(wav_path: str, target_rms: float = 0.088) -> None:
         w.writeframes(out_pcm.tobytes())
 
 
+def _edge_tts_to_wav(text: str, voice: str, rate: str, pitch: str, mp3_path: str, wav_path: str, ffmpeg_exe: str) -> None:
+    import edge_tts
+
+    async def _run() -> None:
+        communicate = edge_tts.Communicate(text, voice=voice, rate=rate or "+0%", pitch=pitch or "+0Hz")
+        await communicate.save(mp3_path)
+
+    asyncio.run(_run())
+    subprocess.run(
+        [ffmpeg_exe, "-y", "-i", mp3_path, "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", wav_path],
+        check=True,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+
+
 def _get_f5_model(model_name: str):
     if model_name in _F5_MODEL_CACHE:
         return _F5_MODEL_CACHE[model_name]
@@ -123,7 +140,7 @@ def _word_timings(
     raw_words = text.split()
     weights = []
     for w in raw_words:
-        base = max(1.0, len(re.sub(r"[^A-Za-z0-9]", "", w)) * 0.65 + 1.2)
+        base = max(1.0, len(re.sub(r"[^\w]", "", w, flags=re.UNICODE)) * 0.65 + 1.2)
         if w.endswith((".", "!", "?")):
             base += 2.6
         elif w.endswith((",", ";", ":")):
@@ -131,12 +148,12 @@ def _word_timings(
         weights.append(base)
     total_w = sum(weights) or 1.0
 
-    clean_words = [re.sub(r"[^a-z0-9'’\-]", "", w.lower()) for w in raw_words]
+    clean_words = [re.sub(r"[^\w'’\-]", "", w.lower(), flags=re.UNICODE) for w in raw_words]
     tags = ["normal"] * len(raw_words)
 
     def mark(phrases: List[str], tag_name: str) -> None:
         for phrase in phrases:
-            toks = [re.sub(r"[^a-z0-9'’\-]", "", t.lower()) for t in phrase.split()]
+            toks = [re.sub(r"[^\w'’\-]", "", t.lower(), flags=re.UNICODE) for t in phrase.split()]
             plen = len(toks)
             if plen == 0:
                 continue
@@ -213,13 +230,20 @@ def build_audio_and_manifest(
     with open(os.path.join(voice_dir, "voice_config.json"), "r", encoding="utf-8") as f:
         vcfg = json.load(f)
 
-    ref_10s = os.path.join(voice_dir, vcfg["ref_file"])
-    ref_raw = os.path.join(voice_dir, vcfg["raw_file"])
-    ref_voice = ref_10s if os.path.exists(ref_10s) else ref_raw
-    ref_text = vcfg["ref_text"]
-    speed = float(vcfg.get("recommended_params", {}).get("speed", 0.96))
-    seed = int(vcfg.get("recommended_params", {}).get("seed", 42))
-    model_name = vcfg.get("model", "F5TTS_v1_Base")
+    engine = str(vcfg.get("engine") or "f5").lower()
+    ref_voice = ""
+    ref_text = ""
+    speed = 0.96
+    seed = 42
+    model_name = "F5TTS_v1_Base"
+    if engine != "edge":
+        ref_10s = os.path.join(voice_dir, vcfg.get("ref_file") or "")
+        ref_raw = os.path.join(voice_dir, vcfg.get("raw_file") or "")
+        ref_voice = ref_10s if os.path.exists(ref_10s) else ref_raw
+        ref_text = vcfg["ref_text"]
+        speed = float(vcfg.get("recommended_params", {}).get("speed", 0.96))
+        seed = int(vcfg.get("recommended_params", {}).get("seed", 42))
+        model_name = vcfg.get("model", "F5TTS_v1_Base")
 
     audio_dir = os.path.join(root_dir, "public", "assets", "audio", slug)
     out_dir = os.path.join(root_dir, "output", slug)
@@ -259,29 +283,55 @@ def build_audio_and_manifest(
             continue
 
         wav_path = os.path.join(audio_dir, f"seg_{sid}.wav")
+        voice_stamp = os.path.join(audio_dir, f"seg_{sid}.voice")
         if dry_run:
             est_dur = max(2.2, len(vo_text.split()) / 2.4)
             _save_wav(wav_path, np.zeros(int(est_dur * SR), dtype=np.float64))
             print(f"[dry-run] {sid}: estimated {est_dur:.2f}s", flush=True)
         else:
-            if not (os.path.exists(wav_path) and os.path.getsize(wav_path) > 10_000):
-                model, device = _get_f5_model(model_name)
-                nfe = 24 if device == "cuda" else 12
-                raw_wav = wav_path.replace(".wav", ".raw.wav")
-                print(f"[tts] {sid}: {vo_text[:60]}...", flush=True)
-                model.infer(
-                    ref_file=ref_voice,
-                    ref_text=ref_text,
-                    gen_text=vo_text,
-                    file_wave=raw_wav,
-                    speed=speed,
-                    nfe_step=nfe,
-                    seed=seed,
-                    cfg_strength=2.0,
-                )
-                _clean_wav(ffmpeg_exe, raw_wav, wav_path)
-                if os.path.exists(raw_wav):
-                    os.remove(raw_wav)
+            cached_voice = ""
+            if os.path.exists(voice_stamp):
+                with open(voice_stamp, "r", encoding="utf-8") as vf:
+                    cached_voice = vf.read().strip()
+            cache_ok = os.path.exists(wav_path) and os.path.getsize(wav_path) > 10_000 and cached_voice == profile
+            if not cache_ok:
+                print(f"[tts] {sid} [{profile}]: {vo_text[:60]}...", flush=True)
+                if engine == "edge":
+                    mp3_path = wav_path.replace(".wav", ".mp3")
+                    raw_wav = wav_path.replace(".wav", ".raw.wav")
+                    _edge_tts_to_wav(
+                        vo_text,
+                        vcfg.get("edge_voice"),
+                        vcfg.get("rate") or "+0%",
+                        vcfg.get("pitch") or "+0Hz",
+                        mp3_path,
+                        raw_wav,
+                        ffmpeg_exe,
+                    )
+                    _clean_wav(ffmpeg_exe, raw_wav, wav_path)
+                    if os.path.exists(raw_wav):
+                        os.remove(raw_wav)
+                    if os.path.exists(mp3_path):
+                        os.remove(mp3_path)
+                else:
+                    model, device = _get_f5_model(model_name)
+                    nfe = 24 if device == "cuda" else 12
+                    raw_wav = wav_path.replace(".wav", ".raw.wav")
+                    model.infer(
+                        ref_file=ref_voice,
+                        ref_text=ref_text,
+                        gen_text=vo_text,
+                        file_wave=raw_wav,
+                        speed=speed,
+                        nfe_step=nfe,
+                        seed=seed,
+                        cfg_strength=2.0,
+                    )
+                    _clean_wav(ffmpeg_exe, raw_wav, wav_path)
+                    if os.path.exists(raw_wav):
+                        os.remove(raw_wav)
+                with open(voice_stamp, "w", encoding="utf-8") as vf:
+                    vf.write(profile)
             else:
                 print(f"[skip] reusing cached {os.path.basename(wav_path)}", flush=True)
             _normalize_rms(wav_path, target_rms=0.088)

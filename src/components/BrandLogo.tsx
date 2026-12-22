@@ -1,5 +1,6 @@
 import React from "react";
 import { Img, staticFile } from "remotion";
+import { BrandKit, DEFAULT_BRAND } from "../theme/brandKit";
 
 export const BRAND_LOGO_PATHS = {
   dark: "assets/images/Final Logo Svg white (1).svg",
@@ -15,10 +16,14 @@ export interface BrandLogoProps {
   width?: number | string;
   shadow?: boolean;
   style?: React.CSSProperties;
+  brand?: BrandKit | null;
 }
 
+const isDefaultCareersCloud = (brand?: BrandKit | null) =>
+  !brand?.name || brand.name.trim().toLowerCase() === "careerscloud";
+
 /**
- * Common CareersCloud official logo component for all videos, thumbnails, and generated images.
+ * Official logo component. Defaults to CareersCloud, and can render a customer brand kit.
  */
 export const BrandLogo: React.FC<BrandLogoProps> = ({
   variant = "dark",
@@ -26,11 +31,41 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   width = "auto",
   shadow = true,
   style,
+  brand,
 }) => {
+  const customSrc = variant === "light" ? brand?.logoLight || brand?.logoDark : brand?.logoDark || brand?.logoLight;
+  const useDefaultLogo = !customSrc && isDefaultCareersCloud(brand);
+  const src = customSrc || (useDefaultLogo ? BRAND_LOGO_PATHS[variant] : undefined);
+  const label = brand?.name?.trim() || DEFAULT_BRAND.name;
+
+  if (!src) {
+    return (
+      <div
+        style={{
+          height,
+          width: width === "auto" ? undefined : width,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          color: "#FFFFFF",
+          fontFamily: "'Segoe UI', 'Inter', Arial, sans-serif",
+          fontWeight: 900,
+          fontSize: typeof height === "number" ? Math.max(22, Math.round(height * 0.38)) : 28,
+          letterSpacing: 1.4,
+          textTransform: "uppercase",
+          textShadow: shadow ? "0 6px 18px rgba(0, 0, 0, 0.75)" : undefined,
+          ...style,
+        }}
+      >
+        {label}
+      </div>
+    );
+  }
+
   return (
     <Img
-      src={staticFile(BRAND_LOGO_PATHS[variant])}
-      alt="CareersCloud Official Logo"
+      src={staticFile(src)}
+      alt={`${label} Official Logo`}
       style={{
         height,
         width,
@@ -55,10 +90,11 @@ export interface BrandWatermarkProps {
   shadow?: boolean;
   opacity?: number;
   zIndex?: number;
+  brand?: BrandKit | null;
 }
 
 /**
- * Standard top/bottom watermark bar with the common CareersCloud logo and optional label.
+ * Standard top/bottom watermark bar with the brand logo and optional label.
  */
 export const BrandWatermark: React.FC<BrandWatermarkProps> = ({
   variant = "dark",
@@ -73,10 +109,11 @@ export const BrandWatermark: React.FC<BrandWatermarkProps> = ({
   shadow = false,
   opacity = 0.9,
   zIndex = 32,
+  brand,
 }) => {
   const logoEl = (
     <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-      <BrandLogo variant={variant} height={logoHeight} shadow={shadow} />
+      <BrandLogo variant={variant} height={logoHeight} shadow={shadow} brand={brand} />
     </div>
   );
 

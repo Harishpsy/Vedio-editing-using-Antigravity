@@ -26,6 +26,13 @@ def validate_spec(spec: Dict[str, Any]) -> None:
         if req not in spec:
             errors.append(f"Missing required top-level field: '{req}'")
 
+    brand = spec.get("brand")
+    if brand is not None:
+        if not isinstance(brand, dict):
+            errors.append("'brand' must be an object when provided.")
+        elif not str(brand.get("name") or "").strip():
+            errors.append("'brand.name' is required when a brand kit is provided.")
+
     slug = spec.get("slug", "")
     if not isinstance(slug, str) or not slug.strip() or " " in slug:
         errors.append("'slug' must be a non-empty string with no spaces (use hyphens).")

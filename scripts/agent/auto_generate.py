@@ -29,8 +29,96 @@ if SCRIPT_DIR not in sys.path:
 from schema import SpecValidationError, validate_spec
 from themes import VALID_TEMPLATES, VALID_THEMES
 
-SYSTEM_INSTRUCTION = f"""You are the CareersCloud Current Affairs Video Producer.
-Convert the provided topic text and/or news infographic image into a complete, strictly valid JSON object matching the `video_spec.json` format for our 9:16 vertical news documentary pipeline.
+def _video_type_profile(video_type: str = "current_affairs") -> Dict[str, str]:
+    profiles = {
+        "current_affairs": {
+            "role": "Current Affairs Video Producer",
+            "intro_title": "CURRENT AFFAIRS",
+            "intro_subtitle": "EXPLAINED",
+            "cta": "FOR MORE CURRENT AFFAIRS",
+            "tone": "Indian competitive exam aspirants",
+        },
+        "explainer": {
+            "role": "Explainer Video Producer",
+            "intro_title": "EXPLAINER",
+            "intro_subtitle": "MADE SIMPLE",
+            "cta": "FOR MORE EXPLAINERS",
+            "tone": "curious learners",
+        },
+        "announcement": {
+            "role": "Announcement Video Producer",
+            "intro_title": "ANNOUNCEMENT",
+            "intro_subtitle": "JUST IN",
+            "cta": "FOR MORE UPDATES",
+            "tone": "a general audience",
+        },
+        "promo": {
+            "role": "Promo Video Producer",
+            "intro_title": "FEATURED",
+            "intro_subtitle": "FROM OUR STUDIO",
+            "cta": "JOIN US TODAY",
+            "tone": "prospective students or customers",
+        },
+        "documentary": {
+            "role": "Documentary Video Producer",
+            "intro_title": "DOCUMENTARY",
+            "intro_subtitle": "A SHORT FILM",
+            "cta": "FOR MORE STORIES",
+            "tone": "a general audience",
+        },
+        "tutorial": {
+            "role": "How-to Video Producer",
+            "intro_title": "HOW TO",
+            "intro_subtitle": "STEP BY STEP",
+            "cta": "FOR MORE HOW-TO VIDEOS",
+            "tone": "people following a tutorial",
+        },
+        "event": {
+            "role": "Event Recap Video Producer",
+            "intro_title": "EVENT RECAP",
+            "intro_subtitle": "HIGHLIGHTS",
+            "cta": "FOR MORE EVENT RECAPS",
+            "tone": "attendees and followers",
+        },
+        "general": {
+            "role": "Short-form Video Producer",
+            "intro_title": "BRIEFREEL",
+            "intro_subtitle": "YOUR STORY",
+            "cta": "FOR MORE VIDEOS",
+            "tone": "a general audience",
+        },
+    }
+    return profiles.get(video_type) or profiles["current_affairs"]
+
+
+def build_system_instruction(
+    brand_name: str = "CareersCloud",
+    language: str = "en",
+    voice_profile: str = "en-neerja",
+    video_type: str = "current_affairs",
+) -> str:
+    follow_title = f"FOLLOW {brand_name.upper()}"
+    profile = _video_type_profile(video_type)
+    if language == "ta":
+        voice_rule = (
+            "Write EVERY voiceover field in natural spoken Tamil. Keep names, dates, and key terms accurate. "
+            "On-screen titles may stay concise English or Tamil, but narration and closing voiceover must be Tamil."
+        )
+        closing_vo = (
+            f"{brand_name} உடன் மேலும் நடப்பு நிகழ்வுகளுக்கு பின்தொடருங்கள்."
+            if video_type == "current_affairs"
+            else f"{brand_name} உடன் மேலும் வீடியோக்களுக்கு பின்தொடருங்கள்."
+        )
+    else:
+        voice_rule = f"Write crisp, natural English voiceover sentences suitable for {profile['tone']}. Avoid abbreviations that read poorly aloud inside voiceover."
+        closing_vo = (
+            f"Follow {brand_name} for more current affairs."
+            if video_type == "current_affairs"
+            else f"Follow {brand_name} for more videos."
+        )
+    return f"""You are the {brand_name} {profile['role']}.
+Convert the provided topic text and/or source image into a complete, strictly valid JSON object matching the `video_spec.json` format for our 9:16 vertical short-form video pipeline.
+The selected video type is "{video_type}". Match the intro, tone, scene emphasis, and closing CTA to that type. Current affairs is only one possible type.
 
 STRICT RULES:
 1. Preserve EVERY important fact, name, date, number, office, and Static GK point from the input. Do NOT invent facts or alter numbers.
@@ -39,7 +127,8 @@ STRICT RULES:
    - "slug": lowercase hyphenated URL-safe string (e.g. "india-budget-2026")
    - "title": concise title
    - "fps": 30
-   - "voice_profile": "shashmitha"
+   - "voice_profile": "{voice_profile}"
+   - "language": "{language}"
    - "keywords": {{ "gold": [...exam-relevant names/dates/places/currencies/titles...], "cyan": [...figures/counts/years/percentages...] }}
    - "assets": object mapping short snake_case asset keys to {{ "queries": ["clear Wikimedia Commons search query 1", "fallback query 2"], "skip": ["logo", "map", "cartoon", "watermark"] }}
    - "scenes": ordered array of 6-8 scenes
@@ -48,13 +137,16 @@ STRICT RULES:
    IMPORTANT: Assign a DIFFERENT content-driven "theme" to consecutive scenes so the video never looks flat or repetitive.
 6. Every asset key referenced in any scene ("bgAsset", "bgAssets", "heroAsset", "accentAsset", comparison.left/right.asset, facts[].asset) MUST exist in top-level "assets".
 7. Structure:
-   - First scene MUST use template "intro", title "CURRENT AFFAIRS", subtitle "EXPLAINED", durationSec 3.8, NO voiceover.
-   - Include template "headline" for the lead breaking news story with voiceover.
+   - First scene MUST use template "intro", title "{profile['intro_title']}", subtitle "{profile['intro_subtitle']}", durationSec 3.8, NO voiceover.
+   - Include template "headline" for the lead story with voiceover.
    - Include appropriate middle scenes ("overview", "metrics_comparison", "process_steps", "timeline_bio") covering all facts with natural conversational voiceover sentences.
-   - Include template "static_gk" (3 facts with asset keys) whenever static GK / country / institution facts are present.
-   - Last scene MUST use template "closing", theme "closing_finale", title "FOLLOW CAREERSCLOUD", ctaText "FOR MORE CURRENT AFFAIRS", tailPad 1.65, voiceover "Follow CareersCloud for more current affairs."
-8. Write crisp, natural English voiceover sentences suitable for Indian competitive exam aspirants. Avoid abbreviations that read poorly aloud inside voiceover.
+   - Include template "static_gk" (3 facts with asset keys) whenever key facts, institutions, or takeaways are present. For how-to videos, prefer "process_steps".
+   - Last scene MUST use template "closing", theme "closing_finale", title "{follow_title}", ctaText "{profile['cta']}", tailPad 1.65, voiceover "{closing_vo}"
+8. {voice_rule}
 """
+
+
+SYSTEM_INSTRUCTION = build_system_instruction()
 
 
 def _slugify(text: str) -> str:
@@ -79,11 +171,72 @@ def _load_dotenv(root_dir: str) -> None:
                 os.environ[k] = v
 
 
+def apply_brand(spec: Dict[str, Any], brand: Optional[Dict[str, Any]]) -> Dict[str, Any]:
+    if not brand:
+        return spec
+    name = str(brand.get("name") or "CareersCloud").strip() or "CareersCloud"
+    video_type = str(spec.get("video_type") or "current_affairs")
+    profile = _video_type_profile(video_type)
+    brand_cta = str(brand.get("ctaText") or "").strip()
+    current_affairs_ctas = {"FOR MORE CURRENT AFFAIRS", "FOR DAILY CURRENT AFFAIRS", "FOR DAILY EXAM UPDATES"}
+    if video_type != "current_affairs" and (not brand_cta or brand_cta in current_affairs_ctas):
+        cta_text = profile["cta"]
+    else:
+        cta_text = brand_cta or profile["cta"]
+    kit = {
+        "name": name,
+        "followTitle": brand.get("followTitle") or f"FOLLOW {name.upper()}",
+        "ctaText": cta_text,
+        "ctaButton": brand.get("ctaButton") or "SUBSCRIBE • LIKE • SHARE",
+        "accent": brand.get("accent") or "#FCD34D",
+    }
+    logo_dark = brand.get("logoDark") or brand.get("logo_dark")
+    logo_light = brand.get("logoLight") or brand.get("logo_light")
+    if logo_dark:
+        kit["logoDark"] = logo_dark
+    if logo_light:
+        kit["logoLight"] = logo_light
+    spec["brand"] = kit
+    spec["video_type"] = video_type
+    keywords = spec.setdefault("keywords", {})
+    gold = list(keywords.get("gold") or [])
+    if name not in gold:
+        gold.insert(0, name)
+    keywords["gold"] = gold
+    scenes = spec.get("scenes") or []
+    if scenes:
+        intro = scenes[0]
+        if intro.get("template") == "intro":
+            intro["dateBadge"] = intro.get("dateBadge") or f"{name.upper()} • {profile['intro_title']}"
+        closing = scenes[-1]
+        if closing.get("template") == "closing":
+            closing["title"] = spec["brand"]["followTitle"]
+            closing["ctaText"] = spec["brand"]["ctaText"]
+            closing["ctaButton"] = spec["brand"]["ctaButton"]
+            if str(spec.get("language") or "en") == "ta":
+                closing["voiceover"] = (
+                    f"{name} உடன் மேலும் நடப்பு நிகழ்வுகளுக்கு பின்தொடருங்கள்."
+                    if video_type == "current_affairs"
+                    else f"{name} உடன் மேலும் வீடியோக்களுக்கு பின்தொடருங்கள்."
+                )
+            else:
+                closing["voiceover"] = (
+                    f"Follow {name} for more current affairs."
+                    if video_type == "current_affairs"
+                    else f"Follow {name} for more videos."
+                )
+    return spec
+
+
 def _call_gemini(
     topic: Optional[str],
     image_path: Optional[str],
     model: str,
     retry_error: Optional[str] = None,
+    brand_name: str = "CareersCloud",
+    language: str = "en",
+    voice_profile: str = "en-neerja",
+    video_type: str = "current_affairs",
 ) -> Dict[str, Any]:
     _load_dotenv(ROOT_DIR)
     api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
@@ -123,7 +276,12 @@ def _call_gemini(
         model=model,
         contents=contents,
         config=types.GenerateContentConfig(
-            system_instruction=SYSTEM_INSTRUCTION,
+            system_instruction=build_system_instruction(
+                brand_name,
+                language=language,
+                voice_profile=voice_profile,
+                video_type=video_type,
+            ),
             response_mime_type="application/json",
             temperature=0.3,
         ),
@@ -149,7 +307,24 @@ def main() -> None:
     parser.add_argument("--skip-previews", action="store_true", help="Skip preview stills when running pipeline")
     parser.add_argument("--dry-run-audio", action="store_true", help="Pass --dry-run-audio to pipeline")
     parser.add_argument("--voice-profile", default=None, help="Optional voice profile under voices/")
+    parser.add_argument("--brand-file", default=None, help="Optional JSON brand kit for customer-branded videos")
+    parser.add_argument("--language", default="en", choices=["en", "ta"], help="Voiceover language")
+    parser.add_argument(
+        "--video-type",
+        default="current_affairs",
+        choices=["current_affairs", "explainer", "announcement", "promo", "documentary", "tutorial", "event", "general"],
+        help="Video format / storyboard style",
+    )
     args = parser.parse_args()
+
+    brand: Optional[Dict[str, Any]] = None
+    if args.brand_file:
+        brand_path = args.brand_file if os.path.isabs(args.brand_file) else os.path.join(ROOT_DIR, args.brand_file)
+        with open(brand_path, "r", encoding="utf-8") as f:
+            brand = json.load(f)
+    brand_name = str((brand or {}).get("name") or "CareersCloud")
+    language = args.language if args.language in ("en", "ta") else "en"
+    voice_profile = args.voice_profile or ("ta-pallavi" if language == "ta" else "en-neerja")
 
     if not args.topic and not args.image:
         parser.error("Provide at least one of --topic or --image.")
@@ -159,11 +334,24 @@ def main() -> None:
     for attempt in range(2):
         print(f"[gemini] Generating video_spec.json (attempt {attempt + 1}/2, model={args.model})...", flush=True)
         try:
-            candidate = _call_gemini(args.topic, args.image, args.model, retry_error=last_err)
+            candidate = _call_gemini(
+                args.topic,
+                args.image,
+                args.model,
+                retry_error=last_err,
+                brand_name=brand_name,
+                language=language,
+                voice_profile=voice_profile,
+                video_type=args.video_type,
+            )
             if args.slug:
                 candidate["slug"] = _slugify(args.slug)
             elif "slug" in candidate:
                 candidate["slug"] = _slugify(str(candidate["slug"]))
+            candidate["language"] = language
+            candidate["voice_profile"] = voice_profile
+            candidate["video_type"] = args.video_type
+            apply_brand(candidate, brand)
             validate_spec(candidate)
             spec = candidate
             break
@@ -205,7 +393,7 @@ def main() -> None:
         notify_channel_video(
             ROOT_DIR,
             final_mp4,
-            caption=f"✅ {spec.get('title', slug)} — CareersCloud Current Affairs",
+            caption=f"✅ {spec.get('title', slug)} — {brand_name} Current Affairs",
             srt_path=srt_path,
         )
     except Exception:

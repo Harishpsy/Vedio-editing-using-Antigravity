@@ -1,0 +1,1009 @@
+{
+  "spec": {
+    "slug": "isro-successfully-launched-a-climate-obser-57cb22",
+    "title": "ISRO successfully launched a climate observation satellite. Date: 22 December 2026. Static",
+    "fps": 30,
+    "voice_profile": "ta-kumar",
+    "language": "ta",
+    "keywords": {
+      "gold": [
+        "Demo Institute",
+        "ISRO",
+        "India",
+        "2026"
+      ],
+      "cyan": [
+        "2026"
+      ]
+    },
+    "assets": {
+      "hero_landmark": {
+        "queries": [
+          "ISRO launched a climate observation satellite Date 22",
+          "ISRO launched a climate observation satellite Date 22 India",
+          "India Gate New Delhi"
+        ],
+        "skip": [
+          "logo",
+          "map",
+          "cartoon"
+        ]
+      },
+      "parliament": {
+        "queries": [
+          "New Parliament Building India",
+          "Sansad Bhavan New Delhi"
+        ],
+        "skip": [
+          "logo"
+        ]
+      },
+      "topic_visual": {
+        "queries": [
+          "ISRO launched a climate observation satellite Date 22",
+          "ISRO launched a climate observation satellite Date 22 India",
+          "New Delhi government building"
+        ],
+        "skip": [
+          "logo",
+          "cartoon",
+          "watermark"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "id": "scene1",
+        "template": "intro",
+        "theme": "sunrise_heritage",
+        "durationSec": 3.8,
+        "bgAssets": [
+          "hero_landmark",
+          "parliament"
+        ],
+        "title": "CURRENT AFFAIRS",
+        "subtitle": "EXPLAINED",
+        "dateBadge": "DEMO INSTITUTE \u2022 2026"
+      },
+      {
+        "id": "scene2",
+        "template": "headline",
+        "theme": "breaking_news",
+        "tag": "BREAKING NEWS",
+        "bgAsset": "parliament",
+        "heroAsset": "hero_landmark",
+        "heroCaption": "ISRO successfully launched a climate observation satellite. Date: 22 December 2026. Static",
+        "heroSubcaption": "Exam Brief",
+        "title": "ISRO SUCCESSFULLY LAUNCHED A CLIMATE OBSERVATION",
+        "subtitle": "EXPLAINED FOR EXAMS",
+        "voiceover": "\u0b87\u0ba9\u0bcd\u0bb1\u0bc8\u0baf \u0ba8\u0b9f\u0baa\u0bcd\u0baa\u0bc1 \u0ba8\u0bbf\u0b95\u0bb4\u0bcd\u0bb5\u0bc1: ISRO successfully launched a climate observation satellite. Date: 22 December 2026. Static. \u0baa\u0bcb\u0b9f\u0bcd\u0b9f\u0bbf\u0ba4\u0bcd \u0ba4\u0bc7\u0bb0\u0bcd\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bbe\u0b95 \u0b87\u0ba4\u0bc8 \u0ba4\u0bc6\u0bb3\u0bbf\u0bb5\u0bbe\u0b95 \u0bb5\u0bbf\u0bb3\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bbf\u0bb1\u0bcb\u0bae\u0bcd."
+      },
+      {
+        "id": "scene3",
+        "template": "overview",
+        "theme": "govt_architecture",
+        "tag": "KEY FACTS",
+        "bgAsset": "topic_visual",
+        "title": "WHAT YOU MUST REMEMBER",
+        "subtitle": "FROM THIS BRIEF",
+        "rows": [
+          {
+            "label": "TOPIC",
+            "value": "ISRO successfully launched a climate obser"
+          },
+          {
+            "label": "FACT 1",
+            "value": "ISRO successfully launched a climate obser"
+          },
+          {
+            "label": "FACT 2",
+            "value": "Date: 22 December 2026."
+          },
+          {
+            "label": "FACT 3",
+            "value": "Static GK: ISRO headquarters is in Bengalu"
+          }
+        ],
+        "voiceover": "\u0ba8\u0bbf\u0ba9\u0bc8\u0bb5\u0bbf\u0bb2\u0bcd \u0b95\u0bca\u0bb3\u0bcd\u0bb3 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bbf\u0baf\u0bb5\u0bc8: ISRO successfully launched a climate observation satellite. Date: 22 December 2026. Static GK: ISRO headquarters is in Bengaluru."
+      },
+      {
+        "id": "scene4",
+        "template": "static_gk",
+        "theme": "static_gk",
+        "tag": "STATIC GK",
+        "bgAsset": "hero_landmark",
+        "title": "KEY FACTS",
+        "subtitle": "EXAM ESSENTIALS",
+        "facts": [
+          {
+            "label": "TOPIC",
+            "value": "ISRO successfully launched a",
+            "sub": "Current Affairs",
+            "asset": "topic_visual"
+          },
+          {
+            "label": "FOCUS",
+            "value": "ISRO successfully launched a",
+            "sub": "Must Remember",
+            "asset": "parliament"
+          },
+          {
+            "label": "INDIA",
+            "value": "New Delhi",
+            "sub": "National Capital",
+            "asset": "hero_landmark"
+          }
+        ],
+        "voiceover": "ISRO successfully launched a climate observation satellite. Date: 22 December 2026. Static \u0b89\u0b9f\u0ba9\u0bcd \u0ba4\u0bca\u0b9f\u0bb0\u0bcd\u0baa\u0bc1\u0b9f\u0bc8\u0baf \u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bbe\u0ba9 \u0baa\u0bca\u0ba4\u0bc1 \u0b85\u0bb1\u0bbf\u0bb5\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0ba4\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd. \u0bae\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0baf \u0b95\u0bc1\u0bb1\u0bbf\u0baa\u0bcd\u0baa\u0bc1: ISRO successfully launched a climate observation satellite."
+      },
+      {
+        "id": "scene5",
+        "template": "closing",
+        "theme": "closing_finale",
+        "bgAsset": "hero_landmark",
+        "title": "FOLLOW DEMO INSTITUTE",
+        "ctaText": "FOR DAILY EXAM UPDATES",
+        "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+        "tailPad": 1.65,
+        "voiceover": "Demo Institute \u0b89\u0b9f\u0ba9\u0bcd \u0bae\u0bc7\u0bb2\u0bc1\u0bae\u0bcd \u0ba8\u0b9f\u0baa\u0bcd\u0baa\u0bc1 \u0ba8\u0bbf\u0b95\u0bb4\u0bcd\u0bb5\u0bc1\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0baa\u0bbf\u0ba9\u0bcd\u0ba4\u0bca\u0b9f\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd."
+      }
+    ],
+    "brand": {
+      "name": "Demo Institute",
+      "followTitle": "FOLLOW DEMO INSTITUTE",
+      "ctaText": "FOR DAILY EXAM UPDATES",
+      "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+      "accent": "#E8A317"
+    }
+  },
+  "assetMap": {
+    "hero_landmark": "assets/images/isro-successfully-launched-a-climate-obser-57cb22/hero_landmark.jpg",
+    "parliament": "assets/images/isro-successfully-launched-a-climate-obser-57cb22/parliament.jpg"
+  },
+  "audioManifest": {
+    "fps": 30,
+    "totalSeconds": 63.657,
+    "totalFrames": 1910,
+    "scenes": {
+      "scene1": {
+        "startSec": 0.0,
+        "endSec": 3.8,
+        "durationSec": 3.8,
+        "startFrame": 0,
+        "endFrame": 114,
+        "durationFrames": 114
+      },
+      "scene2": {
+        "startSec": 3.8,
+        "endSec": 20.888,
+        "durationSec": 17.088,
+        "voStartSec": 4.1,
+        "voDurationSec": 16.238,
+        "startFrame": 114,
+        "endFrame": 627,
+        "durationFrames": 513
+      },
+      "scene3": {
+        "startSec": 20.888,
+        "endSec": 36.867,
+        "durationSec": 15.979,
+        "voStartSec": 21.188,
+        "voDurationSec": 15.129,
+        "startFrame": 627,
+        "endFrame": 1106,
+        "durationFrames": 479
+      },
+      "scene4": {
+        "startSec": 36.867,
+        "endSec": 57.416,
+        "durationSec": 20.549,
+        "voStartSec": 37.167,
+        "voDurationSec": 19.699,
+        "startFrame": 1106,
+        "endFrame": 1722,
+        "durationFrames": 616
+      },
+      "scene5": {
+        "startSec": 57.416,
+        "endSec": 63.657,
+        "durationSec": 6.241,
+        "voStartSec": 57.716,
+        "voDurationSec": 4.291,
+        "startFrame": 1722,
+        "endFrame": 1910,
+        "durationFrames": 188
+      }
+    },
+    "subtitleChunks": [
+      {
+        "startFrame": 123,
+        "endFrame": 179,
+        "startSec": 4.1,
+        "endSec": 5.967,
+        "words": [
+          {
+            "word": "\u0b87\u0ba9\u0bcd\u0bb1\u0bc8\u0baf",
+            "tag": "normal",
+            "startSec": 4.1,
+            "endSec": 4.654,
+            "startFrame": 123,
+            "endFrame": 140
+          },
+          {
+            "word": "\u0ba8\u0b9f\u0baa\u0bcd\u0baa\u0bc1",
+            "tag": "normal",
+            "startSec": 4.654,
+            "endSec": 5.209,
+            "startFrame": 140,
+            "endFrame": 156
+          },
+          {
+            "word": "\u0ba8\u0bbf\u0b95\u0bb4\u0bcd\u0bb5\u0bc1:",
+            "tag": "normal",
+            "startSec": 5.209,
+            "endSec": 5.967,
+            "startFrame": 156,
+            "endFrame": 179
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 179,
+        "endFrame": 333,
+        "startSec": 5.967,
+        "endSec": 11.096,
+        "words": [
+          {
+            "word": "ISRO",
+            "tag": "gold",
+            "startSec": 5.967,
+            "endSec": 6.522,
+            "startFrame": 179,
+            "endFrame": 196
+          },
+          {
+            "word": "successfully",
+            "tag": "normal",
+            "startSec": 6.522,
+            "endSec": 7.835,
+            "startFrame": 196,
+            "endFrame": 235
+          },
+          {
+            "word": "launched",
+            "tag": "normal",
+            "startSec": 7.835,
+            "endSec": 8.769,
+            "startFrame": 235,
+            "endFrame": 263
+          },
+          {
+            "word": "a",
+            "tag": "normal",
+            "startSec": 8.769,
+            "endSec": 9.038,
+            "startFrame": 263,
+            "endFrame": 271
+          },
+          {
+            "word": "climate",
+            "tag": "normal",
+            "startSec": 9.038,
+            "endSec": 9.877,
+            "startFrame": 271,
+            "endFrame": 296
+          },
+          {
+            "word": "observation",
+            "tag": "normal",
+            "startSec": 9.877,
+            "endSec": 11.096,
+            "startFrame": 296,
+            "endFrame": 333
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 333,
+        "endFrame": 375,
+        "startSec": 11.096,
+        "endSec": 12.503,
+        "words": [
+          {
+            "word": "satellite.",
+            "tag": "normal",
+            "startSec": 11.096,
+            "endSec": 12.503,
+            "startFrame": 333,
+            "endFrame": 375
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 375,
+        "endFrame": 465,
+        "startSec": 12.503,
+        "endSec": 15.494,
+        "words": [
+          {
+            "word": "Date:",
+            "tag": "normal",
+            "startSec": 12.503,
+            "endSec": 13.262,
+            "startFrame": 375,
+            "endFrame": 398
+          },
+          {
+            "word": "22",
+            "tag": "normal",
+            "startSec": 13.262,
+            "endSec": 13.627,
+            "startFrame": 398,
+            "endFrame": 409
+          },
+          {
+            "word": "December",
+            "tag": "normal",
+            "startSec": 13.627,
+            "endSec": 14.56,
+            "startFrame": 409,
+            "endFrame": 437
+          },
+          {
+            "word": "2026.",
+            "tag": "gold",
+            "startSec": 14.56,
+            "endSec": 15.494,
+            "startFrame": 437,
+            "endFrame": 465
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 465,
+        "endFrame": 499,
+        "startSec": 15.494,
+        "endSec": 16.618,
+        "words": [
+          {
+            "word": "Static.",
+            "tag": "normal",
+            "startSec": 15.494,
+            "endSec": 16.618,
+            "startFrame": 465,
+            "endFrame": 499
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 499,
+        "endFrame": 610,
+        "startSec": 16.618,
+        "endSec": 20.338,
+        "words": [
+          {
+            "word": "\u0baa\u0bcb\u0b9f\u0bcd\u0b9f\u0bbf\u0ba4\u0bcd",
+            "tag": "normal",
+            "startSec": 16.618,
+            "endSec": 17.172,
+            "startFrame": 499,
+            "endFrame": 515
+          },
+          {
+            "word": "\u0ba4\u0bc7\u0bb0\u0bcd\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bbe\u0b95",
+            "tag": "normal",
+            "startSec": 17.172,
+            "endSec": 18.2,
+            "startFrame": 515,
+            "endFrame": 546
+          },
+          {
+            "word": "\u0b87\u0ba4\u0bc8",
+            "tag": "normal",
+            "startSec": 18.2,
+            "endSec": 18.565,
+            "startFrame": 546,
+            "endFrame": 557
+          },
+          {
+            "word": "\u0ba4\u0bc6\u0bb3\u0bbf\u0bb5\u0bbe\u0b95",
+            "tag": "normal",
+            "startSec": 18.565,
+            "endSec": 19.12,
+            "startFrame": 557,
+            "endFrame": 574
+          },
+          {
+            "word": "\u0bb5\u0bbf\u0bb3\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bbf\u0bb1\u0bcb\u0bae\u0bcd.",
+            "tag": "normal",
+            "startSec": 19.12,
+            "endSec": 20.338,
+            "startFrame": 574,
+            "endFrame": 610
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 636,
+        "endFrame": 686,
+        "startSec": 21.188,
+        "endSec": 22.878,
+        "words": [
+          {
+            "word": "\u0ba8\u0bbf\u0ba9\u0bc8\u0bb5\u0bbf\u0bb2\u0bcd",
+            "tag": "normal",
+            "startSec": 21.188,
+            "endSec": 21.69,
+            "startFrame": 636,
+            "endFrame": 651
+          },
+          {
+            "word": "\u0b95\u0bca\u0bb3\u0bcd\u0bb3",
+            "tag": "normal",
+            "startSec": 21.69,
+            "endSec": 22.106,
+            "startFrame": 651,
+            "endFrame": 663
+          },
+          {
+            "word": "\u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bbf\u0baf\u0bb5\u0bc8:",
+            "tag": "normal",
+            "startSec": 22.106,
+            "endSec": 22.878,
+            "startFrame": 663,
+            "endFrame": 686
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 686,
+        "endFrame": 826,
+        "startSec": 22.878,
+        "endSec": 27.521,
+        "words": [
+          {
+            "word": "ISRO",
+            "tag": "gold",
+            "startSec": 22.878,
+            "endSec": 23.38,
+            "startFrame": 686,
+            "endFrame": 701
+          },
+          {
+            "word": "successfully",
+            "tag": "normal",
+            "startSec": 23.38,
+            "endSec": 24.569,
+            "startFrame": 701,
+            "endFrame": 737
+          },
+          {
+            "word": "launched",
+            "tag": "normal",
+            "startSec": 24.569,
+            "endSec": 25.414,
+            "startFrame": 737,
+            "endFrame": 762
+          },
+          {
+            "word": "a",
+            "tag": "normal",
+            "startSec": 25.414,
+            "endSec": 25.658,
+            "startFrame": 762,
+            "endFrame": 770
+          },
+          {
+            "word": "climate",
+            "tag": "normal",
+            "startSec": 25.658,
+            "endSec": 26.418,
+            "startFrame": 770,
+            "endFrame": 793
+          },
+          {
+            "word": "observation",
+            "tag": "normal",
+            "startSec": 26.418,
+            "endSec": 27.521,
+            "startFrame": 793,
+            "endFrame": 826
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 826,
+        "endFrame": 864,
+        "startSec": 27.521,
+        "endSec": 28.795,
+        "words": [
+          {
+            "word": "satellite.",
+            "tag": "normal",
+            "startSec": 27.521,
+            "endSec": 28.795,
+            "startFrame": 826,
+            "endFrame": 864
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 864,
+        "endFrame": 945,
+        "startSec": 28.795,
+        "endSec": 31.503,
+        "words": [
+          {
+            "word": "Date:",
+            "tag": "normal",
+            "startSec": 28.795,
+            "endSec": 29.482,
+            "startFrame": 864,
+            "endFrame": 884
+          },
+          {
+            "word": "22",
+            "tag": "normal",
+            "startSec": 29.482,
+            "endSec": 29.812,
+            "startFrame": 884,
+            "endFrame": 894
+          },
+          {
+            "word": "December",
+            "tag": "normal",
+            "startSec": 29.812,
+            "endSec": 30.657,
+            "startFrame": 894,
+            "endFrame": 920
+          },
+          {
+            "word": "2026.",
+            "tag": "gold",
+            "startSec": 30.657,
+            "endSec": 31.503,
+            "startFrame": 920,
+            "endFrame": 945
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 945,
+        "endFrame": 1051,
+        "startSec": 31.503,
+        "endSec": 35.042,
+        "words": [
+          {
+            "word": "Static",
+            "tag": "normal",
+            "startSec": 31.503,
+            "endSec": 32.176,
+            "startFrame": 945,
+            "endFrame": 965
+          },
+          {
+            "word": "GK:",
+            "tag": "normal",
+            "startSec": 32.176,
+            "endSec": 32.691,
+            "startFrame": 965,
+            "endFrame": 981
+          },
+          {
+            "word": "ISRO",
+            "tag": "gold",
+            "startSec": 32.691,
+            "endSec": 33.193,
+            "startFrame": 981,
+            "endFrame": 996
+          },
+          {
+            "word": "headquarters",
+            "tag": "normal",
+            "startSec": 33.193,
+            "endSec": 34.382,
+            "startFrame": 996,
+            "endFrame": 1031
+          },
+          {
+            "word": "is",
+            "tag": "normal",
+            "startSec": 34.382,
+            "endSec": 34.712,
+            "startFrame": 1031,
+            "endFrame": 1041
+          },
+          {
+            "word": "in",
+            "tag": "normal",
+            "startSec": 34.712,
+            "endSec": 35.042,
+            "startFrame": 1041,
+            "endFrame": 1051
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 1051,
+        "endFrame": 1090,
+        "startSec": 35.042,
+        "endSec": 36.317,
+        "words": [
+          {
+            "word": "Bengaluru.",
+            "tag": "normal",
+            "startSec": 35.042,
+            "endSec": 36.317,
+            "startFrame": 1051,
+            "endFrame": 1090
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 1115,
+        "endFrame": 1252,
+        "startSec": 37.167,
+        "endSec": 41.736,
+        "words": [
+          {
+            "word": "ISRO",
+            "tag": "gold",
+            "startSec": 37.167,
+            "endSec": 37.661,
+            "startFrame": 1115,
+            "endFrame": 1130
+          },
+          {
+            "word": "successfully",
+            "tag": "normal",
+            "startSec": 37.661,
+            "endSec": 38.831,
+            "startFrame": 1130,
+            "endFrame": 1165
+          },
+          {
+            "word": "launched",
+            "tag": "normal",
+            "startSec": 38.831,
+            "endSec": 39.662,
+            "startFrame": 1165,
+            "endFrame": 1190
+          },
+          {
+            "word": "a",
+            "tag": "normal",
+            "startSec": 39.662,
+            "endSec": 39.903,
+            "startFrame": 1190,
+            "endFrame": 1197
+          },
+          {
+            "word": "climate",
+            "tag": "normal",
+            "startSec": 39.903,
+            "endSec": 40.65,
+            "startFrame": 1197,
+            "endFrame": 1220
+          },
+          {
+            "word": "observation",
+            "tag": "normal",
+            "startSec": 40.65,
+            "endSec": 41.736,
+            "startFrame": 1220,
+            "endFrame": 1252
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1252,
+        "endFrame": 1290,
+        "startSec": 41.736,
+        "endSec": 42.99,
+        "words": [
+          {
+            "word": "satellite.",
+            "tag": "normal",
+            "startSec": 41.736,
+            "endSec": 42.99,
+            "startFrame": 1252,
+            "endFrame": 1290
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1290,
+        "endFrame": 1370,
+        "startSec": 42.99,
+        "endSec": 45.655,
+        "words": [
+          {
+            "word": "Date:",
+            "tag": "normal",
+            "startSec": 42.99,
+            "endSec": 43.666,
+            "startFrame": 1290,
+            "endFrame": 1310
+          },
+          {
+            "word": "22",
+            "tag": "normal",
+            "startSec": 43.666,
+            "endSec": 43.991,
+            "startFrame": 1310,
+            "endFrame": 1320
+          },
+          {
+            "word": "December",
+            "tag": "normal",
+            "startSec": 43.991,
+            "endSec": 44.823,
+            "startFrame": 1320,
+            "endFrame": 1345
+          },
+          {
+            "word": "2026.",
+            "tag": "gold",
+            "startSec": 44.823,
+            "endSec": 45.655,
+            "startFrame": 1345,
+            "endFrame": 1370
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1370,
+        "endFrame": 1464,
+        "startSec": 45.655,
+        "endSec": 48.787,
+        "words": [
+          {
+            "word": "Static",
+            "tag": "normal",
+            "startSec": 45.655,
+            "endSec": 46.318,
+            "startFrame": 1370,
+            "endFrame": 1390
+          },
+          {
+            "word": "\u0b89\u0b9f\u0ba9\u0bcd",
+            "tag": "normal",
+            "startSec": 46.318,
+            "endSec": 46.727,
+            "startFrame": 1390,
+            "endFrame": 1402
+          },
+          {
+            "word": "\u0ba4\u0bca\u0b9f\u0bb0\u0bcd\u0baa\u0bc1\u0b9f\u0bc8\u0baf",
+            "tag": "normal",
+            "startSec": 46.727,
+            "endSec": 47.39,
+            "startFrame": 1402,
+            "endFrame": 1422
+          },
+          {
+            "word": "\u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bbe\u0ba9",
+            "tag": "normal",
+            "startSec": 47.39,
+            "endSec": 47.884,
+            "startFrame": 1422,
+            "endFrame": 1437
+          },
+          {
+            "word": "\u0baa\u0bca\u0ba4\u0bc1",
+            "tag": "normal",
+            "startSec": 47.884,
+            "endSec": 48.209,
+            "startFrame": 1437,
+            "endFrame": 1446
+          },
+          {
+            "word": "\u0b85\u0bb1\u0bbf\u0bb5\u0bc8\u0baf\u0bc1\u0bae\u0bcd",
+            "tag": "normal",
+            "startSec": 48.209,
+            "endSec": 48.787,
+            "startFrame": 1446,
+            "endFrame": 1464
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1464,
+        "endFrame": 1496,
+        "startSec": 48.787,
+        "endSec": 49.873,
+        "words": [
+          {
+            "word": "\u0ba4\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd.",
+            "tag": "normal",
+            "startSec": 48.787,
+            "endSec": 49.873,
+            "startFrame": 1464,
+            "endFrame": 1496
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1496,
+        "endFrame": 1613,
+        "startSec": 49.873,
+        "endSec": 53.779,
+        "words": [
+          {
+            "word": "\u0bae\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0baf",
+            "tag": "normal",
+            "startSec": 49.873,
+            "endSec": 50.366,
+            "startFrame": 1496,
+            "endFrame": 1511
+          },
+          {
+            "word": "\u0b95\u0bc1\u0bb1\u0bbf\u0baa\u0bcd\u0baa\u0bc1:",
+            "tag": "normal",
+            "startSec": 50.366,
+            "endSec": 51.042,
+            "startFrame": 1511,
+            "endFrame": 1531
+          },
+          {
+            "word": "ISRO",
+            "tag": "gold",
+            "startSec": 51.042,
+            "endSec": 51.536,
+            "startFrame": 1531,
+            "endFrame": 1546
+          },
+          {
+            "word": "successfully",
+            "tag": "normal",
+            "startSec": 51.536,
+            "endSec": 52.706,
+            "startFrame": 1546,
+            "endFrame": 1581
+          },
+          {
+            "word": "launched",
+            "tag": "normal",
+            "startSec": 52.706,
+            "endSec": 53.538,
+            "startFrame": 1581,
+            "endFrame": 1606
+          },
+          {
+            "word": "a",
+            "tag": "normal",
+            "startSec": 53.538,
+            "endSec": 53.779,
+            "startFrame": 1606,
+            "endFrame": 1613
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1613,
+        "endFrame": 1706,
+        "startSec": 53.779,
+        "endSec": 56.866,
+        "words": [
+          {
+            "word": "climate",
+            "tag": "normal",
+            "startSec": 53.779,
+            "endSec": 54.526,
+            "startFrame": 1613,
+            "endFrame": 1636
+          },
+          {
+            "word": "observation",
+            "tag": "normal",
+            "startSec": 54.526,
+            "endSec": 55.611,
+            "startFrame": 1636,
+            "endFrame": 1668
+          },
+          {
+            "word": "satellite.",
+            "tag": "normal",
+            "startSec": 55.611,
+            "endSec": 56.866,
+            "startFrame": 1668,
+            "endFrame": 1706
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1731,
+        "endFrame": 1828,
+        "startSec": 57.716,
+        "endSec": 60.944,
+        "words": [
+          {
+            "word": "Demo",
+            "tag": "gold",
+            "startSec": 57.716,
+            "endSec": 58.164,
+            "startFrame": 1731,
+            "endFrame": 1745
+          },
+          {
+            "word": "Institute",
+            "tag": "gold",
+            "startSec": 58.164,
+            "endSec": 58.997,
+            "startFrame": 1745,
+            "endFrame": 1770
+          },
+          {
+            "word": "\u0b89\u0b9f\u0ba9\u0bcd",
+            "tag": "normal",
+            "startSec": 58.997,
+            "endSec": 59.368,
+            "startFrame": 1770,
+            "endFrame": 1781
+          },
+          {
+            "word": "\u0bae\u0bc7\u0bb2\u0bc1\u0bae\u0bcd",
+            "tag": "normal",
+            "startSec": 59.368,
+            "endSec": 59.74,
+            "startFrame": 1781,
+            "endFrame": 1792
+          },
+          {
+            "word": "\u0ba8\u0b9f\u0baa\u0bcd\u0baa\u0bc1",
+            "tag": "normal",
+            "startSec": 59.74,
+            "endSec": 60.189,
+            "startFrame": 1792,
+            "endFrame": 1806
+          },
+          {
+            "word": "\u0ba8\u0bbf\u0b95\u0bb4\u0bcd\u0bb5\u0bc1\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1",
+            "tag": "normal",
+            "startSec": 60.189,
+            "endSec": 60.944,
+            "startFrame": 1806,
+            "endFrame": 1828
+          }
+        ],
+        "sceneId": "scene5"
+      },
+      {
+        "startFrame": 1828,
+        "endFrame": 1860,
+        "startSec": 60.944,
+        "endSec": 62.007,
+        "words": [
+          {
+            "word": "\u0baa\u0bbf\u0ba9\u0bcd\u0ba4\u0bca\u0b9f\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd.",
+            "tag": "normal",
+            "startSec": 60.944,
+            "endSec": 62.007,
+            "startFrame": 1828,
+            "endFrame": 1860
+          }
+        ],
+        "sceneId": "scene5"
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "slug": "how-to-prepare-a-weekly-study-plan-309293",
+  "title": "How to prepare a weekly study plan",
+  "fps": 30,
+  "voice_profile": "en-neerja",
+  "language": "en",
+  "video_type": "tutorial",
+  "keywords": {
+    "gold": [
+      "Demo Institute",
+      "How",
+      "2026"
+    ],
+    "cyan": [
+      "2026"
+    ]
+  },
+  "assets": {
+    "hero_visual": {
+      "queries": [
+        "How to prepare a weekly study plan",
+        "How to prepare a weekly study plan photo",
+        "hands working"
+      ],
+      "skip": [
+        "logo",
+        "map",
+        "cartoon"
+      ]
+    },
+    "support_visual": {
+      "queries": [
+        "How to prepare a weekly study plan detail",
+        "notebook planning"
+      ],
+      "skip": [
+        "logo"
+      ]
+    },
+    "topic_visual": {
+      "queries": [
+        "How to prepare a weekly study plan",
+        "How to prepare a weekly study plan scene",
+        "hands working"
+      ],
+      "skip": [
+        "logo",
+        "cartoon",
+        "watermark"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "template": "intro",
+      "theme": "sunrise_heritage",
+      "durationSec": 3.8,
+      "bgAssets": [
+        "hero_visual",
+        "support_visual"
+      ],
+      "title": "HOW TO",
+      "subtitle": "STEP BY STEP",
+      "dateBadge": "DEMO INSTITUTE \u2022 2026"
+    },
+    {
+      "id": "scene2",
+      "template": "headline",
+      "theme": "breaking_news",
+      "tag": "TUTORIAL",
+      "bgAsset": "support_visual",
+      "heroAsset": "hero_visual",
+      "heroCaption": "How to prepare a weekly study plan",
+      "heroSubcaption": "How-to Brief",
+      "title": "HOW TO PREPARE A WEEKLY STUDY PLAN",
+      "subtitle": "FOLLOW ALONG",
+      "voiceover": "Here is a simple how-to for How to prepare a weekly study plan. Follow these steps."
+    },
+    {
+      "id": "scene3",
+      "template": "overview",
+      "theme": "science_tech",
+      "tag": "KEY FACTS",
+      "bgAsset": "topic_visual",
+      "title": "BEFORE YOU START",
+      "subtitle": "WHAT YOU NEED",
+      "rows": [
+        {
+          "label": "TOPIC",
+          "value": "How to prepare a weekly study plan"
+        },
+        {
+          "label": "POINT 1",
+          "value": "Block two focused hours each morning."
+        },
+        {
+          "label": "POINT 2",
+          "value": "Revise one subject after lunch."
+        },
+        {
+          "label": "POINT 3",
+          "value": "Review mistakes before sleep."
+        }
+      ],
+      "voiceover": "Block two focused hours each morning. Revise one subject after lunch. Review mistakes before sleep."
+    },
+    {
+      "id": "scene4",
+      "template": "process_steps",
+      "theme": "civic_process",
+      "tag": "STEPS",
+      "bgAsset": "hero_visual",
+      "title": "DO THIS NEXT",
+      "steps": [
+        {
+          "badge": "1",
+          "title": "STEP 1",
+          "detail": "Block two focused hours each morning."
+        },
+        {
+          "badge": "2",
+          "title": "STEP 2",
+          "detail": "Revise one subject after lunch."
+        },
+        {
+          "badge": "3",
+          "title": "STEP 3",
+          "detail": "Review mistakes before sleep."
+        }
+      ],
+      "voiceover": "Follow these steps for How to prepare a weekly study plan. Start with Block two focused hours each morning.."
+    },
+    {
+      "id": "scene5",
+      "template": "closing",
+      "theme": "closing_finale",
+      "bgAsset": "hero_visual",
+      "title": "FOLLOW DEMO INSTITUTE",
+      "ctaText": "FOR MORE HOW-TO VIDEOS",
+      "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+      "tailPad": 1.65,
+      "voiceover": "Follow Demo Institute for more videos."
+    }
+  ],
+  "brand": {
+    "name": "Demo Institute",
+    "followTitle": "FOLLOW DEMO INSTITUTE",
+    "ctaText": "FOR MORE HOW-TO VIDEOS",
+    "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+    "accent": "#E8A317"
+  }
+}

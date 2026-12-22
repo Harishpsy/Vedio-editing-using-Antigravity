@@ -1,0 +1,1005 @@
+{
+  "spec": {
+    "slug": "isro-successfully-tests-gaganyaan-crew-mod-4a6601",
+    "title": "ISRO successfully tests Gaganyaan crew module systems.",
+    "fps": 30,
+    "voice_profile": "shashmitha",
+    "keywords": {
+      "gold": [
+        "Demo Institute",
+        "ISRO",
+        "India",
+        "2026"
+      ],
+      "cyan": [
+        "2026"
+      ]
+    },
+    "assets": {
+      "hero_landmark": {
+        "queries": [
+          "ISRO successfully tests Gaganyaan crew module systems.",
+          "India Gate New Delhi sunset",
+          "New Delhi skyline"
+        ],
+        "skip": [
+          "logo",
+          "map",
+          "cartoon"
+        ]
+      },
+      "parliament": {
+        "queries": [
+          "New Parliament Building India",
+          "Sansad Bhavan New Delhi"
+        ],
+        "skip": [
+          "logo"
+        ]
+      },
+      "topic_visual": {
+        "queries": [
+          "ISRO successfully tests Gaganyaan crew module systems.",
+          "India government building",
+          "India news conference"
+        ],
+        "skip": [
+          "logo",
+          "cartoon",
+          "watermark"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "id": "scene1",
+        "template": "intro",
+        "theme": "sunrise_heritage",
+        "durationSec": 3.8,
+        "bgAssets": [
+          "hero_landmark",
+          "parliament"
+        ],
+        "title": "CURRENT AFFAIRS",
+        "subtitle": "EXPLAINED",
+        "dateBadge": "DEMO INSTITUTE \u2022 2026"
+      },
+      {
+        "id": "scene2",
+        "template": "headline",
+        "theme": "breaking_news",
+        "tag": "BREAKING NEWS",
+        "bgAsset": "parliament",
+        "heroAsset": "hero_landmark",
+        "heroCaption": "ISRO successfully tests Gaganyaan crew module systems.",
+        "heroSubcaption": "Exam Brief",
+        "title": "ISRO SUCCESSFULLY TESTS GAGANYAAN CREW MODULE SY",
+        "subtitle": "EXPLAINED FOR EXAMS",
+        "voiceover": "Here is a current affairs update on ISRO successfully tests Gaganyaan crew module systems., explained clearly for competitive exam aspirants."
+      },
+      {
+        "id": "scene3",
+        "template": "overview",
+        "theme": "govt_architecture",
+        "tag": "KEY FACTS",
+        "bgAsset": "topic_visual",
+        "title": "WHAT YOU MUST REMEMBER",
+        "subtitle": "FROM THIS BRIEF",
+        "rows": [
+          {
+            "label": "TOPIC",
+            "value": "ISRO successfully tests Gaganyaan crew mod"
+          },
+          {
+            "label": "FACT 1",
+            "value": "Key facts: uncrewed test flight, Srihariko"
+          },
+          {
+            "label": "FACT 2",
+            "value": "Static GK: ISRO HQ Bengaluru, chairman lea"
+          },
+          {
+            "label": "FACT 3",
+            "value": "ISRO successfully tests Gaganyaan crew mod"
+          }
+        ],
+        "voiceover": "Key facts: uncrewed test flight, Sriharikota launch site. Static GK: ISRO HQ Bengaluru, chairman leads the agency. ISRO successfully tests Gaganyaan crew module systems."
+      },
+      {
+        "id": "scene4",
+        "template": "static_gk",
+        "theme": "static_gk",
+        "tag": "STATIC GK",
+        "bgAsset": "hero_landmark",
+        "title": "KEY FACTS",
+        "subtitle": "EXAM ESSENTIALS",
+        "facts": [
+          {
+            "label": "TOPIC",
+            "value": "ISRO successfully tests Gaga",
+            "sub": "Current Affairs",
+            "asset": "topic_visual"
+          },
+          {
+            "label": "FOCUS",
+            "value": "Key facts: uncrewed test fli",
+            "sub": "Must Remember",
+            "asset": "parliament"
+          },
+          {
+            "label": "INDIA",
+            "value": "New Delhi",
+            "sub": "National Capital",
+            "asset": "hero_landmark"
+          }
+        ],
+        "voiceover": "Revise ISRO successfully tests Gaganyaan crew module systems., including Key facts: uncrewed test flight, Sriharikota launch site. Keep the related Static GK ready for prelims and mains."
+      },
+      {
+        "id": "scene5",
+        "template": "closing",
+        "theme": "closing_finale",
+        "bgAsset": "hero_landmark",
+        "title": "FOLLOW DEMO INSTITUTE",
+        "ctaText": "FOR DAILY EXAM UPDATES",
+        "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+        "tailPad": 1.65,
+        "voiceover": "Follow Demo Institute for more current affairs."
+      }
+    ],
+    "brand": {
+      "name": "Demo Institute",
+      "followTitle": "FOLLOW DEMO INSTITUTE",
+      "ctaText": "FOR DAILY EXAM UPDATES",
+      "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+      "accent": "#E8A317"
+    }
+  },
+  "assetMap": {
+    "parliament": "assets/images/isro-successfully-tests-gaganyaan-crew-mod-4a6601/parliament.jpg",
+    "topic_visual": "assets/images/isro-successfully-tests-gaganyaan-crew-mod-4a6601/topic_visual.jpg"
+  },
+  "audioManifest": {
+    "fps": 30,
+    "totalSeconds": 40.8,
+    "totalFrames": 1224,
+    "scenes": {
+      "scene1": {
+        "startSec": 0.0,
+        "endSec": 3.8,
+        "durationSec": 3.8,
+        "startFrame": 0,
+        "endFrame": 114,
+        "durationFrames": 114
+      },
+      "scene2": {
+        "startSec": 3.8,
+        "endSec": 12.983,
+        "durationSec": 9.183,
+        "voStartSec": 4.1,
+        "voDurationSec": 8.333,
+        "startFrame": 114,
+        "endFrame": 390,
+        "durationFrames": 276
+      },
+      "scene3": {
+        "startSec": 12.983,
+        "endSec": 23.833,
+        "durationSec": 10.85,
+        "voStartSec": 13.283,
+        "voDurationSec": 10.0,
+        "startFrame": 390,
+        "endFrame": 715,
+        "durationFrames": 325
+      },
+      "scene4": {
+        "startSec": 23.833,
+        "endSec": 35.933,
+        "durationSec": 12.1,
+        "voStartSec": 24.133,
+        "voDurationSec": 11.25,
+        "startFrame": 715,
+        "endFrame": 1078,
+        "durationFrames": 363
+      },
+      "scene5": {
+        "startSec": 35.933,
+        "endSec": 40.8,
+        "durationSec": 4.867,
+        "voStartSec": 36.233,
+        "voDurationSec": 2.917,
+        "startFrame": 1078,
+        "endFrame": 1224,
+        "durationFrames": 146
+      }
+    },
+    "subtitleChunks": [
+      {
+        "startFrame": 123,
+        "endFrame": 182,
+        "startSec": 4.1,
+        "endSec": 6.058,
+        "words": [
+          {
+            "word": "Here",
+            "tag": "normal",
+            "startSec": 4.1,
+            "endSec": 4.401,
+            "startFrame": 123,
+            "endFrame": 132
+          },
+          {
+            "word": "is",
+            "tag": "normal",
+            "startSec": 4.401,
+            "endSec": 4.598,
+            "startFrame": 132,
+            "endFrame": 138
+          },
+          {
+            "word": "a",
+            "tag": "normal",
+            "startSec": 4.598,
+            "endSec": 4.745,
+            "startFrame": 138,
+            "endFrame": 142
+          },
+          {
+            "word": "current",
+            "tag": "normal",
+            "startSec": 4.745,
+            "endSec": 5.2,
+            "startFrame": 142,
+            "endFrame": 156
+          },
+          {
+            "word": "affairs",
+            "tag": "normal",
+            "startSec": 5.2,
+            "endSec": 5.654,
+            "startFrame": 156,
+            "endFrame": 170
+          },
+          {
+            "word": "update",
+            "tag": "normal",
+            "startSec": 5.654,
+            "endSec": 6.058,
+            "startFrame": 170,
+            "endFrame": 182
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 182,
+        "endFrame": 254,
+        "startSec": 6.058,
+        "endSec": 8.478,
+        "words": [
+          {
+            "word": "on",
+            "tag": "normal",
+            "startSec": 6.058,
+            "endSec": 6.256,
+            "startFrame": 182,
+            "endFrame": 188
+          },
+          {
+            "word": "ISRO",
+            "tag": "gold",
+            "startSec": 6.256,
+            "endSec": 6.556,
+            "startFrame": 188,
+            "endFrame": 197
+          },
+          {
+            "word": "successfully",
+            "tag": "normal",
+            "startSec": 6.556,
+            "endSec": 7.268,
+            "startFrame": 197,
+            "endFrame": 218
+          },
+          {
+            "word": "tests",
+            "tag": "normal",
+            "startSec": 7.268,
+            "endSec": 7.62,
+            "startFrame": 218,
+            "endFrame": 229
+          },
+          {
+            "word": "Gaganyaan",
+            "tag": "normal",
+            "startSec": 7.62,
+            "endSec": 8.178,
+            "startFrame": 229,
+            "endFrame": 245
+          },
+          {
+            "word": "crew",
+            "tag": "normal",
+            "startSec": 8.178,
+            "endSec": 8.478,
+            "startFrame": 245,
+            "endFrame": 254
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 254,
+        "endFrame": 341,
+        "startSec": 8.478,
+        "endSec": 11.369,
+        "words": [
+          {
+            "word": "module",
+            "tag": "normal",
+            "startSec": 8.478,
+            "endSec": 8.882,
+            "startFrame": 254,
+            "endFrame": 266
+          },
+          {
+            "word": "systems.,",
+            "tag": "normal",
+            "startSec": 8.882,
+            "endSec": 9.447,
+            "startFrame": 266,
+            "endFrame": 283
+          },
+          {
+            "word": "explained",
+            "tag": "normal",
+            "startSec": 9.447,
+            "endSec": 10.005,
+            "startFrame": 283,
+            "endFrame": 300
+          },
+          {
+            "word": "clearly",
+            "tag": "normal",
+            "startSec": 10.005,
+            "endSec": 10.46,
+            "startFrame": 300,
+            "endFrame": 314
+          },
+          {
+            "word": "for",
+            "tag": "normal",
+            "startSec": 10.46,
+            "endSec": 10.709,
+            "startFrame": 314,
+            "endFrame": 321
+          },
+          {
+            "word": "competitive",
+            "tag": "normal",
+            "startSec": 10.709,
+            "endSec": 11.369,
+            "startFrame": 321,
+            "endFrame": 341
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 341,
+        "endFrame": 373,
+        "startSec": 11.369,
+        "endSec": 12.433,
+        "words": [
+          {
+            "word": "exam",
+            "tag": "normal",
+            "startSec": 11.369,
+            "endSec": 11.67,
+            "startFrame": 341,
+            "endFrame": 350
+          },
+          {
+            "word": "aspirants.",
+            "tag": "normal",
+            "startSec": 11.67,
+            "endSec": 12.433,
+            "startFrame": 350,
+            "endFrame": 373
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 399,
+        "endFrame": 457,
+        "startSec": 13.283,
+        "endSec": 15.222,
+        "words": [
+          {
+            "word": "Key",
+            "tag": "normal",
+            "startSec": 13.283,
+            "endSec": 13.521,
+            "startFrame": 399,
+            "endFrame": 406
+          },
+          {
+            "word": "facts:",
+            "tag": "normal",
+            "startSec": 13.521,
+            "endSec": 13.962,
+            "startFrame": 406,
+            "endFrame": 419
+          },
+          {
+            "word": "uncrewed",
+            "tag": "normal",
+            "startSec": 13.962,
+            "endSec": 14.445,
+            "startFrame": 419,
+            "endFrame": 433
+          },
+          {
+            "word": "test",
+            "tag": "normal",
+            "startSec": 14.445,
+            "endSec": 14.732,
+            "startFrame": 433,
+            "endFrame": 442
+          },
+          {
+            "word": "flight,",
+            "tag": "normal",
+            "startSec": 14.732,
+            "endSec": 15.222,
+            "startFrame": 442,
+            "endFrame": 457
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 457,
+        "endFrame": 502,
+        "startSec": 15.222,
+        "endSec": 16.72,
+        "words": [
+          {
+            "word": "Sriharikota",
+            "tag": "normal",
+            "startSec": 15.222,
+            "endSec": 15.852,
+            "startFrame": 457,
+            "endFrame": 476
+          },
+          {
+            "word": "launch",
+            "tag": "normal",
+            "startSec": 15.852,
+            "endSec": 16.237,
+            "startFrame": 476,
+            "endFrame": 487
+          },
+          {
+            "word": "site.",
+            "tag": "normal",
+            "startSec": 16.237,
+            "endSec": 16.72,
+            "startFrame": 487,
+            "endFrame": 502
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 502,
+        "endFrame": 555,
+        "startSec": 16.72,
+        "endSec": 18.512,
+        "words": [
+          {
+            "word": "Static",
+            "tag": "normal",
+            "startSec": 16.72,
+            "endSec": 17.105,
+            "startFrame": 502,
+            "endFrame": 513
+          },
+          {
+            "word": "GK:",
+            "tag": "normal",
+            "startSec": 17.105,
+            "endSec": 17.399,
+            "startFrame": 513,
+            "endFrame": 522
+          },
+          {
+            "word": "ISRO",
+            "tag": "gold",
+            "startSec": 17.399,
+            "endSec": 17.685,
+            "startFrame": 522,
+            "endFrame": 531
+          },
+          {
+            "word": "HQ",
+            "tag": "normal",
+            "startSec": 17.685,
+            "endSec": 17.874,
+            "startFrame": 531,
+            "endFrame": 536
+          },
+          {
+            "word": "Bengaluru,",
+            "tag": "normal",
+            "startSec": 17.874,
+            "endSec": 18.512,
+            "startFrame": 536,
+            "endFrame": 555
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 555,
+        "endFrame": 604,
+        "startSec": 18.512,
+        "endSec": 20.149,
+        "words": [
+          {
+            "word": "chairman",
+            "tag": "normal",
+            "startSec": 18.512,
+            "endSec": 18.994,
+            "startFrame": 555,
+            "endFrame": 570
+          },
+          {
+            "word": "leads",
+            "tag": "normal",
+            "startSec": 18.994,
+            "endSec": 19.33,
+            "startFrame": 570,
+            "endFrame": 580
+          },
+          {
+            "word": "the",
+            "tag": "normal",
+            "startSec": 19.33,
+            "endSec": 19.568,
+            "startFrame": 580,
+            "endFrame": 587
+          },
+          {
+            "word": "agency.",
+            "tag": "normal",
+            "startSec": 19.568,
+            "endSec": 20.149,
+            "startFrame": 587,
+            "endFrame": 604
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 604,
+        "endFrame": 680,
+        "startSec": 20.149,
+        "endSec": 22.653,
+        "words": [
+          {
+            "word": "ISRO",
+            "tag": "gold",
+            "startSec": 20.149,
+            "endSec": 20.435,
+            "startFrame": 604,
+            "endFrame": 613
+          },
+          {
+            "word": "successfully",
+            "tag": "normal",
+            "startSec": 20.435,
+            "endSec": 21.114,
+            "startFrame": 613,
+            "endFrame": 633
+          },
+          {
+            "word": "tests",
+            "tag": "normal",
+            "startSec": 21.114,
+            "endSec": 21.45,
+            "startFrame": 633,
+            "endFrame": 644
+          },
+          {
+            "word": "Gaganyaan",
+            "tag": "normal",
+            "startSec": 21.45,
+            "endSec": 21.982,
+            "startFrame": 644,
+            "endFrame": 659
+          },
+          {
+            "word": "crew",
+            "tag": "normal",
+            "startSec": 21.982,
+            "endSec": 22.269,
+            "startFrame": 659,
+            "endFrame": 668
+          },
+          {
+            "word": "module",
+            "tag": "normal",
+            "startSec": 22.269,
+            "endSec": 22.653,
+            "startFrame": 668,
+            "endFrame": 680
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 680,
+        "endFrame": 698,
+        "startSec": 22.653,
+        "endSec": 23.283,
+        "words": [
+          {
+            "word": "systems.",
+            "tag": "normal",
+            "startSec": 22.653,
+            "endSec": 23.283,
+            "startFrame": 680,
+            "endFrame": 698
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 724,
+        "endFrame": 803,
+        "startSec": 24.133,
+        "endSec": 26.765,
+        "words": [
+          {
+            "word": "Revise",
+            "tag": "normal",
+            "startSec": 24.133,
+            "endSec": 24.538,
+            "startFrame": 724,
+            "endFrame": 736
+          },
+          {
+            "word": "ISRO",
+            "tag": "gold",
+            "startSec": 24.538,
+            "endSec": 24.839,
+            "startFrame": 736,
+            "endFrame": 745
+          },
+          {
+            "word": "successfully",
+            "tag": "normal",
+            "startSec": 24.839,
+            "endSec": 25.552,
+            "startFrame": 745,
+            "endFrame": 767
+          },
+          {
+            "word": "tests",
+            "tag": "normal",
+            "startSec": 25.552,
+            "endSec": 25.905,
+            "startFrame": 767,
+            "endFrame": 777
+          },
+          {
+            "word": "Gaganyaan",
+            "tag": "normal",
+            "startSec": 25.905,
+            "endSec": 26.464,
+            "startFrame": 777,
+            "endFrame": 794
+          },
+          {
+            "word": "crew",
+            "tag": "normal",
+            "startSec": 26.464,
+            "endSec": 26.765,
+            "startFrame": 794,
+            "endFrame": 803
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 803,
+        "endFrame": 870,
+        "startSec": 26.765,
+        "endSec": 29.009,
+        "words": [
+          {
+            "word": "module",
+            "tag": "normal",
+            "startSec": 26.765,
+            "endSec": 27.17,
+            "startFrame": 803,
+            "endFrame": 815
+          },
+          {
+            "word": "systems.,",
+            "tag": "normal",
+            "startSec": 27.17,
+            "endSec": 27.737,
+            "startFrame": 815,
+            "endFrame": 832
+          },
+          {
+            "word": "including",
+            "tag": "normal",
+            "startSec": 27.737,
+            "endSec": 28.296,
+            "startFrame": 832,
+            "endFrame": 849
+          },
+          {
+            "word": "Key",
+            "tag": "normal",
+            "startSec": 28.296,
+            "endSec": 28.545,
+            "startFrame": 849,
+            "endFrame": 856
+          },
+          {
+            "word": "facts:",
+            "tag": "normal",
+            "startSec": 28.545,
+            "endSec": 29.009,
+            "startFrame": 856,
+            "endFrame": 870
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 870,
+        "endFrame": 910,
+        "startSec": 29.009,
+        "endSec": 30.333,
+        "words": [
+          {
+            "word": "uncrewed",
+            "tag": "normal",
+            "startSec": 29.009,
+            "endSec": 29.517,
+            "startFrame": 870,
+            "endFrame": 885
+          },
+          {
+            "word": "test",
+            "tag": "normal",
+            "startSec": 29.517,
+            "endSec": 29.818,
+            "startFrame": 885,
+            "endFrame": 895
+          },
+          {
+            "word": "flight,",
+            "tag": "normal",
+            "startSec": 29.818,
+            "endSec": 30.333,
+            "startFrame": 895,
+            "endFrame": 910
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 910,
+        "endFrame": 957,
+        "startSec": 30.333,
+        "endSec": 31.907,
+        "words": [
+          {
+            "word": "Sriharikota",
+            "tag": "normal",
+            "startSec": 30.333,
+            "endSec": 30.995,
+            "startFrame": 910,
+            "endFrame": 930
+          },
+          {
+            "word": "launch",
+            "tag": "normal",
+            "startSec": 30.995,
+            "endSec": 31.399,
+            "startFrame": 930,
+            "endFrame": 942
+          },
+          {
+            "word": "site.",
+            "tag": "normal",
+            "startSec": 31.399,
+            "endSec": 31.907,
+            "startFrame": 942,
+            "endFrame": 957
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 957,
+        "endFrame": 1016,
+        "startSec": 31.907,
+        "endSec": 33.869,
+        "words": [
+          {
+            "word": "Keep",
+            "tag": "normal",
+            "startSec": 31.907,
+            "endSec": 32.208,
+            "startFrame": 957,
+            "endFrame": 966
+          },
+          {
+            "word": "the",
+            "tag": "normal",
+            "startSec": 32.208,
+            "endSec": 32.458,
+            "startFrame": 966,
+            "endFrame": 974
+          },
+          {
+            "word": "related",
+            "tag": "normal",
+            "startSec": 32.458,
+            "endSec": 32.914,
+            "startFrame": 974,
+            "endFrame": 987
+          },
+          {
+            "word": "Static",
+            "tag": "normal",
+            "startSec": 32.914,
+            "endSec": 33.318,
+            "startFrame": 987,
+            "endFrame": 1000
+          },
+          {
+            "word": "GK",
+            "tag": "normal",
+            "startSec": 33.318,
+            "endSec": 33.516,
+            "startFrame": 1000,
+            "endFrame": 1005
+          },
+          {
+            "word": "ready",
+            "tag": "normal",
+            "startSec": 33.516,
+            "endSec": 33.869,
+            "startFrame": 1005,
+            "endFrame": 1016
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1016,
+        "endFrame": 1062,
+        "startSec": 33.869,
+        "endSec": 35.383,
+        "words": [
+          {
+            "word": "for",
+            "tag": "normal",
+            "startSec": 33.869,
+            "endSec": 34.119,
+            "startFrame": 1016,
+            "endFrame": 1024
+          },
+          {
+            "word": "prelims",
+            "tag": "normal",
+            "startSec": 34.119,
+            "endSec": 34.575,
+            "startFrame": 1024,
+            "endFrame": 1037
+          },
+          {
+            "word": "and",
+            "tag": "normal",
+            "startSec": 34.575,
+            "endSec": 34.824,
+            "startFrame": 1037,
+            "endFrame": 1045
+          },
+          {
+            "word": "mains.",
+            "tag": "normal",
+            "startSec": 34.824,
+            "endSec": 35.383,
+            "startFrame": 1045,
+            "endFrame": 1062
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1087,
+        "endFrame": 1155,
+        "startSec": 36.233,
+        "endSec": 38.492,
+        "words": [
+          {
+            "word": "Follow",
+            "tag": "normal",
+            "startSec": 36.233,
+            "endSec": 36.635,
+            "startFrame": 1087,
+            "endFrame": 1099
+          },
+          {
+            "word": "Demo",
+            "tag": "gold",
+            "startSec": 36.635,
+            "endSec": 36.935,
+            "startFrame": 1099,
+            "endFrame": 1108
+          },
+          {
+            "word": "Institute",
+            "tag": "gold",
+            "startSec": 36.935,
+            "endSec": 37.491,
+            "startFrame": 1108,
+            "endFrame": 1125
+          },
+          {
+            "word": "for",
+            "tag": "normal",
+            "startSec": 37.491,
+            "endSec": 37.739,
+            "startFrame": 1125,
+            "endFrame": 1132
+          },
+          {
+            "word": "more",
+            "tag": "normal",
+            "startSec": 37.739,
+            "endSec": 38.039,
+            "startFrame": 1132,
+            "endFrame": 1141
+          },
+          {
+            "word": "current",
+            "tag": "normal",
+            "startSec": 38.039,
+            "endSec": 38.492,
+            "startFrame": 1141,
+            "endFrame": 1155
+          }
+        ],
+        "sceneId": "scene5"
+      },
+      {
+        "startFrame": 1155,
+        "endFrame": 1174,
+        "startSec": 38.492,
+        "endSec": 39.15,
+        "words": [
+          {
+            "word": "affairs.",
+            "tag": "normal",
+            "startSec": 38.492,
+            "endSec": 39.15,
+            "startFrame": 1155,
+            "endFrame": 1174
+          }
+        ],
+        "sceneId": "scene5"
+      }
+    ]
+  }
+}

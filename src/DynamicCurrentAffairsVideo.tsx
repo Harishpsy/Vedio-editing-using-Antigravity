@@ -3,6 +3,7 @@ import { AbsoluteFill, Sequence } from "remotion";
 import { BrandLogo } from "./components/BrandLogo";
 import { ProgressiveSubtitles, SubtitleChunk } from "./components/common/DocumentaryPrimitives";
 import { RenderSceneTemplate, SceneData } from "./components/common/SceneTemplates";
+import { BrandKit, resolveBrand } from "./theme/brandKit";
 import { COMMON_FONTS, SCENE_THEMES, SceneThemeKey } from "./theme/sceneThemes";
 
 export interface DynamicVideoProps extends Record<string, unknown> {
@@ -11,6 +12,7 @@ export interface DynamicVideoProps extends Record<string, unknown> {
     title: string;
     fps?: number;
     scenes: SceneData[];
+    brand?: BrandKit;
   };
   assetMap: Record<string, string>;
   audioManifest: {
@@ -69,6 +71,7 @@ export const DynamicCurrentAffairsVideo: React.FC<DynamicVideoProps> = ({
   assetMap,
   audioManifest,
 }) => {
+  const brand = resolveBrand(spec.brand);
   return (
     <AbsoluteFill style={{ backgroundColor: "#111318", fontFamily: COMMON_FONTS.heading }}>
       {spec.scenes.map((scene) => {
@@ -87,12 +90,13 @@ export const DynamicCurrentAffairsVideo: React.FC<DynamicVideoProps> = ({
               theme={theme}
               assetMap={assetMap}
               durationFrames={Math.max(1, win.durationFrames)}
+              brand={brand}
             />
           </Sequence>
         );
       })}
 
-      {/* Official CareersCloud Logo — continuously visible in top-right corner */}
+      {/* Brand logo — continuously visible in top-right corner */}
       <div
         style={{
           position: "absolute",
@@ -103,7 +107,7 @@ export const DynamicCurrentAffairsVideo: React.FC<DynamicVideoProps> = ({
           filter: "drop-shadow(0 6px 18px rgba(0,0,0,0.85))",
         }}
       >
-        <BrandLogo variant="dark" width={205} shadow={false} />
+        <BrandLogo variant="dark" width={205} shadow={false} brand={brand} />
       </div>
 
       {/* Central Instagram-safe progressive word-by-word subtitles */}

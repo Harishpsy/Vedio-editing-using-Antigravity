@@ -1,0 +1,156 @@
+{
+  "slug": "rbi-keeps-repo-rate-unchanged-at-6-5-perce-a5943f",
+  "title": "RBI keeps repo rate unchanged at 6.5 percent. MPC vote was 4-2. Static GK: RBI HQ Mumbai.",
+  "fps": 30,
+  "voice_profile": "shashmitha",
+  "keywords": {
+    "gold": [
+      "Demo Institute",
+      "RBI",
+      "India",
+      "2026"
+    ],
+    "cyan": [
+      "2026"
+    ]
+  },
+  "assets": {
+    "hero_landmark": {
+      "queries": [
+        "RBI keeps repo rate unchanged at 6.5 percent. MPC vote was 4-2. Static GK  RBI HQ Mumbai.",
+        "India Gate New Delhi sunset",
+        "New Delhi skyline"
+      ],
+      "skip": [
+        "logo",
+        "map",
+        "cartoon"
+      ]
+    },
+    "parliament": {
+      "queries": [
+        "New Parliament Building India",
+        "Sansad Bhavan New Delhi"
+      ],
+      "skip": [
+        "logo"
+      ]
+    },
+    "topic_visual": {
+      "queries": [
+        "RBI keeps repo rate unchanged at 6.5 percent. MPC vote was 4-2. Static GK  RBI HQ Mumbai.",
+        "India government building",
+        "India news conference"
+      ],
+      "skip": [
+        "logo",
+        "cartoon",
+        "watermark"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "template": "intro",
+      "theme": "sunrise_heritage",
+      "durationSec": 3.8,
+      "bgAssets": [
+        "hero_landmark",
+        "parliament"
+      ],
+      "title": "CURRENT AFFAIRS",
+      "subtitle": "EXPLAINED",
+      "dateBadge": "DEMO INSTITUTE \u2022 2026"
+    },
+    {
+      "id": "scene2",
+      "template": "headline",
+      "theme": "breaking_news",
+      "tag": "BREAKING NEWS",
+      "bgAsset": "parliament",
+      "heroAsset": "hero_landmark",
+      "heroCaption": "RBI keeps repo rate unchanged at 6.5 percent. MPC vote was 4-2. Static GK: RBI HQ Mumbai.",
+      "heroSubcaption": "Exam Brief",
+      "title": "RBI KEEPS REPO RATE UNCHANGED AT 6.5 PERCENT. MP",
+      "subtitle": "EXPLAINED FOR EXAMS",
+      "voiceover": "Here is a current affairs update on RBI keeps repo rate unchanged at 6.5 percent. MPC vote was 4-2. Static GK: RBI HQ Mumbai., explained clearly for competitive exam aspirants."
+    },
+    {
+      "id": "scene3",
+      "template": "overview",
+      "theme": "govt_architecture",
+      "tag": "KEY FACTS",
+      "bgAsset": "topic_visual",
+      "title": "WHAT YOU MUST REMEMBER",
+      "subtitle": "FROM THIS BRIEF",
+      "rows": [
+        {
+          "label": "TOPIC",
+          "value": "RBI keeps repo rate unchanged at 6.5 perce"
+        },
+        {
+          "label": "FACT 1",
+          "value": "RBI keeps repo rate unchanged at 6.5 perce"
+        },
+        {
+          "label": "FACT 2",
+          "value": "MPC vote was 4-2."
+        },
+        {
+          "label": "FACT 3",
+          "value": "Static GK: RBI HQ Mumbai."
+        }
+      ],
+      "voiceover": "RBI keeps repo rate unchanged at 6.5 percent. MPC vote was 4-2. Static GK: RBI HQ Mumbai."
+    },
+    {
+      "id": "scene4",
+      "template": "static_gk",
+      "theme": "static_gk",
+      "tag": "STATIC GK",
+      "bgAsset": "hero_landmark",
+      "title": "KEY FACTS",
+      "subtitle": "EXAM ESSENTIALS",
+      "facts": [
+        {
+          "label": "TOPIC",
+          "value": "RBI keeps repo rate unchange",
+          "sub": "Current Affairs",
+          "asset": "topic_visual"
+        },
+        {
+          "label": "FOCUS",
+          "value": "RBI keeps repo rate unchange",
+          "sub": "Must Remember",
+          "asset": "parliament"
+        },
+        {
+          "label": "INDIA",
+          "value": "New Delhi",
+          "sub": "National Capital",
+          "asset": "hero_landmark"
+        }
+      ],
+      "voiceover": "Revise RBI keeps repo rate unchanged at 6.5 percent. MPC vote was 4-2. Static GK: RBI HQ Mumbai., including RBI keeps repo rate unchanged at 6.5 percent. Keep the related Static GK ready for prelims and mains."
+    },
+    {
+      "id": "scene5",
+      "template": "closing",
+      "theme": "closing_finale",
+      "bgAsset": "hero_landmark",
+      "title": "FOLLOW DEMO INSTITUTE",
+      "ctaText": "FOR DAILY CURRENT AFFAIRS",
+      "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+      "tailPad": 1.65,
+      "voiceover": "Follow Demo Institute for more current affairs."
+    }
+  ],
+  "brand": {
+    "name": "Demo Institute",
+    "followTitle": "FOLLOW DEMO INSTITUTE",
+    "ctaText": "FOR DAILY CURRENT AFFAIRS",
+    "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+    "accent": "#E8A317"
+  }
+}

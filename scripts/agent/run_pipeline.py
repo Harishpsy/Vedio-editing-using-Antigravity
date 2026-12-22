@@ -91,7 +91,7 @@ def render_full_video(
     root_dir: str,
     bundle_dir: str,
     crf: int = 20,
-    concurrency: int = 6,
+    concurrency: int = 2,
     image_format: str = "jpeg",
     jpeg_quality: int = 90,
 ) -> str:
@@ -129,7 +129,7 @@ def main() -> None:
     parser.add_argument("--crf", type=int, default=20, help="H.264 CRF quality (default 20 for fast crisp Reels/Shorts)")
     parser.add_argument("--image-format", default="jpeg", choices=["jpeg", "png"], help="Frame capture format (jpeg is faster)")
     parser.add_argument("--jpeg-quality", type=int, default=90)
-    parser.add_argument("--concurrency", type=int, default=6)
+    parser.add_argument("--concurrency", type=int, default=2)
     parser.add_argument("--skip-previews", action="store_true", help="Skip preview stills when running --stage all")
     args = parser.parse_args()
 

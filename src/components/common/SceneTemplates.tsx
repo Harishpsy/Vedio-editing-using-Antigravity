@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { BrandLogo } from "../BrandLogo";
+import { BrandKit, resolveBrand } from "../../theme/brandKit";
 import { COMMON_COLORS, COMMON_FONTS, SceneTheme } from "../../theme/sceneThemes";
 import {
   AccentDivider,
@@ -57,7 +58,9 @@ export const RenderSceneTemplate: React.FC<{
   theme: SceneTheme;
   assetMap: Record<string, string>;
   durationFrames: number;
-}> = ({ scene, theme, assetMap, durationFrames }) => {
+  brand?: BrandKit | null;
+}> = ({ scene, theme, assetMap, durationFrames, brand }) => {
+  const kit = resolveBrand(brand);
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -89,7 +92,7 @@ export const RenderSceneTemplate: React.FC<{
         <NewsGridBackdrop theme={theme} />
         <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 180, gap: 28 }}>
           <div style={{ opacity: logoS, transform: `scale(${interpolate(logoS, [0, 1], [0.76, 1])})` }}>
-            <BrandLogo variant="dark" height={116} shadow />
+            <BrandLogo variant="dark" height={116} shadow brand={kit} />
           </div>
           <AccentDivider width={260} delay={14} color={theme.accentPrimary} />
           <div style={{ textAlign: "center" }}>
@@ -390,14 +393,14 @@ export const RenderSceneTemplate: React.FC<{
       {bg && <KenBurnsPhoto src={bg} durationFrames={durationFrames} theme={theme} />}
       <NewsGridBackdrop theme={theme} />
       <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 220, gap: 32 }}>
-        <BrandLogo variant="dark" height={124} shadow />
+        <BrandLogo variant="dark" height={124} shadow brand={kit} />
         <AccentDivider width={280} delay={12} color={theme.accentPrimary} />
         <div style={{ textAlign: "center", padding: "0 60px" }}>
-          <div style={{ fontSize: 50, fontWeight: 900, color: COMMON_COLORS.white, letterSpacing: 1.5 }}>{scene.title || "FOLLOW CAREERSCLOUD"}</div>
-          <div style={{ fontSize: 36, fontWeight: 800, color: theme.accentSecondary, letterSpacing: 2.2, marginTop: 10 }}>{scene.ctaText || "FOR MORE CURRENT AFFAIRS"}</div>
+          <div style={{ fontSize: 50, fontWeight: 900, color: COMMON_COLORS.white, letterSpacing: 1.5 }}>{scene.title || kit.followTitle || "FOLLOW CAREERSCLOUD"}</div>
+          <div style={{ fontSize: 36, fontWeight: 800, color: theme.accentSecondary, letterSpacing: 2.2, marginTop: 10 }}>{scene.ctaText || kit.ctaText || "FOR MORE CURRENT AFFAIRS"}</div>
         </div>
         <div style={{ marginTop: 12, padding: "16px 46px", borderRadius: 999, background: `linear-gradient(90deg, ${COMMON_COLORS.gold}, ${COMMON_COLORS.goldDeep})`, color: theme.baseBg, fontSize: 28, fontWeight: 900, letterSpacing: 2.6, transform: `scale(${pulse})` }}>
-          {scene.ctaButton || "SUBSCRIBE • LIKE • SHARE"}
+          {scene.ctaButton || kit.ctaButton || "SUBSCRIBE • LIKE • SHARE"}
         </div>
       </AbsoluteFill>
     </AbsoluteFill>

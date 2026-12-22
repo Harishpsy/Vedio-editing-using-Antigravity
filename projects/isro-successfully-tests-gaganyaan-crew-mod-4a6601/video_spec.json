@@ -1,0 +1,156 @@
+{
+  "slug": "isro-successfully-tests-gaganyaan-crew-mod-4a6601",
+  "title": "ISRO successfully tests Gaganyaan crew module systems.",
+  "fps": 30,
+  "voice_profile": "shashmitha",
+  "keywords": {
+    "gold": [
+      "Demo Institute",
+      "ISRO",
+      "India",
+      "2026"
+    ],
+    "cyan": [
+      "2026"
+    ]
+  },
+  "assets": {
+    "hero_landmark": {
+      "queries": [
+        "ISRO successfully tests Gaganyaan crew module systems.",
+        "India Gate New Delhi sunset",
+        "New Delhi skyline"
+      ],
+      "skip": [
+        "logo",
+        "map",
+        "cartoon"
+      ]
+    },
+    "parliament": {
+      "queries": [
+        "New Parliament Building India",
+        "Sansad Bhavan New Delhi"
+      ],
+      "skip": [
+        "logo"
+      ]
+    },
+    "topic_visual": {
+      "queries": [
+        "ISRO successfully tests Gaganyaan crew module systems.",
+        "India government building",
+        "India news conference"
+      ],
+      "skip": [
+        "logo",
+        "cartoon",
+        "watermark"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "template": "intro",
+      "theme": "sunrise_heritage",
+      "durationSec": 3.8,
+      "bgAssets": [
+        "hero_landmark",
+        "parliament"
+      ],
+      "title": "CURRENT AFFAIRS",
+      "subtitle": "EXPLAINED",
+      "dateBadge": "DEMO INSTITUTE \u2022 2026"
+    },
+    {
+      "id": "scene2",
+      "template": "headline",
+      "theme": "breaking_news",
+      "tag": "BREAKING NEWS",
+      "bgAsset": "parliament",
+      "heroAsset": "hero_landmark",
+      "heroCaption": "ISRO successfully tests Gaganyaan crew module systems.",
+      "heroSubcaption": "Exam Brief",
+      "title": "ISRO SUCCESSFULLY TESTS GAGANYAAN CREW MODULE SY",
+      "subtitle": "EXPLAINED FOR EXAMS",
+      "voiceover": "Here is a current affairs update on ISRO successfully tests Gaganyaan crew module systems., explained clearly for competitive exam aspirants."
+    },
+    {
+      "id": "scene3",
+      "template": "overview",
+      "theme": "govt_architecture",
+      "tag": "KEY FACTS",
+      "bgAsset": "topic_visual",
+      "title": "WHAT YOU MUST REMEMBER",
+      "subtitle": "FROM THIS BRIEF",
+      "rows": [
+        {
+          "label": "TOPIC",
+          "value": "ISRO successfully tests Gaganyaan crew mod"
+        },
+        {
+          "label": "FACT 1",
+          "value": "Key facts: uncrewed test flight, Srihariko"
+        },
+        {
+          "label": "FACT 2",
+          "value": "Static GK: ISRO HQ Bengaluru, chairman lea"
+        },
+        {
+          "label": "FACT 3",
+          "value": "ISRO successfully tests Gaganyaan crew mod"
+        }
+      ],
+      "voiceover": "Key facts: uncrewed test flight, Sriharikota launch site. Static GK: ISRO HQ Bengaluru, chairman leads the agency. ISRO successfully tests Gaganyaan crew module systems."
+    },
+    {
+      "id": "scene4",
+      "template": "static_gk",
+      "theme": "static_gk",
+      "tag": "STATIC GK",
+      "bgAsset": "hero_landmark",
+      "title": "KEY FACTS",
+      "subtitle": "EXAM ESSENTIALS",
+      "facts": [
+        {
+          "label": "TOPIC",
+          "value": "ISRO successfully tests Gaga",
+          "sub": "Current Affairs",
+          "asset": "topic_visual"
+        },
+        {
+          "label": "FOCUS",
+          "value": "Key facts: uncrewed test fli",
+          "sub": "Must Remember",
+          "asset": "parliament"
+        },
+        {
+          "label": "INDIA",
+          "value": "New Delhi",
+          "sub": "National Capital",
+          "asset": "hero_landmark"
+        }
+      ],
+      "voiceover": "Revise ISRO successfully tests Gaganyaan crew module systems., including Key facts: uncrewed test flight, Sriharikota launch site. Keep the related Static GK ready for prelims and mains."
+    },
+    {
+      "id": "scene5",
+      "template": "closing",
+      "theme": "closing_finale",
+      "bgAsset": "hero_landmark",
+      "title": "FOLLOW DEMO INSTITUTE",
+      "ctaText": "FOR DAILY EXAM UPDATES",
+      "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+      "tailPad": 1.65,
+      "voiceover": "Follow Demo Institute for more current affairs."
+    }
+  ],
+  "brand": {
+    "name": "Demo Institute",
+    "followTitle": "FOLLOW DEMO INSTITUTE",
+    "ctaText": "FOR DAILY EXAM UPDATES",
+    "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+    "accent": "#E8A317"
+  }
+}

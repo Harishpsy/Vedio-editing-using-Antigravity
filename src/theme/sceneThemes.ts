@@ -172,8 +172,8 @@ export const SCENE_THEMES: Record<SceneThemeKey, SceneTheme> = {
 };
 
 export const COMMON_FONTS = {
-  heading: "'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif",
-  body: "'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif",
+  heading: "'Nirmala UI', 'Latha', 'Noto Sans Tamil', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif",
+  body: "'Nirmala UI', 'Latha', 'Noto Sans Tamil', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif",
 } as const;
 
 export const COMMON_COLORS = {

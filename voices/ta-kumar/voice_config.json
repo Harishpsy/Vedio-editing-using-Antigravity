@@ -1,0 +1,10 @@
+{
+  "name": "Kumar",
+  "language": "ta-IN",
+  "engine": "edge",
+  "edge_voice": "ta-LK-KumarNeural",
+  "rate": "-4%",
+  "pitch": "+0Hz",
+  "gender": "male",
+  "sample": "இன்றைய நடப்பு நிகழ்வுகளை போட்டித் தேர்வுகளுக்காக தெளிவாக விளக்குகிறோம்."
+}

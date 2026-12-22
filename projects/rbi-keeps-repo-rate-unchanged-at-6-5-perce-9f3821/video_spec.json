@@ -1,0 +1,157 @@
+{
+  "slug": "rbi-keeps-repo-rate-unchanged-at-6-5-perce-9f3821",
+  "title": "RBI keeps repo rate unchanged at 6.5 percent. Static GK: RBI HQ Mumbai.",
+  "fps": 30,
+  "voice_profile": "ta-valluvar",
+  "language": "ta",
+  "keywords": {
+    "gold": [
+      "Demo Institute",
+      "RBI",
+      "India",
+      "2026"
+    ],
+    "cyan": [
+      "2026"
+    ]
+  },
+  "assets": {
+    "hero_landmark": {
+      "queries": [
+        "RBI keeps repo rate unchanged at 6 5",
+        "RBI keeps repo rate unchanged at 6 5 India",
+        "India Gate New Delhi"
+      ],
+      "skip": [
+        "logo",
+        "map",
+        "cartoon"
+      ]
+    },
+    "parliament": {
+      "queries": [
+        "New Parliament Building India",
+        "Sansad Bhavan New Delhi"
+      ],
+      "skip": [
+        "logo"
+      ]
+    },
+    "topic_visual": {
+      "queries": [
+        "RBI keeps repo rate unchanged at 6 5",
+        "RBI keeps repo rate unchanged at 6 5 India",
+        "New Delhi government building"
+      ],
+      "skip": [
+        "logo",
+        "cartoon",
+        "watermark"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "template": "intro",
+      "theme": "sunrise_heritage",
+      "durationSec": 3.8,
+      "bgAssets": [
+        "hero_landmark",
+        "parliament"
+      ],
+      "title": "CURRENT AFFAIRS",
+      "subtitle": "EXPLAINED",
+      "dateBadge": "DEMO INSTITUTE \u2022 2026"
+    },
+    {
+      "id": "scene2",
+      "template": "headline",
+      "theme": "breaking_news",
+      "tag": "BREAKING NEWS",
+      "bgAsset": "parliament",
+      "heroAsset": "hero_landmark",
+      "heroCaption": "RBI keeps repo rate unchanged at 6.5 percent. Static GK: RBI HQ Mumbai.",
+      "heroSubcaption": "Exam Brief",
+      "title": "RBI KEEPS REPO RATE UNCHANGED AT 6.5 PERCENT. ST",
+      "subtitle": "EXPLAINED FOR EXAMS",
+      "voiceover": "\u0b87\u0ba9\u0bcd\u0bb1\u0bc8\u0baf \u0ba8\u0b9f\u0baa\u0bcd\u0baa\u0bc1 \u0ba8\u0bbf\u0b95\u0bb4\u0bcd\u0bb5\u0bc1: RBI keeps repo rate unchanged at 6.5 percent. Static GK: RBI HQ Mumbai.. \u0baa\u0bcb\u0b9f\u0bcd\u0b9f\u0bbf\u0ba4\u0bcd \u0ba4\u0bc7\u0bb0\u0bcd\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bbe\u0b95 \u0b87\u0ba4\u0bc8 \u0ba4\u0bc6\u0bb3\u0bbf\u0bb5\u0bbe\u0b95 \u0bb5\u0bbf\u0bb3\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bbf\u0bb1\u0bcb\u0bae\u0bcd."
+    },
+    {
+      "id": "scene3",
+      "template": "overview",
+      "theme": "govt_architecture",
+      "tag": "KEY FACTS",
+      "bgAsset": "topic_visual",
+      "title": "WHAT YOU MUST REMEMBER",
+      "subtitle": "FROM THIS BRIEF",
+      "rows": [
+        {
+          "label": "TOPIC",
+          "value": "RBI keeps repo rate unchanged at 6.5 perce"
+        },
+        {
+          "label": "FACT 1",
+          "value": "RBI keeps repo rate unchanged at 6.5 perce"
+        },
+        {
+          "label": "FACT 2",
+          "value": "Static GK: RBI HQ Mumbai."
+        },
+        {
+          "label": "FACT 3",
+          "value": "Revise the headline, institutions, and exa"
+        }
+      ],
+      "voiceover": "\u0ba8\u0bbf\u0ba9\u0bc8\u0bb5\u0bbf\u0bb2\u0bcd \u0b95\u0bca\u0bb3\u0bcd\u0bb3 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bbf\u0baf\u0bb5\u0bc8: RBI keeps repo rate unchanged at 6.5 percent. Static GK: RBI HQ Mumbai. Revise the headline, institutions, and exam keywords from this brief."
+    },
+    {
+      "id": "scene4",
+      "template": "static_gk",
+      "theme": "static_gk",
+      "tag": "STATIC GK",
+      "bgAsset": "hero_landmark",
+      "title": "KEY FACTS",
+      "subtitle": "EXAM ESSENTIALS",
+      "facts": [
+        {
+          "label": "TOPIC",
+          "value": "RBI keeps repo rate unchange",
+          "sub": "Current Affairs",
+          "asset": "topic_visual"
+        },
+        {
+          "label": "FOCUS",
+          "value": "RBI keeps repo rate unchange",
+          "sub": "Must Remember",
+          "asset": "parliament"
+        },
+        {
+          "label": "INDIA",
+          "value": "New Delhi",
+          "sub": "National Capital",
+          "asset": "hero_landmark"
+        }
+      ],
+      "voiceover": "RBI keeps repo rate unchanged at 6.5 percent. Static GK: RBI HQ Mumbai. \u0b89\u0b9f\u0ba9\u0bcd \u0ba4\u0bca\u0b9f\u0bb0\u0bcd\u0baa\u0bc1\u0b9f\u0bc8\u0baf \u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bbe\u0ba9 \u0baa\u0bca\u0ba4\u0bc1 \u0b85\u0bb1\u0bbf\u0bb5\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0ba4\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd. \u0bae\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0baf \u0b95\u0bc1\u0bb1\u0bbf\u0baa\u0bcd\u0baa\u0bc1: RBI keeps repo rate unchanged at 6.5 percent."
+    },
+    {
+      "id": "scene5",
+      "template": "closing",
+      "theme": "closing_finale",
+      "bgAsset": "hero_landmark",
+      "title": "FOLLOW DEMO INSTITUTE",
+      "ctaText": "FOR DAILY EXAM UPDATES",
+      "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+      "tailPad": 1.65,
+      "voiceover": "Demo Institute \u0b89\u0b9f\u0ba9\u0bcd \u0bae\u0bc7\u0bb2\u0bc1\u0bae\u0bcd \u0ba8\u0b9f\u0baa\u0bcd\u0baa\u0bc1 \u0ba8\u0bbf\u0b95\u0bb4\u0bcd\u0bb5\u0bc1\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0baa\u0bbf\u0ba9\u0bcd\u0ba4\u0bca\u0b9f\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd."
+    }
+  ],
+  "brand": {
+    "name": "Demo Institute",
+    "followTitle": "FOLLOW DEMO INSTITUTE",
+    "ctaText": "FOR DAILY EXAM UPDATES",
+    "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+    "accent": "#E8A317"
+  }
+}

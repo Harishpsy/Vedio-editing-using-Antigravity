@@ -1,0 +1,771 @@
+{
+  "spec": {
+    "slug": "how-to-prepare-a-weekly-study-plan-309293",
+    "title": "How to prepare a weekly study plan",
+    "fps": 30,
+    "voice_profile": "en-neerja",
+    "language": "en",
+    "video_type": "tutorial",
+    "keywords": {
+      "gold": [
+        "Demo Institute",
+        "How",
+        "2026"
+      ],
+      "cyan": [
+        "2026"
+      ]
+    },
+    "assets": {
+      "hero_visual": {
+        "queries": [
+          "How to prepare a weekly study plan",
+          "How to prepare a weekly study plan photo",
+          "hands working"
+        ],
+        "skip": [
+          "logo",
+          "map",
+          "cartoon"
+        ]
+      },
+      "support_visual": {
+        "queries": [
+          "How to prepare a weekly study plan detail",
+          "notebook planning"
+        ],
+        "skip": [
+          "logo"
+        ]
+      },
+      "topic_visual": {
+        "queries": [
+          "How to prepare a weekly study plan",
+          "How to prepare a weekly study plan scene",
+          "hands working"
+        ],
+        "skip": [
+          "logo",
+          "cartoon",
+          "watermark"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "id": "scene1",
+        "template": "intro",
+        "theme": "sunrise_heritage",
+        "durationSec": 3.8,
+        "bgAssets": [
+          "hero_visual",
+          "support_visual"
+        ],
+        "title": "HOW TO",
+        "subtitle": "STEP BY STEP",
+        "dateBadge": "DEMO INSTITUTE \u2022 2026"
+      },
+      {
+        "id": "scene2",
+        "template": "headline",
+        "theme": "breaking_news",
+        "tag": "TUTORIAL",
+        "bgAsset": "support_visual",
+        "heroAsset": "hero_visual",
+        "heroCaption": "How to prepare a weekly study plan",
+        "heroSubcaption": "How-to Brief",
+        "title": "HOW TO PREPARE A WEEKLY STUDY PLAN",
+        "subtitle": "FOLLOW ALONG",
+        "voiceover": "Here is a simple how-to for How to prepare a weekly study plan. Follow these steps."
+      },
+      {
+        "id": "scene3",
+        "template": "overview",
+        "theme": "science_tech",
+        "tag": "KEY FACTS",
+        "bgAsset": "topic_visual",
+        "title": "BEFORE YOU START",
+        "subtitle": "WHAT YOU NEED",
+        "rows": [
+          {
+            "label": "TOPIC",
+            "value": "How to prepare a weekly study plan"
+          },
+          {
+            "label": "POINT 1",
+            "value": "Block two focused hours each morning."
+          },
+          {
+            "label": "POINT 2",
+            "value": "Revise one subject after lunch."
+          },
+          {
+            "label": "POINT 3",
+            "value": "Review mistakes before sleep."
+          }
+        ],
+        "voiceover": "Block two focused hours each morning. Revise one subject after lunch. Review mistakes before sleep."
+      },
+      {
+        "id": "scene4",
+        "template": "process_steps",
+        "theme": "civic_process",
+        "tag": "STEPS",
+        "bgAsset": "hero_visual",
+        "title": "DO THIS NEXT",
+        "steps": [
+          {
+            "badge": "1",
+            "title": "STEP 1",
+            "detail": "Block two focused hours each morning."
+          },
+          {
+            "badge": "2",
+            "title": "STEP 2",
+            "detail": "Revise one subject after lunch."
+          },
+          {
+            "badge": "3",
+            "title": "STEP 3",
+            "detail": "Review mistakes before sleep."
+          }
+        ],
+        "voiceover": "Follow these steps for How to prepare a weekly study plan. Start with Block two focused hours each morning.."
+      },
+      {
+        "id": "scene5",
+        "template": "closing",
+        "theme": "closing_finale",
+        "bgAsset": "hero_visual",
+        "title": "FOLLOW DEMO INSTITUTE",
+        "ctaText": "FOR MORE HOW-TO VIDEOS",
+        "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+        "tailPad": 1.65,
+        "voiceover": "Follow Demo Institute for more videos."
+      }
+    ],
+    "brand": {
+      "name": "Demo Institute",
+      "followTitle": "FOLLOW DEMO INSTITUTE",
+      "ctaText": "FOR MORE HOW-TO VIDEOS",
+      "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+      "accent": "#E8A317"
+    }
+  },
+  "assetMap": {
+    "support_visual": "assets/images/how-to-prepare-a-weekly-study-plan-309293/support_visual.jpg"
+  },
+  "audioManifest": {
+    "fps": 30,
+    "totalSeconds": 31.633,
+    "totalFrames": 949,
+    "scenes": {
+      "scene1": {
+        "startSec": 0.0,
+        "endSec": 3.8,
+        "durationSec": 3.8,
+        "startFrame": 0,
+        "endFrame": 114,
+        "durationFrames": 114
+      },
+      "scene2": {
+        "startSec": 3.8,
+        "endSec": 11.317,
+        "durationSec": 7.517,
+        "voStartSec": 4.1,
+        "voDurationSec": 6.667,
+        "startFrame": 114,
+        "endFrame": 340,
+        "durationFrames": 226
+      },
+      "scene3": {
+        "startSec": 11.317,
+        "endSec": 18.417,
+        "durationSec": 7.1,
+        "voStartSec": 11.617,
+        "voDurationSec": 6.25,
+        "startFrame": 340,
+        "endFrame": 552,
+        "durationFrames": 212
+      },
+      "scene4": {
+        "startSec": 18.417,
+        "endSec": 27.183,
+        "durationSec": 8.767,
+        "voStartSec": 18.717,
+        "voDurationSec": 7.917,
+        "startFrame": 552,
+        "endFrame": 815,
+        "durationFrames": 263
+      },
+      "scene5": {
+        "startSec": 27.183,
+        "endSec": 31.633,
+        "durationSec": 4.45,
+        "voStartSec": 27.483,
+        "voDurationSec": 2.5,
+        "startFrame": 815,
+        "endFrame": 949,
+        "durationFrames": 134
+      }
+    },
+    "subtitleChunks": [
+      {
+        "startFrame": 123,
+        "endFrame": 186,
+        "startSec": 4.1,
+        "endSec": 6.186,
+        "words": [
+          {
+            "word": "Here",
+            "tag": "normal",
+            "startSec": 4.1,
+            "endSec": 4.48,
+            "startFrame": 123,
+            "endFrame": 134
+          },
+          {
+            "word": "is",
+            "tag": "normal",
+            "startSec": 4.48,
+            "endSec": 4.73,
+            "startFrame": 134,
+            "endFrame": 142
+          },
+          {
+            "word": "a",
+            "tag": "normal",
+            "startSec": 4.73,
+            "endSec": 4.915,
+            "startFrame": 142,
+            "endFrame": 147
+          },
+          {
+            "word": "simple",
+            "tag": "normal",
+            "startSec": 4.915,
+            "endSec": 5.425,
+            "startFrame": 147,
+            "endFrame": 163
+          },
+          {
+            "word": "how-to",
+            "tag": "normal",
+            "startSec": 5.425,
+            "endSec": 5.87,
+            "startFrame": 163,
+            "endFrame": 176
+          },
+          {
+            "word": "for",
+            "tag": "normal",
+            "startSec": 5.87,
+            "endSec": 6.186,
+            "startFrame": 176,
+            "endFrame": 186
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 186,
+        "endFrame": 254,
+        "startSec": 6.186,
+        "endSec": 8.466,
+        "words": [
+          {
+            "word": "How",
+            "tag": "gold",
+            "startSec": 6.186,
+            "endSec": 6.501,
+            "startFrame": 186,
+            "endFrame": 195
+          },
+          {
+            "word": "to",
+            "tag": "normal",
+            "startSec": 6.501,
+            "endSec": 6.751,
+            "startFrame": 195,
+            "endFrame": 203
+          },
+          {
+            "word": "prepare",
+            "tag": "normal",
+            "startSec": 6.751,
+            "endSec": 7.326,
+            "startFrame": 203,
+            "endFrame": 220
+          },
+          {
+            "word": "a",
+            "tag": "normal",
+            "startSec": 7.326,
+            "endSec": 7.511,
+            "startFrame": 220,
+            "endFrame": 225
+          },
+          {
+            "word": "weekly",
+            "tag": "normal",
+            "startSec": 7.511,
+            "endSec": 8.021,
+            "startFrame": 225,
+            "endFrame": 241
+          },
+          {
+            "word": "study",
+            "tag": "normal",
+            "startSec": 8.021,
+            "endSec": 8.466,
+            "startFrame": 241,
+            "endFrame": 254
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 254,
+        "endFrame": 273,
+        "startSec": 8.466,
+        "endSec": 9.106,
+        "words": [
+          {
+            "word": "plan.",
+            "tag": "normal",
+            "startSec": 8.466,
+            "endSec": 9.106,
+            "startFrame": 254,
+            "endFrame": 273
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 273,
+        "endFrame": 323,
+        "startSec": 9.106,
+        "endSec": 10.767,
+        "words": [
+          {
+            "word": "Follow",
+            "tag": "normal",
+            "startSec": 9.106,
+            "endSec": 9.616,
+            "startFrame": 273,
+            "endFrame": 288
+          },
+          {
+            "word": "these",
+            "tag": "normal",
+            "startSec": 9.616,
+            "endSec": 10.061,
+            "startFrame": 288,
+            "endFrame": 302
+          },
+          {
+            "word": "steps.",
+            "tag": "normal",
+            "startSec": 10.061,
+            "endSec": 10.767,
+            "startFrame": 302,
+            "endFrame": 323
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 348,
+        "endFrame": 419,
+        "startSec": 11.617,
+        "endSec": 13.983,
+        "words": [
+          {
+            "word": "Block",
+            "tag": "normal",
+            "startSec": 11.617,
+            "endSec": 11.968,
+            "startFrame": 348,
+            "endFrame": 359
+          },
+          {
+            "word": "two",
+            "tag": "normal",
+            "startSec": 11.968,
+            "endSec": 12.217,
+            "startFrame": 359,
+            "endFrame": 367
+          },
+          {
+            "word": "focused",
+            "tag": "normal",
+            "startSec": 12.217,
+            "endSec": 12.672,
+            "startFrame": 367,
+            "endFrame": 380
+          },
+          {
+            "word": "hours",
+            "tag": "normal",
+            "startSec": 12.672,
+            "endSec": 13.023,
+            "startFrame": 380,
+            "endFrame": 391
+          },
+          {
+            "word": "each",
+            "tag": "normal",
+            "startSec": 13.023,
+            "endSec": 13.323,
+            "startFrame": 391,
+            "endFrame": 400
+          },
+          {
+            "word": "morning.",
+            "tag": "normal",
+            "startSec": 13.323,
+            "endSec": 13.983,
+            "startFrame": 400,
+            "endFrame": 419
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 419,
+        "endFrame": 480,
+        "startSec": 13.983,
+        "endSec": 15.998,
+        "words": [
+          {
+            "word": "Revise",
+            "tag": "normal",
+            "startSec": 13.983,
+            "endSec": 14.386,
+            "startFrame": 419,
+            "endFrame": 432
+          },
+          {
+            "word": "one",
+            "tag": "normal",
+            "startSec": 14.386,
+            "endSec": 14.635,
+            "startFrame": 432,
+            "endFrame": 439
+          },
+          {
+            "word": "subject",
+            "tag": "normal",
+            "startSec": 14.635,
+            "endSec": 15.089,
+            "startFrame": 439,
+            "endFrame": 453
+          },
+          {
+            "word": "after",
+            "tag": "normal",
+            "startSec": 15.089,
+            "endSec": 15.441,
+            "startFrame": 453,
+            "endFrame": 463
+          },
+          {
+            "word": "lunch.",
+            "tag": "normal",
+            "startSec": 15.441,
+            "endSec": 15.998,
+            "startFrame": 463,
+            "endFrame": 480
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 480,
+        "endFrame": 536,
+        "startSec": 15.998,
+        "endSec": 17.867,
+        "words": [
+          {
+            "word": "Review",
+            "tag": "normal",
+            "startSec": 15.998,
+            "endSec": 16.401,
+            "startFrame": 480,
+            "endFrame": 492
+          },
+          {
+            "word": "mistakes",
+            "tag": "normal",
+            "startSec": 16.401,
+            "endSec": 16.907,
+            "startFrame": 492,
+            "endFrame": 507
+          },
+          {
+            "word": "before",
+            "tag": "normal",
+            "startSec": 16.907,
+            "endSec": 17.31,
+            "startFrame": 507,
+            "endFrame": 519
+          },
+          {
+            "word": "sleep.",
+            "tag": "normal",
+            "startSec": 17.31,
+            "endSec": 17.867,
+            "startFrame": 519,
+            "endFrame": 536
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 562,
+        "endFrame": 626,
+        "startSec": 18.717,
+        "endSec": 20.851,
+        "words": [
+          {
+            "word": "Follow",
+            "tag": "normal",
+            "startSec": 18.717,
+            "endSec": 19.194,
+            "startFrame": 562,
+            "endFrame": 576
+          },
+          {
+            "word": "these",
+            "tag": "normal",
+            "startSec": 19.194,
+            "endSec": 19.611,
+            "startFrame": 576,
+            "endFrame": 588
+          },
+          {
+            "word": "steps",
+            "tag": "normal",
+            "startSec": 19.611,
+            "endSec": 20.028,
+            "startFrame": 588,
+            "endFrame": 601
+          },
+          {
+            "word": "for",
+            "tag": "normal",
+            "startSec": 20.028,
+            "endSec": 20.322,
+            "startFrame": 601,
+            "endFrame": 610
+          },
+          {
+            "word": "How",
+            "tag": "gold",
+            "startSec": 20.322,
+            "endSec": 20.617,
+            "startFrame": 610,
+            "endFrame": 619
+          },
+          {
+            "word": "to",
+            "tag": "normal",
+            "startSec": 20.617,
+            "endSec": 20.851,
+            "startFrame": 619,
+            "endFrame": 626
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 626,
+        "endFrame": 692,
+        "startSec": 20.851,
+        "endSec": 23.057,
+        "words": [
+          {
+            "word": "prepare",
+            "tag": "normal",
+            "startSec": 20.851,
+            "endSec": 21.39,
+            "startFrame": 626,
+            "endFrame": 642
+          },
+          {
+            "word": "a",
+            "tag": "normal",
+            "startSec": 21.39,
+            "endSec": 21.563,
+            "startFrame": 642,
+            "endFrame": 647
+          },
+          {
+            "word": "weekly",
+            "tag": "normal",
+            "startSec": 21.563,
+            "endSec": 22.041,
+            "startFrame": 647,
+            "endFrame": 661
+          },
+          {
+            "word": "study",
+            "tag": "normal",
+            "startSec": 22.041,
+            "endSec": 22.457,
+            "startFrame": 661,
+            "endFrame": 674
+          },
+          {
+            "word": "plan.",
+            "tag": "normal",
+            "startSec": 22.457,
+            "endSec": 23.057,
+            "startFrame": 674,
+            "endFrame": 692
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 692,
+        "endFrame": 765,
+        "startSec": 23.057,
+        "endSec": 25.496,
+        "words": [
+          {
+            "word": "Start",
+            "tag": "normal",
+            "startSec": 23.057,
+            "endSec": 23.473,
+            "startFrame": 692,
+            "endFrame": 704
+          },
+          {
+            "word": "with",
+            "tag": "normal",
+            "startSec": 23.473,
+            "endSec": 23.829,
+            "startFrame": 704,
+            "endFrame": 715
+          },
+          {
+            "word": "Block",
+            "tag": "normal",
+            "startSec": 23.829,
+            "endSec": 24.246,
+            "startFrame": 715,
+            "endFrame": 727
+          },
+          {
+            "word": "two",
+            "tag": "normal",
+            "startSec": 24.246,
+            "endSec": 24.541,
+            "startFrame": 727,
+            "endFrame": 736
+          },
+          {
+            "word": "focused",
+            "tag": "normal",
+            "startSec": 24.541,
+            "endSec": 25.079,
+            "startFrame": 736,
+            "endFrame": 752
+          },
+          {
+            "word": "hours",
+            "tag": "normal",
+            "startSec": 25.079,
+            "endSec": 25.496,
+            "startFrame": 752,
+            "endFrame": 765
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 765,
+        "endFrame": 799,
+        "startSec": 25.496,
+        "endSec": 26.633,
+        "words": [
+          {
+            "word": "each",
+            "tag": "normal",
+            "startSec": 25.496,
+            "endSec": 25.851,
+            "startFrame": 765,
+            "endFrame": 776
+          },
+          {
+            "word": "morning..",
+            "tag": "normal",
+            "startSec": 25.851,
+            "endSec": 26.633,
+            "startFrame": 776,
+            "endFrame": 799
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 824,
+        "endFrame": 899,
+        "startSec": 27.483,
+        "endSec": 29.983,
+        "words": [
+          {
+            "word": "Follow",
+            "tag": "normal",
+            "startSec": 27.483,
+            "endSec": 27.9,
+            "startFrame": 824,
+            "endFrame": 837
+          },
+          {
+            "word": "Demo",
+            "tag": "gold",
+            "startSec": 27.9,
+            "endSec": 28.21,
+            "startFrame": 837,
+            "endFrame": 846
+          },
+          {
+            "word": "Institute",
+            "tag": "gold",
+            "startSec": 28.21,
+            "endSec": 28.786,
+            "startFrame": 846,
+            "endFrame": 864
+          },
+          {
+            "word": "for",
+            "tag": "normal",
+            "startSec": 28.786,
+            "endSec": 29.044,
+            "startFrame": 864,
+            "endFrame": 871
+          },
+          {
+            "word": "more",
+            "tag": "normal",
+            "startSec": 29.044,
+            "endSec": 29.354,
+            "startFrame": 871,
+            "endFrame": 881
+          },
+          {
+            "word": "videos.",
+            "tag": "normal",
+            "startSec": 29.354,
+            "endSec": 29.983,
+            "startFrame": 881,
+            "endFrame": 899
+          }
+        ],
+        "sceneId": "scene5"
+      }
+    ]
+  }
+}

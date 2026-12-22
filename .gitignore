@@ -28,6 +28,10 @@ reference short's/
 .env
 .env.local
 
+# BriefReel product runtime
+product/data/
+public/assets/brands/
+
 # OS / Editor
 .DS_Store
 Thumbs.db
