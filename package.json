@@ -15,6 +15,7 @@
     "render:dholavira-short": "remotion render src/index.ts DholaviraShortReel output/dholavira-2026/video_short_silent.mp4 --codec=h264 --image-format=png --pixel-format=yuv420p --crf=16 --concurrency=6 && python scripts/mux_dholavira_short_audio.py",
     "render:gaganyaan": "remotion render src/index.ts GaganyaanReel output/gaganyaan-2026/video_silent.mp4 --codec=h264 --image-format=png --pixel-format=yuv420p --crf=16 --concurrency=6 && python scripts/mux_gaganyaan_audio.py",
     "render:saf": "remotion render src/index.ts AirIndiaIOCLSAF2026 output/air-india-saf-2026/video_silent.mp4 --codec=h264 --image-format=png --pixel-format=yuv420p --crf=16 --gl=angle --concurrency=4 && python scripts/mux_saf_audio.py",
+    "render:coir": "remotion render src/index.ts CoirVikasYojanaReel output/coir-vikas-yojana-2026/video_silent.mp4 --codec=h264 --image-format=png --pixel-format=yuv420p --crf=16 --concurrency=4 && python scripts/mux_coir_audio.py",
     "render:color-economies": "remotion render src/index.ts ColorEconomiesYouTube youtube-videos/output/color-economies-2026_silent.mp4 --codec=h264 --image-format=jpeg --jpeg-quality=88 --pixel-format=yuv420p --crf=18 --props=youtube-videos/projects/color-economies-2026/props.silent.json --concurrency=2 && python scripts/mux_color_economies_audio.py",
     "dashboard": "python scripts/agent/dashboard_server.py --open",
     "telegram": "python scripts/agent/telegram_bot.py",

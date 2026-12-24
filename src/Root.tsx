@@ -39,10 +39,22 @@ import { PLFSVideo } from "./PLFSVideo";
 import plfsManifest from "./data/plfsAudioManifest.json";
 import { AirIndiaSafVideo } from "./AirIndiaSafVideo";
 import safManifest from "./data/safAudioManifest.json";
+import { CoirVikasYojanaVideo } from "./CoirVikasYojanaVideo";
+import coirManifest from "./data/coirAudioManifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Coir-Vikas-Yojana-2026">
+        <Composition
+          id="CoirVikasYojanaReel"
+          component={CoirVikasYojanaVideo}
+          durationInFrames={coirManifest.totalFrames}
+          fps={coirManifest.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
       <Folder name="AirIndia-IOCL-SAF-2026">
         <Composition
           id="AirIndiaIOCLSAF2026"
