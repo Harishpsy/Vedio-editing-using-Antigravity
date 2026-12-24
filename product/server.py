@@ -28,6 +28,7 @@ if PRODUCT_DIR not in sys.path:
     sys.path.insert(0, PRODUCT_DIR)
 
 import engine  # noqa: E402
+import layout_export  # noqa: E402
 import store  # noqa: E402
 from video_types import get_video_type, public_video_types  # noqa: E402
 from voices import ensure_preview, get_voice, public_voices  # noqa: E402
@@ -39,6 +40,18 @@ os.makedirs(os.path.join(DATA_DIR, "brands"), exist_ok=True)
 
 def _json_bytes(payload: Dict[str, Any]) -> bytes:
     return json.dumps(payload).encode("utf-8")
+
+
+def _decode_upload(raw: Any, max_bytes: int) -> bytes:
+    text = str(raw or "")
+    if "," in text:
+        text = text.split(",", 1)[1]
+    data = base64.b64decode(text)
+    if len(data) > max_bytes:
+        raise ValueError(f"Upload is too large. Keep it under {max_bytes // (1024 * 1024)} MB.")
+    if len(data) < 64:
+        raise ValueError("Upload is empty or unreadable.")
+    return data
 
 
 class BriefReelHandler(BaseHTTPRequestHandler):
@@ -343,13 +356,24 @@ class BriefReelHandler(BaseHTTPRequestHandler):
             org = store.get_org_for_user(user["id"])
             topic = str(body.get("topic") or "").strip()
             image_b64 = body.get("imageBase64")
+            ref_b64 = body.get("referenceVideoBase64")
+            voice_b64 = body.get("voiceSampleBase64")
+            module = str(body.get("module") or "studio")
+            if module not in ("studio", "match"):
+                module = "studio"
             mode = str(body.get("mode") or "storyboard")
             if mode not in ("storyboard", "preview", "full"):
                 mode = "storyboard"
             default_voice = store.get_brand(org["id"]).get("voiceId") or "en-neerja"
             voice = get_voice(str(body.get("voiceId") or default_voice))
             video_type = get_video_type(str(body.get("videoType") or "current_affairs"))
-            if not topic and not image_b64:
+            if ref_b64 or voice_b64:
+                module = "match"
+            if module == "match":
+                if not topic:
+                    self._send_json({"error": "Paste a prompt for the new video."}, 400)
+                    return
+            elif not topic and not image_b64:
                 self._send_json({"error": "Paste a brief or upload a source image."}, 400)
                 return
             credits = 0 if mode == "storyboard" else 1
@@ -357,6 +381,7 @@ class BriefReelHandler(BaseHTTPRequestHandler):
                 self._send_json({"error": "You are out of credits. Upgrade your plan to keep rendering."}, 402)
                 return
             title = (topic.splitlines()[0] if topic else "Infographic brief")[:90]
+            voice_id = "clone" if voice_b64 else voice["id"]
             job = store.create_job(
                 org["id"],
                 user["id"],
@@ -365,20 +390,46 @@ class BriefReelHandler(BaseHTTPRequestHandler):
                 slug=engine.unique_slug(title, secrets.token_hex(3)),
                 mode=mode,
                 credits=credits,
-                voice_id=voice["id"],
-                language=voice["language"],
+                voice_id=voice_id,
+                language=voice["language"] if voice_id != "clone" else str(body.get("language") or voice["language"] or "en"),
                 video_type=video_type["id"],
+                module=module,
             )
             if credits:
                 store.adjust_credits(org["id"], -credits)
-            if image_b64:
-                ext = str(body.get("imageExt") or "png").lower().lstrip(".")
-                if ext not in ("png", "jpg", "jpeg", "webp"):
-                    ext = "png"
-                if "," in image_b64:
-                    image_b64 = image_b64.split(",", 1)[1]
-                with open(os.path.join(UPLOAD_DIR, f"{job['id']}.{ext}"), "wb") as f:
-                    f.write(base64.b64decode(image_b64))
+            try:
+                if image_b64:
+                    ext = str(body.get("imageExt") or "png").lower().lstrip(".")
+                    if ext not in ("png", "jpg", "jpeg", "webp"):
+                        ext = "png"
+                    with open(os.path.join(UPLOAD_DIR, f"{job['id']}.{ext}"), "wb") as f:
+                        f.write(_decode_upload(image_b64, 12 * 1024 * 1024))
+                if ref_b64:
+                    ext = str(body.get("referenceVideoExt") or "mp4").lower().lstrip(".")
+                    if ext == "quicktime":
+                        ext = "mov"
+                    if ext not in ("mp4", "webm", "mov", "mkv", "m4v"):
+                        ext = "mp4"
+                    with open(os.path.join(UPLOAD_DIR, f"{job['id']}.ref.{ext}"), "wb") as f:
+                        f.write(_decode_upload(ref_b64, 80 * 1024 * 1024))
+                if voice_b64:
+                    ext = str(body.get("voiceSampleExt") or "wav").lower().lstrip(".")
+                    if ext in ("mpeg", "mpga"):
+                        ext = "mp3"
+                    if ext not in ("wav", "mp3", "m4a", "aac", "ogg", "webm", "flac"):
+                        ext = "wav"
+                    with open(os.path.join(UPLOAD_DIR, f"{job['id']}.voice.{ext}"), "wb") as f:
+                        f.write(_decode_upload(voice_b64, 20 * 1024 * 1024))
+                    transcript = str(body.get("voiceTranscript") or "").strip()
+                    if transcript:
+                        with open(os.path.join(UPLOAD_DIR, f"{job['id']}.voice.txt"), "w", encoding="utf-8") as f:
+                            f.write(transcript)
+            except Exception as exc:
+                store.update_job(job["id"], status="error", stage="error", error=str(exc))
+                if credits:
+                    store.adjust_credits(org["id"], credits)
+                self._send_json({"error": str(exc)}, 400)
+                return
             self._send_json({"job": store.get_job(job["id"]), "user": store.public_user(user)})
             return
 
@@ -402,6 +453,7 @@ class BriefReelHandler(BaseHTTPRequestHandler):
                 self._send_json({"error": "You are out of credits. Upgrade your plan to keep rendering."}, 402)
                 return
             store.adjust_credits(org["id"], -1)
+            engine.clear_cancel(job_id)
             voice = get_voice(str(body.get("voiceId") or job.get("voiceId") or "en-neerja"))
             store.update_job(
                 job_id,
@@ -411,11 +463,71 @@ class BriefReelHandler(BaseHTTPRequestHandler):
                 credits_charged=1,
                 error=None,
                 video_url=None,
+                source_video_url=None,
+                layout_json=None,
                 voice_id=voice["id"],
                 language=voice["language"],
             )
             store.append_log(job_id, f"[engine] Queued {mode} render from reviewed storyboard.")
             self._send_json({"job": store.get_job(job_id), "user": store.public_user(store.get_user(user["id"]))})
+            return
+
+        if path.startswith("/api/jobs/") and path.endswith("/layout"):
+            user = self._require_user()
+            if not user:
+                return
+            job_id = path.split("/")[-2]
+            job = store.get_job(job_id)
+            org = store.get_org_for_user(user["id"])
+            if not job or (not store.is_admin(user) and not any(item["id"] == job_id for item in store.list_jobs(org["id"]))):
+                self._send_json({"error": "Job not found"}, 404)
+                return
+            if not job.get("videoUrl") and not job.get("sourceVideoUrl"):
+                self._send_json({"error": "Render the video before adjusting size and position."}, 400)
+                return
+            try:
+                layout = layout_export.normalize_layout(body)
+                src_path, source_url = layout_export.resolve_source(job)
+                if layout_export.is_identity(layout):
+                    video_url = source_url
+                else:
+                    dest = layout_export.layout_video_path(job["slug"])
+                    layout_export.export_layout(src_path, dest, layout)
+                    video_url = layout_export.layout_public_url(job["slug"])
+                store.update_job(
+                    job_id,
+                    layout_json=json.dumps(layout),
+                    source_video_url=source_url,
+                    video_url=video_url,
+                )
+                store.append_log(job_id, "[layout] Applied size and position from the finished MP4. No Remotion re-render.")
+            except Exception as exc:
+                self._send_json({"error": str(exc)}, 400)
+                return
+            self._send_json({"job": store.get_job(job_id)})
+            return
+
+        if path.startswith("/api/jobs/") and path.endswith("/stop"):
+            user = self._require_user()
+            if not user:
+                return
+            job_id = path.split("/")[-2]
+            job = store.get_job(job_id)
+            org = store.get_org_for_user(user["id"])
+            if not job or (not store.is_admin(user) and not any(item["id"] == job_id for item in store.list_jobs(org["id"]))):
+                self._send_json({"error": "Job not found"}, 404)
+                return
+            if job.get("status") not in ("queued", "running"):
+                self._send_json({"error": "Only a queued or running video can be stopped."}, 400)
+                return
+            engine.request_stop(job_id)
+            fresh = store.get_job(job_id)
+            if fresh and fresh.get("status") in ("queued", "running"):
+                engine.mark_stopped(job_id, store.job_org_id(job_id))
+            self._send_json({
+                "job": store.get_job(job_id),
+                "user": store.public_user(store.get_user(user["id"])),
+            })
             return
 
         if path.startswith("/api/jobs/") and path.endswith("/approve"):

@@ -1,0 +1,157 @@
+{
+  "slug": "rbi-keeps-repo-rate-unchanged-a8f93f",
+  "title": "RBI keeps repo rate unchanged.",
+  "fps": 30,
+  "voice_profile": "en-neerja",
+  "language": "en",
+  "video_type": "current_affairs",
+  "keywords": {
+    "gold": [
+      "Demo Institute",
+      "RBI",
+      "2026"
+    ],
+    "cyan": [
+      "2026"
+    ]
+  },
+  "assets": {
+    "hero_visual": {
+      "queries": [
+        "RBI keeps repo rate unchanged",
+        "RBI keeps repo rate unchanged photo",
+        "India Gate New Delhi"
+      ],
+      "skip": [
+        "logo",
+        "map",
+        "cartoon"
+      ]
+    },
+    "support_visual": {
+      "queries": [
+        "RBI keeps repo rate unchanged detail",
+        "New Delhi government building"
+      ],
+      "skip": [
+        "logo"
+      ]
+    },
+    "topic_visual": {
+      "queries": [
+        "RBI keeps repo rate unchanged",
+        "RBI keeps repo rate unchanged India",
+        "India Gate New Delhi"
+      ],
+      "skip": [
+        "logo",
+        "cartoon",
+        "watermark"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "template": "intro",
+      "theme": "sunrise_heritage",
+      "durationSec": 3.8,
+      "bgAssets": [
+        "hero_visual",
+        "support_visual"
+      ],
+      "title": "CURRENT AFFAIRS",
+      "subtitle": "EXPLAINED",
+      "dateBadge": "DEMO INSTITUTE \u2022 2026"
+    },
+    {
+      "id": "scene2",
+      "template": "headline",
+      "theme": "breaking_news",
+      "tag": "BREAKING NEWS",
+      "bgAsset": "support_visual",
+      "heroAsset": "hero_visual",
+      "heroCaption": "RBI keeps repo rate unchanged.",
+      "heroSubcaption": "Exam Brief",
+      "title": "RBI KEEPS REPO RATE UNCHANGED.",
+      "subtitle": "EXPLAINED FOR EXAMS",
+      "voiceover": "Here is a current affairs update on RBI keeps repo rate unchanged., explained clearly for competitive exam aspirants."
+    },
+    {
+      "id": "scene3",
+      "template": "overview",
+      "theme": "govt_architecture",
+      "tag": "KEY FACTS",
+      "bgAsset": "topic_visual",
+      "title": "WHAT YOU MUST REMEMBER",
+      "subtitle": "FROM THIS BRIEF",
+      "rows": [
+        {
+          "label": "TOPIC",
+          "value": "RBI keeps repo rate unchanged."
+        },
+        {
+          "label": "POINT 1",
+          "value": "RBI keeps repo rate unchanged."
+        },
+        {
+          "label": "POINT 2",
+          "value": "Revise the headline, institutions, and exa"
+        },
+        {
+          "label": "POINT 3",
+          "value": "Revise the headline, institutions, and exa"
+        }
+      ],
+      "voiceover": "RBI keeps repo rate unchanged. Revise the headline, institutions, and exam keywords from this brief. Revise the headline, institutions, and exam keywords from this brief."
+    },
+    {
+      "id": "scene4",
+      "template": "static_gk",
+      "theme": "static_gk",
+      "tag": "STATIC GK",
+      "bgAsset": "hero_visual",
+      "title": "KEY FACTS",
+      "subtitle": "EXAM ESSENTIALS",
+      "facts": [
+        {
+          "label": "TOPIC",
+          "value": "RBI keeps repo rate unchange",
+          "sub": "Current affairs",
+          "asset": "topic_visual"
+        },
+        {
+          "label": "FOCUS",
+          "value": "RBI keeps repo rate unchange",
+          "sub": "Must Remember",
+          "asset": "support_visual"
+        },
+        {
+          "label": "NOTE",
+          "value": "Revise the headline, institu",
+          "sub": "Revise the headline, institu",
+          "asset": "hero_visual"
+        }
+      ],
+      "voiceover": "Revise RBI keeps repo rate unchanged., including RBI keeps repo rate unchanged.. Keep the related Static GK ready for prelims and mains."
+    },
+    {
+      "id": "scene5",
+      "template": "closing",
+      "theme": "closing_finale",
+      "bgAsset": "hero_visual",
+      "title": "FOLLOW DEMO INSTITUTE",
+      "ctaText": "FOR DAILY EXAM UPDATES",
+      "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+      "tailPad": 1.65,
+      "voiceover": "Follow Demo Institute for more current affairs."
+    }
+  ],
+  "brand": {
+    "name": "Demo Institute",
+    "followTitle": "FOLLOW DEMO INSTITUTE",
+    "ctaText": "FOR DAILY EXAM UPDATES",
+    "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+    "accent": "#E8A317"
+  }
+}

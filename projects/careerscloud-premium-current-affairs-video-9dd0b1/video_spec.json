@@ -1,0 +1,157 @@
+{
+  "slug": "careerscloud-premium-current-affairs-video-9dd0b1",
+  "title": "# CAREERSCLOUD \u2013 PREMIUM CURRENT AFFAIRS VIDEO PRODUCTION",
+  "fps": 30,
+  "voice_profile": "en-neerja",
+  "language": "en",
+  "video_type": "current_affairs",
+  "keywords": {
+    "gold": [
+      "BriefReel Admin",
+      "#",
+      "2026"
+    ],
+    "cyan": [
+      "2026"
+    ]
+  },
+  "assets": {
+    "hero_visual": {
+      "queries": [
+        "CAREERSCLOUD CURRENT AFFAIRS PRODUCTION",
+        "CAREERSCLOUD CURRENT AFFAIRS PRODUCTION photo",
+        "India Gate New Delhi"
+      ],
+      "skip": [
+        "logo",
+        "map",
+        "cartoon"
+      ]
+    },
+    "support_visual": {
+      "queries": [
+        "CAREERSCLOUD CURRENT AFFAIRS PRODUCTION detail",
+        "New Delhi government building"
+      ],
+      "skip": [
+        "logo"
+      ]
+    },
+    "topic_visual": {
+      "queries": [
+        "CAREERSCLOUD CURRENT AFFAIRS PRODUCTION",
+        "CAREERSCLOUD CURRENT AFFAIRS PRODUCTION India",
+        "India Gate New Delhi"
+      ],
+      "skip": [
+        "logo",
+        "cartoon",
+        "watermark"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "template": "intro",
+      "theme": "sunrise_heritage",
+      "durationSec": 3.8,
+      "bgAssets": [
+        "hero_visual",
+        "support_visual"
+      ],
+      "title": "CURRENT AFFAIRS",
+      "subtitle": "EXPLAINED",
+      "dateBadge": "BRIEFREEL ADMIN \u2022 2026"
+    },
+    {
+      "id": "scene2",
+      "template": "headline",
+      "theme": "breaking_news",
+      "tag": "BREAKING NEWS",
+      "bgAsset": "support_visual",
+      "heroAsset": "hero_visual",
+      "heroCaption": "# CAREERSCLOUD \u2013 PREMIUM CURRENT AFFAIRS VIDEO PRODUCTION",
+      "heroSubcaption": "Exam Brief",
+      "title": "# CAREERSCLOUD \u2013 PREMIUM CURRENT AFFAIRS VIDEO P",
+      "subtitle": "EXPLAINED FOR EXAMS",
+      "voiceover": "Here is a current affairs update on # CAREERSCLOUD \u2013 PREMIUM CURRENT AFFAIRS VIDEO PRODUCTION, explained clearly for competitive exam aspirants."
+    },
+    {
+      "id": "scene3",
+      "template": "overview",
+      "theme": "govt_architecture",
+      "tag": "KEY FACTS",
+      "bgAsset": "topic_visual",
+      "title": "WHAT YOU MUST REMEMBER",
+      "subtitle": "FROM THIS BRIEF",
+      "rows": [
+        {
+          "label": "TOPIC",
+          "value": "# CAREERSCLOUD \u2013 PREMIUM CURRENT AFFAIRS V"
+        },
+        {
+          "label": "POINT 1",
+          "value": "## TOPIC: West Bengal's Kumartuli Idol & R"
+        },
+        {
+          "label": "POINT 2",
+          "value": "### 1. MAIN OBJECTIVE"
+        },
+        {
+          "label": "POINT 3",
+          "value": "Transform the uploaded infographic into a "
+        }
+      ],
+      "voiceover": "## TOPIC: West Bengal's Kumartuli Idol & Rajasthan's Nagauri Methi Receive GI Tag ### 1. MAIN OBJECTIVE Transform the uploaded infographic into a premium 60\u201370 second cinematic Instagram Reels video."
+    },
+    {
+      "id": "scene4",
+      "template": "static_gk",
+      "theme": "static_gk",
+      "tag": "STATIC GK",
+      "bgAsset": "hero_visual",
+      "title": "KEY FACTS",
+      "subtitle": "EXAM ESSENTIALS",
+      "facts": [
+        {
+          "label": "TOPIC",
+          "value": "# CAREERSCLOUD \u2013 PREMIUM CUR",
+          "sub": "Current affairs",
+          "asset": "topic_visual"
+        },
+        {
+          "label": "FOCUS",
+          "value": "## TOPIC: West Bengal's Kuma",
+          "sub": "Must Remember",
+          "asset": "support_visual"
+        },
+        {
+          "label": "NOTE",
+          "value": "### 1. MAIN OBJECTIVE",
+          "sub": "Transform the uploaded infog",
+          "asset": "hero_visual"
+        }
+      ],
+      "voiceover": "Revise # CAREERSCLOUD \u2013 PREMIUM CURRENT AFFAIRS VIDEO PRODUCTION, including ## TOPIC: West Bengal's Kumartuli Idol & Rajasthan's Nagauri Methi Receive GI Tag. Keep the related Static GK ready for prelims and mains."
+    },
+    {
+      "id": "scene5",
+      "template": "closing",
+      "theme": "closing_finale",
+      "bgAsset": "hero_visual",
+      "title": "FOLLOW BRIEFREEL",
+      "ctaText": "FOR MORE VIDEOS",
+      "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+      "tailPad": 1.65,
+      "voiceover": "Follow BriefReel Admin for more current affairs."
+    }
+  ],
+  "brand": {
+    "name": "BriefReel Admin",
+    "followTitle": "FOLLOW BRIEFREEL",
+    "ctaText": "FOR MORE VIDEOS",
+    "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+    "accent": "#E8A317"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "source": "435c6ccf642aebe8.ref.mp4",
+  "width": 1080,
+  "height": 1920,
+  "sourceWidth": 1080,
+  "sourceHeight": 1920,
+  "durationSec": 31.63,
+  "fps": 30.0,
+  "sceneCount": 5,
+  "paceSec": 6.33,
+  "avgColor": "#292A2B",
+  "accent": "#E8A317",
+  "theme": "breaking_news",
+  "hasAudio": true,
+  "portrait": true
+}

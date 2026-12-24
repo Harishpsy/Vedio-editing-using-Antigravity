@@ -1,0 +1,868 @@
+{
+  "fps": 30,
+  "totalSeconds": 41.633,
+  "totalFrames": 1249,
+  "scenes": {
+    "scene1": {
+      "startSec": 0.0,
+      "endSec": 3.8,
+      "durationSec": 3.8,
+      "startFrame": 0,
+      "endFrame": 114,
+      "durationFrames": 114
+    },
+    "scene2": {
+      "startSec": 3.8,
+      "endSec": 12.983,
+      "durationSec": 9.183,
+      "voStartSec": 4.1,
+      "voDurationSec": 8.333,
+      "startFrame": 114,
+      "endFrame": 390,
+      "durationFrames": 276
+    },
+    "scene3": {
+      "startSec": 12.983,
+      "endSec": 25.083,
+      "durationSec": 12.1,
+      "voStartSec": 13.283,
+      "voDurationSec": 11.25,
+      "startFrame": 390,
+      "endFrame": 753,
+      "durationFrames": 363
+    },
+    "scene4": {
+      "startSec": 25.083,
+      "endSec": 36.767,
+      "durationSec": 11.683,
+      "voStartSec": 25.383,
+      "voDurationSec": 10.833,
+      "startFrame": 753,
+      "endFrame": 1103,
+      "durationFrames": 350
+    },
+    "scene5": {
+      "startSec": 36.767,
+      "endSec": 41.633,
+      "durationSec": 4.867,
+      "voStartSec": 37.067,
+      "voDurationSec": 2.917,
+      "startFrame": 1103,
+      "endFrame": 1249,
+      "durationFrames": 146
+    }
+  },
+  "subtitleChunks": [
+    {
+      "startFrame": 123,
+      "endFrame": 184,
+      "startSec": 4.1,
+      "endSec": 6.12,
+      "words": [
+        {
+          "word": "Here",
+          "tag": "normal",
+          "startSec": 4.1,
+          "endSec": 4.41,
+          "startFrame": 123,
+          "endFrame": 132
+        },
+        {
+          "word": "is",
+          "tag": "normal",
+          "startSec": 4.41,
+          "endSec": 4.614,
+          "startFrame": 132,
+          "endFrame": 138
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 4.614,
+          "endSec": 4.765,
+          "startFrame": 138,
+          "endFrame": 143
+        },
+        {
+          "word": "current",
+          "tag": "normal",
+          "startSec": 4.765,
+          "endSec": 5.235,
+          "startFrame": 143,
+          "endFrame": 157
+        },
+        {
+          "word": "affairs",
+          "tag": "normal",
+          "startSec": 5.235,
+          "endSec": 5.704,
+          "startFrame": 157,
+          "endFrame": 171
+        },
+        {
+          "word": "update",
+          "tag": "normal",
+          "startSec": 5.704,
+          "endSec": 6.12,
+          "startFrame": 171,
+          "endFrame": 184
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 184,
+      "endFrame": 246,
+      "startSec": 6.12,
+      "endSec": 8.193,
+      "words": [
+        {
+          "word": "on",
+          "tag": "normal",
+          "startSec": 6.12,
+          "endSec": 6.324,
+          "startFrame": 184,
+          "endFrame": 190
+        },
+        {
+          "word": "India",
+          "tag": "gold",
+          "startSec": 6.324,
+          "endSec": 6.687,
+          "startFrame": 190,
+          "endFrame": 201
+        },
+        {
+          "word": "successfully",
+          "tag": "normal",
+          "startSec": 6.687,
+          "endSec": 7.422,
+          "startFrame": 201,
+          "endFrame": 223
+        },
+        {
+          "word": "tests",
+          "tag": "normal",
+          "startSec": 7.422,
+          "endSec": 7.785,
+          "startFrame": 223,
+          "endFrame": 234
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 7.785,
+          "endSec": 7.936,
+          "startFrame": 234,
+          "endFrame": 238
+        },
+        {
+          "word": "new",
+          "tag": "normal",
+          "startSec": 7.936,
+          "endSec": 8.193,
+          "startFrame": 238,
+          "endFrame": 246
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 246,
+      "endFrame": 340,
+      "startSec": 8.193,
+      "endSec": 11.336,
+      "words": [
+        {
+          "word": "weather",
+          "tag": "normal",
+          "startSec": 8.193,
+          "endSec": 8.663,
+          "startFrame": 246,
+          "endFrame": 260
+        },
+        {
+          "word": "satellite.,",
+          "tag": "normal",
+          "startSec": 8.663,
+          "endSec": 9.352,
+          "startFrame": 260,
+          "endFrame": 281
+        },
+        {
+          "word": "explained",
+          "tag": "normal",
+          "startSec": 9.352,
+          "endSec": 9.928,
+          "startFrame": 281,
+          "endFrame": 298
+        },
+        {
+          "word": "clearly",
+          "tag": "normal",
+          "startSec": 9.928,
+          "endSec": 10.397,
+          "startFrame": 298,
+          "endFrame": 312
+        },
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 10.397,
+          "endSec": 10.654,
+          "startFrame": 312,
+          "endFrame": 320
+        },
+        {
+          "word": "competitive",
+          "tag": "normal",
+          "startSec": 10.654,
+          "endSec": 11.336,
+          "startFrame": 320,
+          "endFrame": 340
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 340,
+      "endFrame": 373,
+      "startSec": 11.336,
+      "endSec": 12.433,
+      "words": [
+        {
+          "word": "exam",
+          "tag": "normal",
+          "startSec": 11.336,
+          "endSec": 11.646,
+          "startFrame": 340,
+          "endFrame": 349
+        },
+        {
+          "word": "aspirants.",
+          "tag": "normal",
+          "startSec": 11.646,
+          "endSec": 12.433,
+          "startFrame": 349,
+          "endFrame": 373
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 399,
+      "endFrame": 464,
+      "startSec": 13.283,
+      "endSec": 15.473,
+      "words": [
+        {
+          "word": "India",
+          "tag": "gold",
+          "startSec": 13.283,
+          "endSec": 13.623,
+          "startFrame": 399,
+          "endFrame": 409
+        },
+        {
+          "word": "successfully",
+          "tag": "normal",
+          "startSec": 13.623,
+          "endSec": 14.311,
+          "startFrame": 409,
+          "endFrame": 429
+        },
+        {
+          "word": "tests",
+          "tag": "normal",
+          "startSec": 14.311,
+          "endSec": 14.651,
+          "startFrame": 429,
+          "endFrame": 440
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 14.651,
+          "endSec": 14.793,
+          "startFrame": 440,
+          "endFrame": 444
+        },
+        {
+          "word": "new",
+          "tag": "normal",
+          "startSec": 14.793,
+          "endSec": 15.034,
+          "startFrame": 444,
+          "endFrame": 451
+        },
+        {
+          "word": "weather",
+          "tag": "normal",
+          "startSec": 15.034,
+          "endSec": 15.473,
+          "startFrame": 451,
+          "endFrame": 464
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 464,
+      "endFrame": 486,
+      "startSec": 15.473,
+      "endSec": 16.21,
+      "words": [
+        {
+          "word": "satellite.",
+          "tag": "normal",
+          "startSec": 15.473,
+          "endSec": 16.21,
+          "startFrame": 464,
+          "endFrame": 486
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 486,
+      "endFrame": 523,
+      "startSec": 16.21,
+      "endSec": 17.437,
+      "words": [
+        {
+          "word": "Revise",
+          "tag": "normal",
+          "startSec": 16.21,
+          "endSec": 16.6,
+          "startFrame": 486,
+          "endFrame": 498
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 16.6,
+          "endSec": 16.841,
+          "startFrame": 498,
+          "endFrame": 505
+        },
+        {
+          "word": "headline,",
+          "tag": "normal",
+          "startSec": 16.841,
+          "endSec": 17.437,
+          "startFrame": 505,
+          "endFrame": 523
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 523,
+      "endFrame": 595,
+      "startSec": 17.437,
+      "endSec": 19.833,
+      "words": [
+        {
+          "word": "institutions,",
+          "tag": "normal",
+          "startSec": 17.437,
+          "endSec": 18.232,
+          "startFrame": 523,
+          "endFrame": 547
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 18.232,
+          "endSec": 18.473,
+          "startFrame": 547,
+          "endFrame": 554
+        },
+        {
+          "word": "exam",
+          "tag": "normal",
+          "startSec": 18.473,
+          "endSec": 18.763,
+          "startFrame": 554,
+          "endFrame": 563
+        },
+        {
+          "word": "keywords",
+          "tag": "normal",
+          "startSec": 18.763,
+          "endSec": 19.252,
+          "startFrame": 563,
+          "endFrame": 578
+        },
+        {
+          "word": "from",
+          "tag": "normal",
+          "startSec": 19.252,
+          "endSec": 19.543,
+          "startFrame": 578,
+          "endFrame": 586
+        },
+        {
+          "word": "this",
+          "tag": "normal",
+          "startSec": 19.543,
+          "endSec": 19.833,
+          "startFrame": 586,
+          "endFrame": 595
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 595,
+      "endFrame": 611,
+      "startSec": 19.833,
+      "endSec": 20.372,
+      "words": [
+        {
+          "word": "brief.",
+          "tag": "normal",
+          "startSec": 19.833,
+          "endSec": 20.372,
+          "startFrame": 595,
+          "endFrame": 611
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 611,
+      "endFrame": 648,
+      "startSec": 20.372,
+      "endSec": 21.599,
+      "words": [
+        {
+          "word": "Revise",
+          "tag": "normal",
+          "startSec": 20.372,
+          "endSec": 20.762,
+          "startFrame": 611,
+          "endFrame": 623
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 20.762,
+          "endSec": 21.002,
+          "startFrame": 623,
+          "endFrame": 630
+        },
+        {
+          "word": "headline,",
+          "tag": "normal",
+          "startSec": 21.002,
+          "endSec": 21.599,
+          "startFrame": 630,
+          "endFrame": 648
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 648,
+      "endFrame": 720,
+      "startSec": 21.599,
+      "endSec": 23.995,
+      "words": [
+        {
+          "word": "institutions,",
+          "tag": "normal",
+          "startSec": 21.599,
+          "endSec": 22.393,
+          "startFrame": 648,
+          "endFrame": 672
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 22.393,
+          "endSec": 22.634,
+          "startFrame": 672,
+          "endFrame": 679
+        },
+        {
+          "word": "exam",
+          "tag": "normal",
+          "startSec": 22.634,
+          "endSec": 22.925,
+          "startFrame": 679,
+          "endFrame": 688
+        },
+        {
+          "word": "keywords",
+          "tag": "normal",
+          "startSec": 22.925,
+          "endSec": 23.414,
+          "startFrame": 688,
+          "endFrame": 702
+        },
+        {
+          "word": "from",
+          "tag": "normal",
+          "startSec": 23.414,
+          "endSec": 23.704,
+          "startFrame": 702,
+          "endFrame": 711
+        },
+        {
+          "word": "this",
+          "tag": "normal",
+          "startSec": 23.704,
+          "endSec": 23.995,
+          "startFrame": 711,
+          "endFrame": 720
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 720,
+      "endFrame": 736,
+      "startSec": 23.995,
+      "endSec": 24.533,
+      "words": [
+        {
+          "word": "brief.",
+          "tag": "normal",
+          "startSec": 23.995,
+          "endSec": 24.533,
+          "startFrame": 720,
+          "endFrame": 736
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 762,
+      "endFrame": 831,
+      "startSec": 25.383,
+      "endSec": 27.692,
+      "words": [
+        {
+          "word": "Revise",
+          "tag": "normal",
+          "startSec": 25.383,
+          "endSec": 25.804,
+          "startFrame": 762,
+          "endFrame": 774
+        },
+        {
+          "word": "India",
+          "tag": "gold",
+          "startSec": 25.804,
+          "endSec": 26.171,
+          "startFrame": 774,
+          "endFrame": 785
+        },
+        {
+          "word": "successfully",
+          "tag": "normal",
+          "startSec": 26.171,
+          "endSec": 26.913,
+          "startFrame": 785,
+          "endFrame": 807
+        },
+        {
+          "word": "tests",
+          "tag": "normal",
+          "startSec": 26.913,
+          "endSec": 27.28,
+          "startFrame": 807,
+          "endFrame": 818
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 27.28,
+          "endSec": 27.432,
+          "startFrame": 818,
+          "endFrame": 823
+        },
+        {
+          "word": "new",
+          "tag": "normal",
+          "startSec": 27.432,
+          "endSec": 27.692,
+          "startFrame": 823,
+          "endFrame": 831
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 831,
+      "endFrame": 928,
+      "startSec": 27.692,
+      "endSec": 30.92,
+      "words": [
+        {
+          "word": "weather",
+          "tag": "normal",
+          "startSec": 27.692,
+          "endSec": 28.166,
+          "startFrame": 831,
+          "endFrame": 845
+        },
+        {
+          "word": "satellite.,",
+          "tag": "normal",
+          "startSec": 28.166,
+          "endSec": 28.863,
+          "startFrame": 845,
+          "endFrame": 866
+        },
+        {
+          "word": "including",
+          "tag": "normal",
+          "startSec": 28.863,
+          "endSec": 29.444,
+          "startFrame": 866,
+          "endFrame": 883
+        },
+        {
+          "word": "India",
+          "tag": "gold",
+          "startSec": 29.444,
+          "endSec": 29.811,
+          "startFrame": 883,
+          "endFrame": 894
+        },
+        {
+          "word": "successfully",
+          "tag": "normal",
+          "startSec": 29.811,
+          "endSec": 30.553,
+          "startFrame": 894,
+          "endFrame": 917
+        },
+        {
+          "word": "tests",
+          "tag": "normal",
+          "startSec": 30.553,
+          "endSec": 30.92,
+          "startFrame": 917,
+          "endFrame": 928
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 928,
+      "endFrame": 978,
+      "startSec": 30.92,
+      "endSec": 32.601,
+      "words": [
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 30.92,
+          "endSec": 31.072,
+          "startFrame": 928,
+          "endFrame": 932
+        },
+        {
+          "word": "new",
+          "tag": "normal",
+          "startSec": 31.072,
+          "endSec": 31.332,
+          "startFrame": 932,
+          "endFrame": 940
+        },
+        {
+          "word": "weather",
+          "tag": "normal",
+          "startSec": 31.332,
+          "endSec": 31.806,
+          "startFrame": 940,
+          "endFrame": 954
+        },
+        {
+          "word": "satellite..",
+          "tag": "normal",
+          "startSec": 31.806,
+          "endSec": 32.601,
+          "startFrame": 954,
+          "endFrame": 978
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 978,
+      "endFrame": 1039,
+      "startSec": 32.601,
+      "endSec": 34.642,
+      "words": [
+        {
+          "word": "Keep",
+          "tag": "normal",
+          "startSec": 32.601,
+          "endSec": 32.915,
+          "startFrame": 978,
+          "endFrame": 987
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 32.915,
+          "endSec": 33.174,
+          "startFrame": 987,
+          "endFrame": 995
+        },
+        {
+          "word": "related",
+          "tag": "normal",
+          "startSec": 33.174,
+          "endSec": 33.648,
+          "startFrame": 995,
+          "endFrame": 1009
+        },
+        {
+          "word": "Static",
+          "tag": "normal",
+          "startSec": 33.648,
+          "endSec": 34.069,
+          "startFrame": 1009,
+          "endFrame": 1022
+        },
+        {
+          "word": "GK",
+          "tag": "normal",
+          "startSec": 34.069,
+          "endSec": 34.275,
+          "startFrame": 1022,
+          "endFrame": 1028
+        },
+        {
+          "word": "ready",
+          "tag": "normal",
+          "startSec": 34.275,
+          "endSec": 34.642,
+          "startFrame": 1028,
+          "endFrame": 1039
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 1039,
+      "endFrame": 1087,
+      "startSec": 34.642,
+      "endSec": 36.217,
+      "words": [
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 34.642,
+          "endSec": 34.902,
+          "startFrame": 1039,
+          "endFrame": 1047
+        },
+        {
+          "word": "prelims",
+          "tag": "normal",
+          "startSec": 34.902,
+          "endSec": 35.376,
+          "startFrame": 1047,
+          "endFrame": 1061
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 35.376,
+          "endSec": 35.635,
+          "startFrame": 1061,
+          "endFrame": 1069
+        },
+        {
+          "word": "mains.",
+          "tag": "normal",
+          "startSec": 35.635,
+          "endSec": 36.217,
+          "startFrame": 1069,
+          "endFrame": 1087
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 1112,
+      "endFrame": 1180,
+      "startSec": 37.067,
+      "endSec": 39.325,
+      "words": [
+        {
+          "word": "Follow",
+          "tag": "normal",
+          "startSec": 37.067,
+          "endSec": 37.469,
+          "startFrame": 1112,
+          "endFrame": 1124
+        },
+        {
+          "word": "Demo",
+          "tag": "gold",
+          "startSec": 37.469,
+          "endSec": 37.768,
+          "startFrame": 1124,
+          "endFrame": 1133
+        },
+        {
+          "word": "Institute",
+          "tag": "gold",
+          "startSec": 37.768,
+          "endSec": 38.324,
+          "startFrame": 1133,
+          "endFrame": 1150
+        },
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 38.324,
+          "endSec": 38.572,
+          "startFrame": 1150,
+          "endFrame": 1157
+        },
+        {
+          "word": "more",
+          "tag": "normal",
+          "startSec": 38.572,
+          "endSec": 38.872,
+          "startFrame": 1157,
+          "endFrame": 1166
+        },
+        {
+          "word": "current",
+          "tag": "normal",
+          "startSec": 38.872,
+          "endSec": 39.325,
+          "startFrame": 1166,
+          "endFrame": 1180
+        }
+      ],
+      "sceneId": "scene5"
+    },
+    {
+      "startFrame": 1180,
+      "endFrame": 1199,
+      "startSec": 39.325,
+      "endSec": 39.983,
+      "words": [
+        {
+          "word": "affairs.",
+          "tag": "normal",
+          "startSec": 39.325,
+          "endSec": 39.983,
+          "startFrame": 1180,
+          "endFrame": 1199
+        }
+      ],
+      "sceneId": "scene5"
+    }
+  ]
+}

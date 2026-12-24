@@ -1,0 +1,157 @@
+{
+  "slug": "india-successfully-tests-a-new-weather-sat-803138",
+  "title": "India successfully tests a new weather satellite.",
+  "fps": 30,
+  "voice_profile": "en-neerja",
+  "language": "en",
+  "video_type": "current_affairs",
+  "keywords": {
+    "gold": [
+      "Demo Institute",
+      "India",
+      "2026"
+    ],
+    "cyan": [
+      "2026"
+    ]
+  },
+  "assets": {
+    "hero_visual": {
+      "queries": [
+        "India new weather satellite",
+        "India new weather satellite photo",
+        "India Gate New Delhi"
+      ],
+      "skip": [
+        "logo",
+        "map",
+        "cartoon"
+      ]
+    },
+    "support_visual": {
+      "queries": [
+        "India new weather satellite detail",
+        "New Delhi government building"
+      ],
+      "skip": [
+        "logo"
+      ]
+    },
+    "topic_visual": {
+      "queries": [
+        "India new weather satellite",
+        "India new weather satellite India",
+        "India Gate New Delhi"
+      ],
+      "skip": [
+        "logo",
+        "cartoon",
+        "watermark"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "template": "intro",
+      "theme": "sunrise_heritage",
+      "durationSec": 3.8,
+      "bgAssets": [
+        "hero_visual",
+        "support_visual"
+      ],
+      "title": "CURRENT AFFAIRS",
+      "subtitle": "EXPLAINED",
+      "dateBadge": "DEMO INSTITUTE \u2022 2026"
+    },
+    {
+      "id": "scene2",
+      "template": "headline",
+      "theme": "breaking_news",
+      "tag": "BREAKING NEWS",
+      "bgAsset": "support_visual",
+      "heroAsset": "hero_visual",
+      "heroCaption": "India successfully tests a new weather satellite.",
+      "heroSubcaption": "Exam Brief",
+      "title": "INDIA SUCCESSFULLY TESTS A NEW WEATHER SATELLITE",
+      "subtitle": "EXPLAINED FOR EXAMS",
+      "voiceover": "Here is a current affairs update on India successfully tests a new weather satellite., explained clearly for competitive exam aspirants."
+    },
+    {
+      "id": "scene3",
+      "template": "overview",
+      "theme": "govt_architecture",
+      "tag": "KEY FACTS",
+      "bgAsset": "topic_visual",
+      "title": "WHAT YOU MUST REMEMBER",
+      "subtitle": "FROM THIS BRIEF",
+      "rows": [
+        {
+          "label": "TOPIC",
+          "value": "India successfully tests a new weather sat"
+        },
+        {
+          "label": "POINT 1",
+          "value": "India successfully tests a new weather sat"
+        },
+        {
+          "label": "POINT 2",
+          "value": "Revise the headline, institutions, and exa"
+        },
+        {
+          "label": "POINT 3",
+          "value": "Revise the headline, institutions, and exa"
+        }
+      ],
+      "voiceover": "India successfully tests a new weather satellite. Revise the headline, institutions, and exam keywords from this brief. Revise the headline, institutions, and exam keywords from this brief."
+    },
+    {
+      "id": "scene4",
+      "template": "static_gk",
+      "theme": "static_gk",
+      "tag": "STATIC GK",
+      "bgAsset": "hero_visual",
+      "title": "KEY FACTS",
+      "subtitle": "EXAM ESSENTIALS",
+      "facts": [
+        {
+          "label": "TOPIC",
+          "value": "India successfully tests a n",
+          "sub": "Current affairs",
+          "asset": "topic_visual"
+        },
+        {
+          "label": "FOCUS",
+          "value": "India successfully tests a n",
+          "sub": "Must Remember",
+          "asset": "support_visual"
+        },
+        {
+          "label": "NOTE",
+          "value": "Revise the headline, institu",
+          "sub": "Revise the headline, institu",
+          "asset": "hero_visual"
+        }
+      ],
+      "voiceover": "Revise India successfully tests a new weather satellite., including India successfully tests a new weather satellite.. Keep the related Static GK ready for prelims and mains."
+    },
+    {
+      "id": "scene5",
+      "template": "closing",
+      "theme": "closing_finale",
+      "bgAsset": "hero_visual",
+      "title": "FOLLOW DEMO INSTITUTE",
+      "ctaText": "FOR DAILY EXAM UPDATES",
+      "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+      "tailPad": 1.65,
+      "voiceover": "Follow Demo Institute for more current affairs."
+    }
+  ],
+  "brand": {
+    "name": "Demo Institute",
+    "followTitle": "FOLLOW DEMO INSTITUTE",
+    "ctaText": "FOR DAILY EXAM UPDATES",
+    "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+    "accent": "#E8A317"
+  }
+}

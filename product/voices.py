@@ -122,6 +122,16 @@ VOICE_BY_ID = {voice["id"]: voice for voice in VOICE_CATALOG}
 
 
 def get_voice(voice_id: Optional[str]) -> Dict[str, Any]:
+    if voice_id and (voice_id == "clone" or str(voice_id).startswith("clone_")):
+        return {
+            "id": "clone",
+            "name": "Cloned sample",
+            "language": "en",
+            "languageLabel": "Uploaded",
+            "gender": "custom",
+            "accent": "Voice clone",
+            "engine": "f5",
+        }
     if voice_id and voice_id in VOICE_BY_ID:
         return VOICE_BY_ID[voice_id]
     return VOICE_BY_ID[DEFAULT_VOICE_ID]

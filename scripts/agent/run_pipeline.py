@@ -3,6 +3,7 @@
 import argparse
 import json
 import os
+import shutil
 import subprocess
 import sys
 
@@ -43,6 +44,31 @@ def write_render_props(spec: dict, root_dir: str) -> str:
         json.dump(props, f, indent=2)
     print(f"Wrote render props: {props_path}", flush=True)
     return props_path
+
+
+def _copy_public_path(src: str, dest: str) -> None:
+    if not os.path.exists(src):
+        return
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    if os.path.isdir(src):
+        if os.path.exists(dest):
+            shutil.rmtree(dest)
+        shutil.copytree(src, dest)
+        return
+    shutil.copy2(src, dest)
+
+
+def sync_bundle_public(root_dir: str, bundle_dir: str, slug: str) -> None:
+    """Copy freshly fetched job assets into a reused Remotion bundle."""
+    public_src = os.path.join(root_dir, "public")
+    public_dst = os.path.join(bundle_dir, "public")
+    for rel in (
+        os.path.join("assets", "images", slug),
+        os.path.join("assets", "audio", slug),
+        os.path.join("assets", "brands"),
+    ):
+        _copy_public_path(os.path.join(public_src, rel), os.path.join(public_dst, rel))
+    print(f"[bundle] synced public assets for {slug}", flush=True)
 
 
 def ensure_bundle(root_dir: str, bundle_dir: str) -> str:
@@ -159,6 +185,7 @@ def main() -> None:
     bundle_dir = os.path.join(ROOT_DIR, "output", slug, "_bundle")
     if args.stage in ("all", "previews", "render"):
         bundle_dir = ensure_bundle(ROOT_DIR, bundle_dir)
+        sync_bundle_public(ROOT_DIR, bundle_dir, slug)
 
     if (args.stage == "previews") or (args.stage == "all" and not args.skip_previews):
         render_previews(spec, props_path, ROOT_DIR, bundle_dir)

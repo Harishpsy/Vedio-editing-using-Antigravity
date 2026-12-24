@@ -110,6 +110,7 @@ def init_db() -> None:
               voice_id TEXT,
               language TEXT,
               video_type TEXT,
+              module TEXT,
               created_at REAL NOT NULL,
               updated_at REAL NOT NULL
             );
@@ -119,6 +120,9 @@ def init_db() -> None:
         _ensure_column(conn, "jobs", "voice_id", "TEXT")
         _ensure_column(conn, "jobs", "language", "TEXT")
         _ensure_column(conn, "jobs", "video_type", "TEXT")
+        _ensure_column(conn, "jobs", "module", "TEXT")
+        _ensure_column(conn, "jobs", "layout_json", "TEXT")
+        _ensure_column(conn, "jobs", "source_video_url", "TEXT")
         _ensure_column(conn, "users", "role", "TEXT NOT NULL DEFAULT 'producer'")
         _ensure_column(conn, "orgs", "unlimited", "INTEGER NOT NULL DEFAULT 0")
         conn.commit()
@@ -475,6 +479,7 @@ def create_job(
     voice_id: str = "en-neerja",
     language: str = "en",
     video_type: str = "current_affairs",
+    module: str = "studio",
 ) -> Dict[str, Any]:
     job_id = secrets.token_hex(8)
     now = time.time()
@@ -484,10 +489,10 @@ def create_job(
             """
             INSERT INTO jobs (
               id, org_id, user_id, title, topic, slug, mode, status, stage,
-              credits_charged, spec_json, logs, video_url, srt_url, error, voice_id, language, video_type, created_at, updated_at
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+              credits_charged, spec_json, logs, video_url, srt_url, error, voice_id, language, video_type, module, created_at, updated_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             """,
-            (job_id, org_id, user_id, title, topic, slug, mode, "queued", "queued", credits, None, "", None, None, None, voice_id, language, video_type, now, now),
+            (job_id, org_id, user_id, title, topic, slug, mode, "queued", "queued", credits, None, "", None, None, None, voice_id, language, video_type, module, now, now),
         )
         conn.commit()
         conn.close()
@@ -546,6 +551,22 @@ def next_queued_job() -> Optional[Dict[str, Any]]:
     return _serialize_job(_row(row))
 
 
+def _parse_layout(raw: Optional[str]) -> Dict[str, Any]:
+    if not raw:
+        return {"scale": 1.0, "x": 0.0, "y": 0.0}
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError:
+        return {"scale": 1.0, "x": 0.0, "y": 0.0}
+    if not isinstance(data, dict):
+        return {"scale": 1.0, "x": 0.0, "y": 0.0}
+    return {
+        "scale": float(data.get("scale") or 1.0),
+        "x": float(data.get("x") or 0.0),
+        "y": float(data.get("y") or 0.0),
+    }
+
+
 def _serialize_job(job: Optional[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
     if not job:
         return None
@@ -567,11 +588,14 @@ def _serialize_job(job: Optional[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
         "spec": spec,
         "logs": job.get("logs") or "",
         "videoUrl": job.get("video_url"),
+        "sourceVideoUrl": job.get("source_video_url") or job.get("video_url"),
+        "layout": _parse_layout(job.get("layout_json")),
         "srtUrl": job.get("srt_url"),
         "error": job.get("error"),
         "voiceId": job.get("voice_id") or "en-neerja",
         "language": job.get("language") or "en",
         "videoType": job.get("video_type") or "current_affairs",
+        "module": job.get("module") or "studio",
         "orgId": job.get("org_id"),
         "userId": job.get("user_id"),
         "createdAt": job["created_at"],

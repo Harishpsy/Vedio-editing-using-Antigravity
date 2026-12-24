@@ -24,9 +24,86 @@ from spec_fallback import build_fallback_spec, slugify  # noqa: E402
 import store  # noqa: E402
 from voices import ensure_voice_profiles, get_voice  # noqa: E402
 from video_types import get_video_type  # noqa: E402
+from reference_match import (  # noqa: E402
+    analyze_reference_video,
+    apply_reference_style,
+    clone_profile_id,
+    find_upload,
+    prepare_clone_profile,
+)
 
 _WORKER_STARTED = False
 _WORKER_LOCK = threading.Lock()
+_CANCEL_LOCK = threading.Lock()
+_CANCELLED: set[str] = set()
+_PROCS: Dict[str, subprocess.Popen] = {}
+
+
+class JobStopped(Exception):
+    """Raised when the user stops a queued or running job."""
+
+
+def _kill_tree(pid: int) -> None:
+    if pid <= 0:
+        return
+    if os.name == "nt":
+        subprocess.run(
+            ["taskkill", "/PID", str(pid), "/T", "/F"],
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+            check=False,
+        )
+        return
+    try:
+        os.killpg(pid, 15)
+    except Exception:
+        try:
+            os.kill(pid, 15)
+        except Exception:
+            pass
+
+
+def is_cancelled(job_id: str) -> bool:
+    with _CANCEL_LOCK:
+        if job_id in _CANCELLED:
+            return True
+    job = store.get_job(job_id)
+    return bool(job and job.get("status") == "stopped")
+
+
+def ensure_not_stopped(job_id: str) -> None:
+    if is_cancelled(job_id):
+        raise JobStopped("Stopped by user.")
+
+
+def request_stop(job_id: str) -> None:
+    with _CANCEL_LOCK:
+        _CANCELLED.add(job_id)
+        proc = _PROCS.get(job_id)
+    if proc and proc.poll() is None:
+        _kill_tree(proc.pid)
+
+
+def clear_cancel(job_id: str) -> None:
+    with _CANCEL_LOCK:
+        _CANCELLED.discard(job_id)
+        _PROCS.pop(job_id, None)
+
+
+def mark_stopped(job_id: str, org_id: Optional[str] = None) -> None:
+    job = store.get_job(job_id)
+    if not job:
+        return
+    already = job.get("status") == "stopped"
+    store.update_job(job_id, status="stopped", stage="stopped", error="Stopped by user.")
+    if already:
+        return
+    store.append_log(job_id, "[engine] Stopped by user.")
+    charged = int(job.get("creditsCharged") or 0)
+    if charged and org_id:
+        store.adjust_credits(org_id, charged)
+        store.update_job(job_id, credits_charged=0)
+        store.append_log(job_id, f"[credits] Refunded {charged} credit(s) after stop.")
 
 
 def _load_dotenv() -> None:
@@ -72,6 +149,7 @@ def engine_status() -> Dict[str, Any]:
         "fallbackSpec": True,
         "previewRender": remotion_ok,
         "fullRender": remotion_ok and tts_ok,
+        "cloneReady": True,
     }
 
 
@@ -85,41 +163,56 @@ def _write_brand_file(org_id: str, brand: Dict[str, Any]) -> str:
 
 
 def _run_logged(job_id: str, cmd: list, cwd: str) -> None:
+    ensure_not_stopped(job_id)
     store.append_log(job_id, "[engine] " + " ".join(cmd))
-    proc = subprocess.Popen(
-        cmd,
-        cwd=cwd,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.STDOUT,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        bufsize=1,
-    )
-    assert proc.stdout is not None
-    for line in proc.stdout:
-        clean = line.rstrip("\r\n")
-        if not clean:
-            continue
-        store.append_log(job_id, clean)
-        low = clean.lower()
-        if "[gemini]" in low or "fallback spec" in low:
-            store.update_job(job_id, stage="spec")
-        elif "[search]" in low or "assets manifest" in low:
-            store.update_job(job_id, stage="fetch")
-        elif "[tts]" in low or "[dry-run]" in low or "audio built" in low:
-            store.update_job(job_id, stage="audio")
-        elif "[bundle]" in low:
-            store.update_job(job_id, stage="bundle")
-        elif "[preview]" in low:
-            store.update_job(job_id, stage="previews")
-        elif "[render]" in low:
-            store.update_job(job_id, stage="render")
-        elif "muxed" in low or "final video ready" in low:
-            store.update_job(job_id, stage="mux")
-    code = proc.wait()
-    if code != 0:
-        raise RuntimeError(f"Command failed with exit code {code}: {' '.join(cmd)}")
+    popen_kwargs: Dict[str, Any] = {
+        "cwd": cwd,
+        "stdout": subprocess.PIPE,
+        "stderr": subprocess.STDOUT,
+        "text": True,
+        "encoding": "utf-8",
+        "errors": "replace",
+        "bufsize": 1,
+    }
+    if os.name != "nt":
+        popen_kwargs["start_new_session"] = True
+    proc = subprocess.Popen(cmd, **popen_kwargs)
+    with _CANCEL_LOCK:
+        _PROCS[job_id] = proc
+    try:
+        assert proc.stdout is not None
+        for line in proc.stdout:
+            if is_cancelled(job_id):
+                _kill_tree(proc.pid)
+                raise JobStopped("Stopped by user.")
+            clean = line.rstrip("\r\n")
+            if not clean:
+                continue
+            store.append_log(job_id, clean)
+            low = clean.lower()
+            if "[gemini]" in low or "fallback spec" in low:
+                store.update_job(job_id, stage="spec")
+            elif "[search]" in low or "assets manifest" in low:
+                store.update_job(job_id, stage="fetch")
+            elif "[tts]" in low or "[dry-run]" in low or "audio built" in low:
+                store.update_job(job_id, stage="audio")
+            elif "[bundle]" in low:
+                store.update_job(job_id, stage="bundle")
+            elif "[preview]" in low:
+                store.update_job(job_id, stage="previews")
+            elif "[render]" in low:
+                store.update_job(job_id, stage="render")
+            elif "muxed" in low or "final video ready" in low:
+                store.update_job(job_id, stage="mux")
+        code = proc.wait()
+        if is_cancelled(job_id):
+            raise JobStopped("Stopped by user.")
+        if code != 0:
+            raise RuntimeError(f"Command failed with exit code {code}: {' '.join(cmd)}")
+    finally:
+        with _CANCEL_LOCK:
+            if _PROCS.get(job_id) is proc:
+                _PROCS.pop(job_id, None)
 
 
 def _save_spec(spec: Dict[str, Any]) -> str:
@@ -132,13 +225,31 @@ def _save_spec(spec: Dict[str, Any]) -> str:
     return spec_path
 
 
-def _generate_spec(job: Dict[str, Any], brand: Dict[str, Any], image_path: Optional[str]) -> Dict[str, Any]:
+def _generate_spec(
+    job: Dict[str, Any],
+    brand: Dict[str, Any],
+    image_path: Optional[str],
+    reference_profile: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
     status = engine_status()
     topic = job.get("topic") or ""
     slug = job["slug"]
     voice = get_voice(job.get("voiceId"))
-    language = voice["language"]
+    language = job.get("language") or voice["language"]
     video_type = get_video_type(job.get("videoType"))["id"]
+    gemini_topic = topic
+    if reference_profile:
+        style_note = (
+            "Match the uploaded reference video as closely as possible: "
+            f"aspect {'9:16 vertical' if reference_profile.get('portrait') else '16:9 landscape'}, "
+            f"about {reference_profile.get('sceneCount')} scenes, "
+            f"average shot length {reference_profile.get('paceSec')} seconds, "
+            f"dominant color {reference_profile.get('avgColor')}, "
+            f"theme {reference_profile.get('theme')}, "
+            f"accent {reference_profile.get('accent')}."
+        )
+        gemini_topic = f"{topic}\n\n{style_note}".strip()
+        store.append_log(job["id"], f"[reference] Matching style: {style_note}")
     if status["geminiReady"]:
         brand_file = _write_brand_file(job.get("orgId") or "brand", brand)
         cmd = [
@@ -156,8 +267,8 @@ def _generate_spec(job: Dict[str, Any], brand: Dict[str, Any], image_path: Optio
             "--video-type",
             video_type,
         ]
-        if topic:
-            cmd.extend(["--topic", topic])
+        if gemini_topic:
+            cmd.extend(["--topic", gemini_topic])
         if image_path:
             cmd.extend(["--image", image_path])
         _run_logged(job["id"], cmd, ROOT_DIR)
@@ -165,6 +276,8 @@ def _generate_spec(job: Dict[str, Any], brand: Dict[str, Any], image_path: Optio
         with open(spec_path, "r", encoding="utf-8") as f:
             spec = json.load(f)
         apply_brand(spec, brand)
+        if reference_profile:
+            apply_reference_style(spec, reference_profile)
         validate_spec(spec)
         _save_spec(spec)
         return spec
@@ -178,8 +291,11 @@ def _generate_spec(job: Dict[str, Any], brand: Dict[str, Any], image_path: Optio
         language=language,
         voice_profile=voice["id"],
         video_type=video_type,
+        image_path=image_path,
     )
     apply_brand(spec, brand)
+    if reference_profile:
+        apply_reference_style(spec, reference_profile)
     validate_spec(spec)
     _save_spec(spec)
     store.append_log(job["id"], f"[OK] Saved fallback spec with {len(spec['scenes'])} scenes.")
@@ -202,9 +318,51 @@ def process_job(job_id: str, image_path: Optional[str] = None) -> None:
     org_id = raw["org_id"] if raw else None
     brand = store.get_brand(org_id) if org_id else {"name": "My Studio"}
 
+    if is_cancelled(job_id) or job.get("status") == "stopped":
+        mark_stopped(job_id, org_id)
+        return
     store.update_job(job_id, status="running", stage="spec", error=None)
     store.append_log(job_id, "[engine] Starting BriefReel job.")
     try:
+        ensure_not_stopped(job_id)
+        ref_video = find_upload(job_id, "ref")
+        voice_sample = find_upload(job_id, "voice")
+        if ref_video:
+            work_dir = os.path.join(ROOT_DIR, "projects", job["slug"], "reference")
+            store.append_log(job_id, f"[reference] Analyzing uploaded video: {os.path.basename(ref_video)}")
+            reference_profile = analyze_reference_video(ref_video, work_dir)
+            store.append_log(
+                job_id,
+                "[reference] "
+                f"{reference_profile['sourceWidth']}x{reference_profile['sourceHeight']} · "
+                f"{reference_profile['durationSec']}s · {reference_profile['sceneCount']} scenes · "
+                f"theme {reference_profile['theme']} · accent {reference_profile['accent']}",
+            )
+            job["_referenceProfile"] = reference_profile
+        clone_source = voice_sample
+        if not clone_source and ref_video and job.get("_referenceProfile") and job["_referenceProfile"].get("hasAudio"):
+            clone_source = ref_video
+            store.append_log(job_id, "[voice] No separate sample uploaded, cloning speech from the reference video.")
+        if clone_source:
+            hint_path = os.path.join(PRODUCT_DIR, "data", "uploads", f"{job_id}.voice.txt")
+            hint = ""
+            if os.path.exists(hint_path):
+                with open(hint_path, "r", encoding="utf-8") as handle:
+                    hint = handle.read().strip()
+            try:
+                store.append_log(job_id, "[voice] Preparing cloned voice from the uploaded sample.")
+                clone = prepare_clone_profile(job_id, clone_source, transcript_hint=hint)
+                store.update_job(job_id, voice_id="clone")
+                job["voiceId"] = "clone"
+                job["_voiceProfile"] = clone["profileId"]
+                store.append_log(job_id, f"[voice] Clone ready ({clone['durationSec']}s). Transcript: {clone['refText'][:120]}")
+            except Exception as clone_exc:
+                if voice_sample:
+                    raise
+                store.append_log(job_id, f"[voice] Could not clone reference audio, using the selected studio voice. {clone_exc}")
+        elif job.get("voiceId") == "clone":
+            job["_voiceProfile"] = clone_profile_id(job_id)
+        ensure_not_stopped(job_id)
         voice = get_voice(job.get("voiceId"))
         if job.get("spec") and job["mode"] in ("preview", "full"):
             spec = job["spec"]
@@ -216,11 +374,14 @@ def process_job(job_id: str, image_path: Optional[str] = None) -> None:
             _save_spec(spec)
             store.append_log(job_id, "[engine] Reusing reviewed storyboard spec for render.")
         else:
-            spec = _generate_spec({**job, "orgId": org_id}, brand, image_path)
+            spec = _generate_spec({**job, "orgId": org_id}, brand, image_path, reference_profile=job.get("_referenceProfile"))
+        ensure_not_stopped(job_id)
         store.update_job(job_id, spec_json=json.dumps(spec), title=spec.get("title") or job["title"], slug=spec["slug"])
         if job["mode"] == "storyboard":
+            ensure_not_stopped(job_id)
             store.update_job(job_id, status="review", stage="storyboard")
             store.append_log(job_id, "[done] Storyboard is ready for review.")
+            clear_cancel(job_id)
             return
 
         spec_path = os.path.join(ROOT_DIR, "projects", spec["slug"], "video_spec.json")
@@ -233,13 +394,14 @@ def process_job(job_id: str, image_path: Optional[str] = None) -> None:
             "all",
             "--skip-previews",
             "--voice-profile",
-            voice["id"],
+            job.get("_voiceProfile") or voice["id"],
         ]
         store.append_log(job_id, f"[engine] Voice: {voice['name']} ({voice['languageLabel']} {voice['gender']})")
         if job["mode"] == "preview":
             cmd.append("--dry-run-audio")
             store.append_log(job_id, "[engine] Preview mode: silent timed audio, branded Remotion render.")
         _run_logged(job_id, cmd, ROOT_DIR)
+        ensure_not_stopped(job_id)
 
         final_mp4 = os.path.join(ROOT_DIR, "output", spec["slug"], f"{spec['slug']}.mp4")
         srt_path = os.path.join(ROOT_DIR, "output", spec["slug"], "subtitles.srt")
@@ -250,10 +412,20 @@ def process_job(job_id: str, image_path: Optional[str] = None) -> None:
             status="review",
             stage="review",
             video_url=f"/media/output/{spec['slug']}/{spec['slug']}.mp4",
+            source_video_url=f"/media/output/{spec['slug']}/{spec['slug']}.mp4",
+            layout_json=None,
             srt_url=f"/media/output/{spec['slug']}/subtitles.srt" if os.path.exists(srt_path) else None,
         )
         store.append_log(job_id, f"[done] Video ready for review: {final_mp4}")
+        clear_cancel(job_id)
+    except JobStopped:
+        mark_stopped(job_id, org_id)
+        clear_cancel(job_id)
     except Exception as exc:
+        if is_cancelled(job_id):
+            mark_stopped(job_id, org_id)
+            clear_cancel(job_id)
+            return
         store.append_log(job_id, f"[ERROR] {exc}")
         store.update_job(job_id, status="error", stage="error", error=str(exc))
         charged = int(job.get("creditsCharged") or 0)
@@ -275,6 +447,10 @@ def _worker_loop() -> None:
             if os.path.exists(candidate):
                 image_path = candidate
                 break
+        if is_cancelled(job["id"]):
+            mark_stopped(job["id"], job.get("orgId"))
+            clear_cancel(job["id"])
+            continue
         process_job(job["id"], image_path=image_path)
 
 

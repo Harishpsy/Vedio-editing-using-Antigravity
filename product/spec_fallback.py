@@ -29,12 +29,20 @@ def _title_from_topic(topic: str) -> str:
 STOPWORDS = {
     "the", "and", "for", "with", "from", "that", "this", "into", "successfully",
     "tests", "test", "update", "explained", "key", "facts", "static", "gk",
+    "create", "highly", "realistic", "cinematic", "video", "using", "uploaded",
+    "infographic", "infog", "primary", "visual", "reference", "aspect", "ratio",
+    "vertical", "resolution", "style", "premium", "voiceover", "professional",
+    "natural", "background", "music", "make", "generate", "please", "short",
+    "format", "a", "an", "of", "on", "to", "in", "as", "by",
 }
 
 
 def _search_phrase(text: str) -> str:
-    words = [w for w in re.findall(r"[A-Za-z0-9]+", text) if w.lower() not in STOPWORDS]
-    return " ".join(words[:8]) or text[:60]
+    first = _title_from_topic(text)
+    words = [w for w in re.findall(r"[A-Za-z]+", first) if w.lower() not in STOPWORDS and len(w) > 2]
+    if len(words) < 2:
+        words = [w for w in re.findall(r"[A-Za-z]+", text) if w.lower() not in STOPWORDS and len(w) > 2]
+    return " ".join(words[:6]) or first[:60]
 
 
 def _facts(topic: str, video_type: str) -> List[str]:
@@ -65,13 +73,14 @@ def build_fallback_spec(
     language: str = "en",
     voice_profile: str = "en-neerja",
     video_type: str = "current_affairs",
+    image_path: Optional[str] = None,
 ) -> Dict[str, Any]:
     kind = get_video_type(video_type)
     title = _title_from_topic(topic or kind["name"])
     facts = _facts(topic or title, kind["id"])
     brand_name = str(brand.get("name") or "My Studio")
     job_slug = slugify(slug or title)
-    query_base = _search_phrase(title)
+    query_base = _search_phrase(topic or title)
     tamil = language == "ta"
     image_en = " The uploaded image was used as the source brief." if image_note else ""
     image_ta = " பதிவேற்றிய தகவல் படம் இந்த சுருக்கத்தின் ஆதாரமாக பயன்படுத்தப்பட்டது." if image_note else ""
@@ -207,4 +216,7 @@ def build_fallback_spec(
             },
         ],
     }
+    if image_path:
+        spec["assets"]["hero_visual"]["local_override"] = image_path
+        spec["assets"]["topic_visual"]["local_override"] = image_path
     return spec

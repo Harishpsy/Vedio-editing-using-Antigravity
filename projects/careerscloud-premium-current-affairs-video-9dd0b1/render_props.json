@@ -1,0 +1,1120 @@
+{
+  "spec": {
+    "slug": "careerscloud-premium-current-affairs-video-9dd0b1",
+    "title": "# CAREERSCLOUD \u2013 PREMIUM CURRENT AFFAIRS VIDEO PRODUCTION",
+    "fps": 30,
+    "voice_profile": "en-neerja",
+    "language": "en",
+    "video_type": "current_affairs",
+    "keywords": {
+      "gold": [
+        "BriefReel Admin",
+        "#",
+        "2026"
+      ],
+      "cyan": [
+        "2026"
+      ]
+    },
+    "assets": {
+      "hero_visual": {
+        "queries": [
+          "CAREERSCLOUD CURRENT AFFAIRS PRODUCTION",
+          "CAREERSCLOUD CURRENT AFFAIRS PRODUCTION photo",
+          "India Gate New Delhi"
+        ],
+        "skip": [
+          "logo",
+          "map",
+          "cartoon"
+        ]
+      },
+      "support_visual": {
+        "queries": [
+          "CAREERSCLOUD CURRENT AFFAIRS PRODUCTION detail",
+          "New Delhi government building"
+        ],
+        "skip": [
+          "logo"
+        ]
+      },
+      "topic_visual": {
+        "queries": [
+          "CAREERSCLOUD CURRENT AFFAIRS PRODUCTION",
+          "CAREERSCLOUD CURRENT AFFAIRS PRODUCTION India",
+          "India Gate New Delhi"
+        ],
+        "skip": [
+          "logo",
+          "cartoon",
+          "watermark"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "id": "scene1",
+        "template": "intro",
+        "theme": "sunrise_heritage",
+        "durationSec": 3.8,
+        "bgAssets": [
+          "hero_visual",
+          "support_visual"
+        ],
+        "title": "CURRENT AFFAIRS",
+        "subtitle": "EXPLAINED",
+        "dateBadge": "BRIEFREEL ADMIN \u2022 2026"
+      },
+      {
+        "id": "scene2",
+        "template": "headline",
+        "theme": "breaking_news",
+        "tag": "BREAKING NEWS",
+        "bgAsset": "support_visual",
+        "heroAsset": "hero_visual",
+        "heroCaption": "# CAREERSCLOUD \u2013 PREMIUM CURRENT AFFAIRS VIDEO PRODUCTION",
+        "heroSubcaption": "Exam Brief",
+        "title": "# CAREERSCLOUD \u2013 PREMIUM CURRENT AFFAIRS VIDEO P",
+        "subtitle": "EXPLAINED FOR EXAMS",
+        "voiceover": "Here is a current affairs update on # CAREERSCLOUD \u2013 PREMIUM CURRENT AFFAIRS VIDEO PRODUCTION, explained clearly for competitive exam aspirants."
+      },
+      {
+        "id": "scene3",
+        "template": "overview",
+        "theme": "govt_architecture",
+        "tag": "KEY FACTS",
+        "bgAsset": "topic_visual",
+        "title": "WHAT YOU MUST REMEMBER",
+        "subtitle": "FROM THIS BRIEF",
+        "rows": [
+          {
+            "label": "TOPIC",
+            "value": "# CAREERSCLOUD \u2013 PREMIUM CURRENT AFFAIRS V"
+          },
+          {
+            "label": "POINT 1",
+            "value": "## TOPIC: West Bengal's Kumartuli Idol & R"
+          },
+          {
+            "label": "POINT 2",
+            "value": "### 1. MAIN OBJECTIVE"
+          },
+          {
+            "label": "POINT 3",
+            "value": "Transform the uploaded infographic into a "
+          }
+        ],
+        "voiceover": "## TOPIC: West Bengal's Kumartuli Idol & Rajasthan's Nagauri Methi Receive GI Tag ### 1. MAIN OBJECTIVE Transform the uploaded infographic into a premium 60\u201370 second cinematic Instagram Reels video."
+      },
+      {
+        "id": "scene4",
+        "template": "static_gk",
+        "theme": "static_gk",
+        "tag": "STATIC GK",
+        "bgAsset": "hero_visual",
+        "title": "KEY FACTS",
+        "subtitle": "EXAM ESSENTIALS",
+        "facts": [
+          {
+            "label": "TOPIC",
+            "value": "# CAREERSCLOUD \u2013 PREMIUM CUR",
+            "sub": "Current affairs",
+            "asset": "topic_visual"
+          },
+          {
+            "label": "FOCUS",
+            "value": "## TOPIC: West Bengal's Kuma",
+            "sub": "Must Remember",
+            "asset": "support_visual"
+          },
+          {
+            "label": "NOTE",
+            "value": "### 1. MAIN OBJECTIVE",
+            "sub": "Transform the uploaded infog",
+            "asset": "hero_visual"
+          }
+        ],
+        "voiceover": "Revise # CAREERSCLOUD \u2013 PREMIUM CURRENT AFFAIRS VIDEO PRODUCTION, including ## TOPIC: West Bengal's Kumartuli Idol & Rajasthan's Nagauri Methi Receive GI Tag. Keep the related Static GK ready for prelims and mains."
+      },
+      {
+        "id": "scene5",
+        "template": "closing",
+        "theme": "closing_finale",
+        "bgAsset": "hero_visual",
+        "title": "FOLLOW BRIEFREEL",
+        "ctaText": "FOR MORE VIDEOS",
+        "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+        "tailPad": 1.65,
+        "voiceover": "Follow BriefReel Admin for more current affairs."
+      }
+    ],
+    "brand": {
+      "name": "BriefReel Admin",
+      "followTitle": "FOLLOW BRIEFREEL",
+      "ctaText": "FOR MORE VIDEOS",
+      "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+      "accent": "#E8A317"
+    }
+  },
+  "assetMap": {
+    "hero_visual": "assets/images/careerscloud-premium-current-affairs-video-9dd0b1/hero_visual.jpg",
+    "support_visual": "assets/images/careerscloud-premium-current-affairs-video-9dd0b1/support_visual.jpg",
+    "topic_visual": "assets/images/careerscloud-premium-current-affairs-video-9dd0b1/topic_visual.jpg"
+  },
+  "audioManifest": {
+    "fps": 30,
+    "totalSeconds": 46.217,
+    "totalFrames": 1387,
+    "scenes": {
+      "scene1": {
+        "startSec": 0.0,
+        "endSec": 3.8,
+        "durationSec": 3.8,
+        "startFrame": 0,
+        "endFrame": 114,
+        "durationFrames": 114
+      },
+      "scene2": {
+        "startSec": 3.8,
+        "endSec": 13.4,
+        "durationSec": 9.6,
+        "voStartSec": 4.1,
+        "voDurationSec": 8.75,
+        "startFrame": 114,
+        "endFrame": 402,
+        "durationFrames": 288
+      },
+      "scene3": {
+        "startSec": 13.4,
+        "endSec": 26.75,
+        "durationSec": 13.35,
+        "voStartSec": 13.7,
+        "voDurationSec": 12.5,
+        "startFrame": 402,
+        "endFrame": 803,
+        "durationFrames": 401
+      },
+      "scene4": {
+        "startSec": 26.75,
+        "endSec": 41.35,
+        "durationSec": 14.6,
+        "voStartSec": 27.05,
+        "voDurationSec": 13.75,
+        "startFrame": 803,
+        "endFrame": 1241,
+        "durationFrames": 438
+      },
+      "scene5": {
+        "startSec": 41.35,
+        "endSec": 46.217,
+        "durationSec": 4.867,
+        "voStartSec": 41.65,
+        "voDurationSec": 2.917,
+        "startFrame": 1241,
+        "endFrame": 1387,
+        "durationFrames": 146
+      }
+    },
+    "subtitleChunks": [
+      {
+        "startFrame": 123,
+        "endFrame": 184,
+        "startSec": 4.1,
+        "endSec": 6.12,
+        "words": [
+          {
+            "word": "Here",
+            "tag": "normal",
+            "startSec": 4.1,
+            "endSec": 4.41,
+            "startFrame": 123,
+            "endFrame": 132
+          },
+          {
+            "word": "is",
+            "tag": "normal",
+            "startSec": 4.41,
+            "endSec": 4.614,
+            "startFrame": 132,
+            "endFrame": 138
+          },
+          {
+            "word": "a",
+            "tag": "normal",
+            "startSec": 4.614,
+            "endSec": 4.765,
+            "startFrame": 138,
+            "endFrame": 143
+          },
+          {
+            "word": "current",
+            "tag": "normal",
+            "startSec": 4.765,
+            "endSec": 5.235,
+            "startFrame": 143,
+            "endFrame": 157
+          },
+          {
+            "word": "affairs",
+            "tag": "normal",
+            "startSec": 5.235,
+            "endSec": 5.704,
+            "startFrame": 157,
+            "endFrame": 171
+          },
+          {
+            "word": "update",
+            "tag": "normal",
+            "startSec": 5.704,
+            "endSec": 6.12,
+            "startFrame": 171,
+            "endFrame": 184
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 184,
+        "endFrame": 246,
+        "startSec": 6.12,
+        "endSec": 8.193,
+        "words": [
+          {
+            "word": "on",
+            "tag": "normal",
+            "startSec": 6.12,
+            "endSec": 6.324,
+            "startFrame": 184,
+            "endFrame": 190
+          },
+          {
+            "word": "#",
+            "tag": "gold",
+            "startSec": 6.324,
+            "endSec": 6.422,
+            "startFrame": 190,
+            "endFrame": 193
+          },
+          {
+            "word": "CAREERSCLOUD",
+            "tag": "normal",
+            "startSec": 6.422,
+            "endSec": 7.157,
+            "startFrame": 193,
+            "endFrame": 215
+          },
+          {
+            "word": "\u2013",
+            "tag": "gold",
+            "startSec": 7.157,
+            "endSec": 7.255,
+            "startFrame": 215,
+            "endFrame": 218
+          },
+          {
+            "word": "PREMIUM",
+            "tag": "normal",
+            "startSec": 7.255,
+            "endSec": 7.724,
+            "startFrame": 218,
+            "endFrame": 232
+          },
+          {
+            "word": "CURRENT",
+            "tag": "normal",
+            "startSec": 7.724,
+            "endSec": 8.193,
+            "startFrame": 232,
+            "endFrame": 246
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 246,
+        "endFrame": 293,
+        "startSec": 8.193,
+        "endSec": 9.769,
+        "words": [
+          {
+            "word": "AFFAIRS",
+            "tag": "normal",
+            "startSec": 8.193,
+            "endSec": 8.663,
+            "startFrame": 246,
+            "endFrame": 260
+          },
+          {
+            "word": "VIDEO",
+            "tag": "normal",
+            "startSec": 8.663,
+            "endSec": 9.026,
+            "startFrame": 260,
+            "endFrame": 271
+          },
+          {
+            "word": "PRODUCTION,",
+            "tag": "normal",
+            "startSec": 9.026,
+            "endSec": 9.769,
+            "startFrame": 271,
+            "endFrame": 293
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 293,
+        "endFrame": 386,
+        "startSec": 9.769,
+        "endSec": 12.85,
+        "words": [
+          {
+            "word": "explained",
+            "tag": "normal",
+            "startSec": 9.769,
+            "endSec": 10.344,
+            "startFrame": 293,
+            "endFrame": 310
+          },
+          {
+            "word": "clearly",
+            "tag": "normal",
+            "startSec": 10.344,
+            "endSec": 10.814,
+            "startFrame": 310,
+            "endFrame": 324
+          },
+          {
+            "word": "for",
+            "tag": "normal",
+            "startSec": 10.814,
+            "endSec": 11.071,
+            "startFrame": 324,
+            "endFrame": 332
+          },
+          {
+            "word": "competitive",
+            "tag": "normal",
+            "startSec": 11.071,
+            "endSec": 11.752,
+            "startFrame": 332,
+            "endFrame": 353
+          },
+          {
+            "word": "exam",
+            "tag": "normal",
+            "startSec": 11.752,
+            "endSec": 12.062,
+            "startFrame": 353,
+            "endFrame": 362
+          },
+          {
+            "word": "aspirants.",
+            "tag": "normal",
+            "startSec": 12.062,
+            "endSec": 12.85,
+            "startFrame": 362,
+            "endFrame": 386
+          }
+        ],
+        "sceneId": "scene2"
+      },
+      {
+        "startFrame": 411,
+        "endFrame": 482,
+        "startSec": 13.7,
+        "endSec": 16.061,
+        "words": [
+          {
+            "word": "##",
+            "tag": "gold",
+            "startSec": 13.7,
+            "endSec": 13.803,
+            "startFrame": 411,
+            "endFrame": 414
+          },
+          {
+            "word": "TOPIC:",
+            "tag": "normal",
+            "startSec": 13.803,
+            "endSec": 14.307,
+            "startFrame": 414,
+            "endFrame": 429
+          },
+          {
+            "word": "West",
+            "tag": "normal",
+            "startSec": 14.307,
+            "endSec": 14.633,
+            "startFrame": 429,
+            "endFrame": 439
+          },
+          {
+            "word": "Bengal's",
+            "tag": "normal",
+            "startSec": 14.633,
+            "endSec": 15.128,
+            "startFrame": 439,
+            "endFrame": 454
+          },
+          {
+            "word": "Kumartuli",
+            "tag": "normal",
+            "startSec": 15.128,
+            "endSec": 15.735,
+            "startFrame": 454,
+            "endFrame": 472
+          },
+          {
+            "word": "Idol",
+            "tag": "normal",
+            "startSec": 15.735,
+            "endSec": 16.061,
+            "startFrame": 472,
+            "endFrame": 482
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 482,
+        "endFrame": 552,
+        "startSec": 16.061,
+        "endSec": 18.414,
+        "words": [
+          {
+            "word": "&",
+            "tag": "gold",
+            "startSec": 16.061,
+            "endSec": 16.165,
+            "startFrame": 482,
+            "endFrame": 485
+          },
+          {
+            "word": "Rajasthan's",
+            "tag": "normal",
+            "startSec": 16.165,
+            "endSec": 16.827,
+            "startFrame": 485,
+            "endFrame": 505
+          },
+          {
+            "word": "Nagauri",
+            "tag": "normal",
+            "startSec": 16.827,
+            "endSec": 17.322,
+            "startFrame": 505,
+            "endFrame": 520
+          },
+          {
+            "word": "Methi",
+            "tag": "normal",
+            "startSec": 17.322,
+            "endSec": 17.705,
+            "startFrame": 520,
+            "endFrame": 531
+          },
+          {
+            "word": "Receive",
+            "tag": "normal",
+            "startSec": 17.705,
+            "endSec": 18.199,
+            "startFrame": 531,
+            "endFrame": 546
+          },
+          {
+            "word": "GI",
+            "tag": "normal",
+            "startSec": 18.199,
+            "endSec": 18.414,
+            "startFrame": 546,
+            "endFrame": 552
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 552,
+        "endFrame": 575,
+        "startSec": 18.414,
+        "endSec": 19.171,
+        "words": [
+          {
+            "word": "Tag",
+            "tag": "normal",
+            "startSec": 18.414,
+            "endSec": 18.685,
+            "startFrame": 552,
+            "endFrame": 561
+          },
+          {
+            "word": "###",
+            "tag": "gold",
+            "startSec": 18.685,
+            "endSec": 18.789,
+            "startFrame": 561,
+            "endFrame": 564
+          },
+          {
+            "word": "1.",
+            "tag": "normal",
+            "startSec": 18.789,
+            "endSec": 19.171,
+            "startFrame": 564,
+            "endFrame": 575
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 575,
+        "endFrame": 668,
+        "startSec": 19.171,
+        "endSec": 22.251,
+        "words": [
+          {
+            "word": "MAIN",
+            "tag": "normal",
+            "startSec": 19.171,
+            "endSec": 19.498,
+            "startFrame": 575,
+            "endFrame": 585
+          },
+          {
+            "word": "OBJECTIVE",
+            "tag": "normal",
+            "startSec": 19.498,
+            "endSec": 20.105,
+            "startFrame": 585,
+            "endFrame": 603
+          },
+          {
+            "word": "Transform",
+            "tag": "normal",
+            "startSec": 20.105,
+            "endSec": 20.711,
+            "startFrame": 603,
+            "endFrame": 621
+          },
+          {
+            "word": "the",
+            "tag": "normal",
+            "startSec": 20.711,
+            "endSec": 20.982,
+            "startFrame": 621,
+            "endFrame": 629
+          },
+          {
+            "word": "uploaded",
+            "tag": "normal",
+            "startSec": 20.982,
+            "endSec": 21.533,
+            "startFrame": 629,
+            "endFrame": 646
+          },
+          {
+            "word": "infographic",
+            "tag": "normal",
+            "startSec": 21.533,
+            "endSec": 22.251,
+            "startFrame": 646,
+            "endFrame": 668
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 668,
+        "endFrame": 738,
+        "startSec": 22.251,
+        "endSec": 24.604,
+        "words": [
+          {
+            "word": "into",
+            "tag": "normal",
+            "startSec": 22.251,
+            "endSec": 22.578,
+            "startFrame": 668,
+            "endFrame": 677
+          },
+          {
+            "word": "a",
+            "tag": "normal",
+            "startSec": 22.578,
+            "endSec": 22.737,
+            "startFrame": 677,
+            "endFrame": 682
+          },
+          {
+            "word": "premium",
+            "tag": "normal",
+            "startSec": 22.737,
+            "endSec": 23.232,
+            "startFrame": 682,
+            "endFrame": 697
+          },
+          {
+            "word": "60\u201370",
+            "tag": "normal",
+            "startSec": 23.232,
+            "endSec": 23.559,
+            "startFrame": 697,
+            "endFrame": 707
+          },
+          {
+            "word": "second",
+            "tag": "normal",
+            "startSec": 23.559,
+            "endSec": 23.998,
+            "startFrame": 707,
+            "endFrame": 720
+          },
+          {
+            "word": "cinematic",
+            "tag": "normal",
+            "startSec": 23.998,
+            "endSec": 24.604,
+            "startFrame": 720,
+            "endFrame": 738
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 738,
+        "endFrame": 786,
+        "startSec": 24.604,
+        "endSec": 26.2,
+        "words": [
+          {
+            "word": "Instagram",
+            "tag": "normal",
+            "startSec": 24.604,
+            "endSec": 25.211,
+            "startFrame": 738,
+            "endFrame": 756
+          },
+          {
+            "word": "Reels",
+            "tag": "normal",
+            "startSec": 25.211,
+            "endSec": 25.593,
+            "startFrame": 756,
+            "endFrame": 768
+          },
+          {
+            "word": "video.",
+            "tag": "normal",
+            "startSec": 25.593,
+            "endSec": 26.2,
+            "startFrame": 768,
+            "endFrame": 786
+          }
+        ],
+        "sceneId": "scene3"
+      },
+      {
+        "startFrame": 812,
+        "endFrame": 884,
+        "startSec": 27.05,
+        "endSec": 29.475,
+        "words": [
+          {
+            "word": "Revise",
+            "tag": "normal",
+            "startSec": 27.05,
+            "endSec": 27.492,
+            "startFrame": 812,
+            "endFrame": 825
+          },
+          {
+            "word": "#",
+            "tag": "gold",
+            "startSec": 27.492,
+            "endSec": 27.596,
+            "startFrame": 825,
+            "endFrame": 828
+          },
+          {
+            "word": "CAREERSCLOUD",
+            "tag": "normal",
+            "startSec": 27.596,
+            "endSec": 28.375,
+            "startFrame": 828,
+            "endFrame": 851
+          },
+          {
+            "word": "\u2013",
+            "tag": "gold",
+            "startSec": 28.375,
+            "endSec": 28.479,
+            "startFrame": 851,
+            "endFrame": 854
+          },
+          {
+            "word": "PREMIUM",
+            "tag": "normal",
+            "startSec": 28.479,
+            "endSec": 28.977,
+            "startFrame": 854,
+            "endFrame": 869
+          },
+          {
+            "word": "CURRENT",
+            "tag": "normal",
+            "startSec": 28.977,
+            "endSec": 29.475,
+            "startFrame": 869,
+            "endFrame": 884
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 884,
+        "endFrame": 934,
+        "startSec": 29.475,
+        "endSec": 31.147,
+        "words": [
+          {
+            "word": "AFFAIRS",
+            "tag": "normal",
+            "startSec": 29.475,
+            "endSec": 29.973,
+            "startFrame": 884,
+            "endFrame": 899
+          },
+          {
+            "word": "VIDEO",
+            "tag": "normal",
+            "startSec": 29.973,
+            "endSec": 30.359,
+            "startFrame": 899,
+            "endFrame": 911
+          },
+          {
+            "word": "PRODUCTION,",
+            "tag": "normal",
+            "startSec": 30.359,
+            "endSec": 31.147,
+            "startFrame": 911,
+            "endFrame": 934
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 934,
+        "endFrame": 971,
+        "startSec": 31.147,
+        "endSec": 32.368,
+        "words": [
+          {
+            "word": "including",
+            "tag": "normal",
+            "startSec": 31.147,
+            "endSec": 31.757,
+            "startFrame": 934,
+            "endFrame": 953
+          },
+          {
+            "word": "##",
+            "tag": "gold",
+            "startSec": 31.757,
+            "endSec": 31.861,
+            "startFrame": 953,
+            "endFrame": 956
+          },
+          {
+            "word": "TOPIC:",
+            "tag": "normal",
+            "startSec": 31.861,
+            "endSec": 32.368,
+            "startFrame": 956,
+            "endFrame": 971
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 971,
+        "endFrame": 1047,
+        "startSec": 32.368,
+        "endSec": 34.906,
+        "words": [
+          {
+            "word": "West",
+            "tag": "normal",
+            "startSec": 32.368,
+            "endSec": 32.697,
+            "startFrame": 971,
+            "endFrame": 981
+          },
+          {
+            "word": "Bengal's",
+            "tag": "normal",
+            "startSec": 32.697,
+            "endSec": 33.195,
+            "startFrame": 981,
+            "endFrame": 996
+          },
+          {
+            "word": "Kumartuli",
+            "tag": "normal",
+            "startSec": 33.195,
+            "endSec": 33.806,
+            "startFrame": 996,
+            "endFrame": 1014
+          },
+          {
+            "word": "Idol",
+            "tag": "normal",
+            "startSec": 33.806,
+            "endSec": 34.135,
+            "startFrame": 1014,
+            "endFrame": 1024
+          },
+          {
+            "word": "&",
+            "tag": "gold",
+            "startSec": 34.135,
+            "endSec": 34.239,
+            "startFrame": 1024,
+            "endFrame": 1027
+          },
+          {
+            "word": "Rajasthan's",
+            "tag": "normal",
+            "startSec": 34.239,
+            "endSec": 34.906,
+            "startFrame": 1027,
+            "endFrame": 1047
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1047,
+        "endFrame": 1110,
+        "startSec": 34.906,
+        "endSec": 37.002,
+        "words": [
+          {
+            "word": "Nagauri",
+            "tag": "normal",
+            "startSec": 34.906,
+            "endSec": 35.404,
+            "startFrame": 1047,
+            "endFrame": 1062
+          },
+          {
+            "word": "Methi",
+            "tag": "normal",
+            "startSec": 35.404,
+            "endSec": 35.789,
+            "startFrame": 1062,
+            "endFrame": 1074
+          },
+          {
+            "word": "Receive",
+            "tag": "normal",
+            "startSec": 35.789,
+            "endSec": 36.287,
+            "startFrame": 1074,
+            "endFrame": 1089
+          },
+          {
+            "word": "GI",
+            "tag": "normal",
+            "startSec": 36.287,
+            "endSec": 36.504,
+            "startFrame": 1089,
+            "endFrame": 1095
+          },
+          {
+            "word": "Tag.",
+            "tag": "normal",
+            "startSec": 36.504,
+            "endSec": 37.002,
+            "startFrame": 1095,
+            "endFrame": 1110
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1110,
+        "endFrame": 1174,
+        "startSec": 37.002,
+        "endSec": 39.146,
+        "words": [
+          {
+            "word": "Keep",
+            "tag": "normal",
+            "startSec": 37.002,
+            "endSec": 37.331,
+            "startFrame": 1110,
+            "endFrame": 1120
+          },
+          {
+            "word": "the",
+            "tag": "normal",
+            "startSec": 37.331,
+            "endSec": 37.604,
+            "startFrame": 1120,
+            "endFrame": 1128
+          },
+          {
+            "word": "related",
+            "tag": "normal",
+            "startSec": 37.604,
+            "endSec": 38.102,
+            "startFrame": 1128,
+            "endFrame": 1143
+          },
+          {
+            "word": "Static",
+            "tag": "normal",
+            "startSec": 38.102,
+            "endSec": 38.544,
+            "startFrame": 1143,
+            "endFrame": 1156
+          },
+          {
+            "word": "GK",
+            "tag": "normal",
+            "startSec": 38.544,
+            "endSec": 38.76,
+            "startFrame": 1156,
+            "endFrame": 1163
+          },
+          {
+            "word": "ready",
+            "tag": "normal",
+            "startSec": 38.76,
+            "endSec": 39.146,
+            "startFrame": 1163,
+            "endFrame": 1174
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1174,
+        "endFrame": 1224,
+        "startSec": 39.146,
+        "endSec": 40.8,
+        "words": [
+          {
+            "word": "for",
+            "tag": "normal",
+            "startSec": 39.146,
+            "endSec": 39.419,
+            "startFrame": 1174,
+            "endFrame": 1183
+          },
+          {
+            "word": "prelims",
+            "tag": "normal",
+            "startSec": 39.419,
+            "endSec": 39.917,
+            "startFrame": 1183,
+            "endFrame": 1197
+          },
+          {
+            "word": "and",
+            "tag": "normal",
+            "startSec": 39.917,
+            "endSec": 40.189,
+            "startFrame": 1197,
+            "endFrame": 1206
+          },
+          {
+            "word": "mains.",
+            "tag": "normal",
+            "startSec": 40.189,
+            "endSec": 40.8,
+            "startFrame": 1206,
+            "endFrame": 1224
+          }
+        ],
+        "sceneId": "scene4"
+      },
+      {
+        "startFrame": 1250,
+        "endFrame": 1318,
+        "startSec": 41.65,
+        "endSec": 43.92,
+        "words": [
+          {
+            "word": "Follow",
+            "tag": "normal",
+            "startSec": 41.65,
+            "endSec": 42.045,
+            "startFrame": 1250,
+            "endFrame": 1261
+          },
+          {
+            "word": "BriefReel",
+            "tag": "gold",
+            "startSec": 42.045,
+            "endSec": 42.591,
+            "startFrame": 1261,
+            "endFrame": 1278
+          },
+          {
+            "word": "Admin",
+            "tag": "gold",
+            "startSec": 42.591,
+            "endSec": 42.936,
+            "startFrame": 1278,
+            "endFrame": 1288
+          },
+          {
+            "word": "for",
+            "tag": "normal",
+            "startSec": 42.936,
+            "endSec": 43.18,
+            "startFrame": 1288,
+            "endFrame": 1295
+          },
+          {
+            "word": "more",
+            "tag": "normal",
+            "startSec": 43.18,
+            "endSec": 43.474,
+            "startFrame": 1295,
+            "endFrame": 1304
+          },
+          {
+            "word": "current",
+            "tag": "normal",
+            "startSec": 43.474,
+            "endSec": 43.92,
+            "startFrame": 1304,
+            "endFrame": 1318
+          }
+        ],
+        "sceneId": "scene5"
+      },
+      {
+        "startFrame": 1318,
+        "endFrame": 1337,
+        "startSec": 43.92,
+        "endSec": 44.567,
+        "words": [
+          {
+            "word": "affairs.",
+            "tag": "normal",
+            "startSec": 43.92,
+            "endSec": 44.567,
+            "startFrame": 1318,
+            "endFrame": 1337
+          }
+        ],
+        "sceneId": "scene5"
+      }
+    ]
+  }
+}

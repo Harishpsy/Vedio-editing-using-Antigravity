@@ -9,6 +9,12 @@ const state = {
   imageExt: "png",
   logoBase64: null,
   logoExt: "png",
+  referenceVideoBase64: null,
+  referenceVideoExt: "mp4",
+  referenceVideoName: "",
+  voiceSampleBase64: null,
+  voiceSampleExt: "wav",
+  voiceSampleName: "",
   mode: "storyboard",
   voices: [],
   videoTypes: [],
@@ -20,6 +26,9 @@ const state = {
   tourStep: 0,
   tourAutoChecked: false,
   admin: null,
+  layout: null,
+  layoutJobId: null,
+  layoutBusy: false,
 };
 
 const TOUR_STEPS = [
@@ -102,8 +111,16 @@ function go(path) {
 }
 
 function statusPill(status) {
-  const cls = status === "approved" || status === "review" ? "ok" : status === "error" ? "bad" : "";
+  const cls = status === "approved" || status === "review" ? "ok" : status === "error" || status === "stopped" ? "bad" : "";
   return `<span class="pill ${cls}">${status}</span>`;
+}
+
+function canStop(job) {
+  return Boolean(job && ["queued", "running"].includes(job.status));
+}
+
+function stopButton(job) {
+  return canStop(job) ? `<button class="btn btn-stop" data-stop="${job.id}">Stop</button>` : "";
 }
 
 function filteredVoices() {
@@ -111,6 +128,7 @@ function filteredVoices() {
 }
 
 function voiceLabel(voiceId) {
+  if (voiceId === "clone") return "Cloned voice sample";
   const voice = (state.voices || []).find((item) => item.id === voiceId);
   return voice ? `${voice.name} · ${voice.languageLabel} ${voice.gender}` : "Default voice";
 }
@@ -225,12 +243,11 @@ function authForm(kind) {
     <main class="auth-shell">
       <form class="card auth-card" id="authForm">
         <h1 class="serif">${signup ? "Create your studio" : "Sign in"}</h1>
-        <p class="muted">${signup ? "Set up BriefReel for your studio." : "Admin: hannah.h@example.com / BriefReelAdmin1"}</p>
-        ${signup ? "" : `<p class="muted">Demo: xena.w@example.org / briefreel</p>`}
+        <p class="muted">${signup ? "Set up BriefReel for your studio." : "Sign in to your BriefReel studio."}</p>
         ${signup ? `<label>Your name</label><input name="name" placeholder="Producer name" />
         <label>Studio / brand</label><input name="orgName" required placeholder="Apex Studio" />` : ""}
-        <label>Email</label><input name="email" type="email" required placeholder="you@studio.in" value="${signup ? "" : "hannah.h@example.com"}" />
-        <label>Password</label><input name="password" type="password" required minlength="6" value="${signup ? "" : "BriefReelAdmin1"}" />
+        <label>Email</label><input name="email" type="email" required placeholder="you@studio.in" value="" />
+        <label>Password</label><input name="password" type="password" required minlength="6" value="" />
         ${state.error ? `<div class="error">${state.error}</div>` : ""}
         <button class="btn btn-gold" style="width:100%;margin-top:18px" type="submit">${signup ? "Create studio" : "Enter studio"}</button>
         <p class="muted" style="margin-top:14px">${signup ? `Already have an account? <a href="/login" data-link>Sign in</a>` : `New here? <a href="/signup" data-link>Create a studio</a>`}</p>
@@ -249,6 +266,7 @@ function appShell(content) {
         <nav data-tour="nav">
           ${item("/app", "Overview")}
           ${item("/app/studio", "Studio")}
+          ${item("/app/match", "Match reference")}
           ${item("/app/library", "Library")}
           ${item("/app/brand", "Brand kit")}
           ${item("/app/billing", "Billing")}
@@ -288,10 +306,63 @@ function overview() {
     </article>
     <article class="card">
       <h3>Recent jobs</h3>
-      ${jobs.length ? `<table class="table"><thead><tr><th>Title</th><th>Type</th><th>Mode</th><th>Status</th></tr></thead><tbody>
-        ${jobs.map((job) => `<tr><td><a href="/app/jobs/${job.id}" data-link>${job.title}</a></td><td>${videoTypeLabel(job.videoType)}</td><td>${job.mode}</td><td>${statusPill(job.status)}</td></tr>`).join("")}
+      ${jobs.length ? `<table class="table"><thead><tr><th>Title</th><th>Type</th><th>Mode</th><th>Status</th><th></th></tr></thead><tbody>
+        ${jobs.map((job) => `<tr><td><a href="/app/jobs/${job.id}" data-link>${job.title}</a></td><td>${job.module === "match" ? "Match reference" : videoTypeLabel(job.videoType)}</td><td>${job.mode}</td><td>${statusPill(job.status)}</td><td>${stopButton(job)}</td></tr>`).join("")}
       </tbody></table>` : `<p class="muted">No jobs yet. Open the studio and paste a brief.</p>`}
     </article>
+  `);
+}
+
+function matchPage() {
+  return appShell(`
+    <div class="topbar"><div><div class="kicker">Match reference</div><h1 class="serif" style="margin:6px 0 0">Make a video like your sample</h1></div></div>
+    <div class="grid-2">
+      <form class="card" id="matchForm">
+        <p class="muted">Write a prompt, then optionally upload a reference video, a voice sample, or both. The output follows the sample video’s look and the uploaded voice.</p>
+        <label>Prompt</label>
+        <textarea name="topic" placeholder="Write the topic, facts, or script for the new video…"></textarea>
+        <label>Reference video (optional)</label>
+        <div class="drop" id="refDrop">Drop MP4, WEBM, or MOV, or click to browse</div>
+        <input id="refInput" type="file" accept="video/mp4,video/webm,video/quicktime,video/x-matroska" hidden />
+        ${state.referenceVideoName ? `<p class="muted">Selected: ${state.referenceVideoName}</p>` : `<p class="muted">If you upload a reference video, the new output follows that video’s format, pace, and colour.</p>`}
+        ${state.referenceVideoBase64 ? `<video class="preview-video" src="${state.referenceVideoBase64}" controls playsinline></video>` : ""}
+        <label>Voice sample (optional)</label>
+        <div class="drop" id="voiceDrop">Drop WAV, MP3, M4A, or WEBM speech, or click to browse</div>
+        <input id="voiceSampleInput" type="file" accept="audio/*,video/webm" hidden />
+        ${state.voiceSampleName ? `<p class="muted">Selected: ${state.voiceSampleName}</p>` : `<p class="muted">If you skip this, BriefReel clones speech from the reference video when it has a clear voice track.</p>`}
+        ${state.voiceSampleBase64 ? `<audio class="voice-preview" src="${state.voiceSampleBase64}" controls></audio>` : ""}
+        <label>Words spoken in the voice sample (optional)</label>
+        <input name="voiceTranscript" placeholder="Type the sample sentence if you know it" />
+        <label>Fallback studio voice</label>
+        <div class="voice-filters">
+          <div class="chip ${state.language === "en" ? "active" : ""}" data-language="en">English</div>
+          <div class="chip ${state.language === "ta" ? "active" : ""}" data-language="ta">Tamil</div>
+          <div class="chip ${state.gender === "female" ? "active" : ""}" data-gender="female">Female</div>
+          <div class="chip ${state.gender === "male" ? "active" : ""}" data-gender="male">Male</div>
+        </div>
+        <div class="voice-grid">
+          ${filteredVoices().map((voice) => `
+            <div class="voice-card ${state.voiceId === voice.id ? "active" : ""}" data-voice="${voice.id}">
+              <strong>${voice.name}</strong>
+              <div class="muted">${voice.languageLabel} · ${voice.gender} · ${voice.accent}</div>
+            </div>`).join("")}
+        </div>
+        <label>Output</label>
+        <div class="modes">
+          <div class="mode ${state.mode === "storyboard" ? "active" : ""}" data-mode="storyboard"><strong>Storyboard</strong><div class="muted">Free scene plan</div></div>
+          <div class="mode ${state.mode === "preview" ? "active" : ""}" data-mode="preview"><strong>Preview</strong><div class="muted">1 credit · silent cut</div></div>
+          <div class="mode ${state.mode === "full" ? "active" : ""}" data-mode="full"><strong>Full production</strong><div class="muted">1 credit · cloned voice + mux</div></div>
+        </div>
+        ${state.error ? `<div class="error">${state.error}</div>` : ""}
+        <button class="btn btn-gold" style="margin-top:16px" type="submit">Generate matched video</button>
+      </form>
+      <article class="card">
+        <h3>What this module does</h3>
+        <p>Reference video is optional. If you upload one, the new video borrows that sample’s look: vertical or landscape frame, scene pace, dominant colour, and accent.</p>
+        <p>Voice sample is also optional. If you upload one, full production narrates in that same voice. Keep the sample to 3–12 seconds of clean speech.</p>
+        <p class="muted">Credits left: ${creditsLabel()}.</p>
+      </article>
+    </div>
   `);
 }
 
@@ -315,6 +386,18 @@ function studio() {
         <div class="drop" id="dropzone">Drop image, click to browse, or paste with Ctrl+V</div>
         <input id="imageInput" type="file" accept="image/png,image/jpeg,image/webp" hidden />
         ${state.imageBase64 ? `<img class="preview-img" src="${state.imageBase64}" alt="Infographic preview" />` : ""}
+        <label>Reference video (optional)</label>
+        <div class="drop" id="refDrop">Drop MP4, WEBM, or MOV, or click to browse</div>
+        <input id="refInput" type="file" accept="video/mp4,video/webm,video/quicktime,video/x-matroska" hidden />
+        ${state.referenceVideoName ? `<p class="muted">Selected: ${state.referenceVideoName}</p>` : `<p class="muted">Upload a sample video if you want this Reel to follow that video’s format, pace, and colour.</p>`}
+        ${state.referenceVideoBase64 ? `<video class="preview-video" src="${state.referenceVideoBase64}" controls playsinline></video>` : ""}
+        <label>Voice sample (optional)</label>
+        <div class="drop" id="voiceDrop">Drop WAV, MP3, M4A, or WEBM speech, or click to browse</div>
+        <input id="voiceSampleInput" type="file" accept="audio/*,video/webm" hidden />
+        ${state.voiceSampleName ? `<p class="muted">Selected: ${state.voiceSampleName}</p>` : `<p class="muted">Upload a voice sample if you want the output narrated in that same voice.</p>`}
+        ${state.voiceSampleBase64 ? `<audio class="voice-preview" src="${state.voiceSampleBase64}" controls></audio>` : ""}
+        <label>Words spoken in the voice sample (optional)</label>
+        <input name="voiceTranscript" placeholder="Type the sample sentence if you know it" />
         </div>
         <div data-tour="voice">
         <label>Voice language</label>
@@ -398,7 +481,7 @@ function library() {
       ${state.jobs.length ? `<table class="table"><thead><tr><th>Title</th><th>Type</th><th>Mode</th><th>Status</th><th></th></tr></thead><tbody>
         ${state.jobs.map((job) => `<tr>
           <td>${job.title}</td><td>${videoTypeLabel(job.videoType)}</td><td>${job.mode}</td><td>${statusPill(job.status)}</td>
-          <td><a href="/app/jobs/${job.id}" data-link>Open</a></td>
+          <td style="display:flex;gap:8px;align-items:center;justify-content:flex-end">${stopButton(job)}<a href="/app/jobs/${job.id}" data-link>Open</a></td>
         </tr>`).join("")}
       </tbody></table>` : `<p class="muted">Nothing in the library yet.</p>`}
     </article>
@@ -464,7 +547,7 @@ function adminPage() {
       ${data.jobs.length ? `<table class="table"><thead><tr><th>Title</th><th>Type</th><th>Mode</th><th>Status</th><th></th></tr></thead><tbody>
         ${data.jobs.map((job) => `<tr>
           <td>${job.title}</td><td>${videoTypeLabel(job.videoType)}</td><td>${job.mode}</td><td>${statusPill(job.status)}</td>
-          <td><a href="/app/jobs/${job.id}" data-link>Open</a></td>
+          <td style="display:flex;gap:8px;align-items:center">${stopButton(job)}<a href="/app/jobs/${job.id}" data-link>Open</a></td>
         </tr>`).join("")}
       </tbody></table>` : `<p class="muted">No jobs yet.</p>`}
     </article>
@@ -490,14 +573,52 @@ function billing() {
   `);
 }
 
+function defaultLayout() {
+  return { scale: 1, x: 0, y: 0 };
+}
+
+function currentLayout() {
+  if (!state.job) return defaultLayout();
+  if (state.layoutJobId !== state.job.id || !state.layout) {
+    state.layoutJobId = state.job.id;
+    state.layout = { ...defaultLayout(), ...(state.job.layout || {}) };
+  }
+  return state.layout;
+}
+
+function layoutTransform(layout) {
+  return `translate(${layout.x}%, ${layout.y}%) scale(${layout.scale})`;
+}
+
+function applyLayoutPreview() {
+  const video = $("#layoutVideo");
+  const layout = currentLayout();
+  if (video) video.style.transform = layoutTransform(layout);
+  const sizeVal = $("#layoutSizeVal");
+  const xVal = $("#layoutXVal");
+  const yVal = $("#layoutYVal");
+  if (sizeVal) sizeVal.textContent = `${Math.round(layout.scale * 100)}%`;
+  if (xVal) xVal.textContent = `${layout.x.toFixed(1)}%`;
+  if (yVal) yVal.textContent = `${layout.y.toFixed(1)}%`;
+  const sizeInput = $("#layoutSize");
+  const xInput = $("#layoutX");
+  const yInput = $("#layoutY");
+  if (sizeInput) sizeInput.value = String(Math.round(layout.scale * 100));
+  if (xInput) xInput.value = String(layout.x);
+  if (yInput) yInput.value = String(layout.y);
+}
+
 function jobPage() {
   const job = state.job;
   if (!job) return appShell(`<p>Loading job…</p>`);
   const scenes = job.spec?.scenes || [];
+  const layout = job.videoUrl ? currentLayout() : defaultLayout();
+  const sourceUrl = job.sourceVideoUrl || job.videoUrl;
+  const cacheKey = job.updatedAt || Date.now();
   return appShell(`
     <div class="topbar">
-      <div><div class="kicker">${videoTypeLabel(job.videoType)} · ${job.mode}${job.stage && job.stage !== job.mode ? " · " + job.stage : ""} · ${voiceLabel(job.voiceId)}</div><h1 class="serif" style="margin:6px 0 0">${job.title}</h1></div>
-      <div>${statusPill(job.status)}</div>
+      <div><div class="kicker">${job.module === "match" ? "Match reference" : videoTypeLabel(job.videoType)} · ${job.mode}${job.stage && job.stage !== job.mode ? " · " + job.stage : ""} · ${voiceLabel(job.voiceId)}</div><h1 class="serif" style="margin:6px 0 0">${job.title}</h1></div>
+      <div style="display:flex;gap:8px;align-items:center">${statusPill(job.status)}${stopButton(job)}</div>
     </div>
     ${job.error ? `<div class="error">${job.error}</div>` : ""}
     <div class="job-layout">
@@ -510,12 +631,28 @@ function jobPage() {
       <div>
         <article class="card" style="margin-bottom:18px">
           <h3>Output</h3>
-          ${job.videoUrl ? `<video src="${job.videoUrl}" controls playsinline style="width:100%;border-radius:16px;background:#000"></video>
+          ${job.videoUrl ? `<div class="layout-stage" id="layoutStage">
+              <video id="layoutVideo" src="${sourceUrl}?t=${cacheKey}" controls playsinline style="transform:${layoutTransform(layout)}"></video>
+              <div class="layout-handle" id="layoutHandle">Drag to move</div>
+            </div>
+            <div class="layout-editor">
+              <p class="muted">Adjust size and position on the finished video. Apply writes a new MP4 without rendering the scenes again.</p>
+              <label for="layoutSize">Size <span id="layoutSizeVal">${Math.round(layout.scale * 100)}%</span></label>
+              <input id="layoutSize" type="range" min="40" max="180" step="1" value="${Math.round(layout.scale * 100)}">
+              <label for="layoutX">Horizontal position <span id="layoutXVal">${Number(layout.x).toFixed(1)}%</span></label>
+              <input id="layoutX" type="range" min="-45" max="45" step="0.5" value="${layout.x}">
+              <label for="layoutY">Vertical position <span id="layoutYVal">${Number(layout.y).toFixed(1)}%</span></label>
+              <input id="layoutY" type="range" min="-45" max="45" step="0.5" value="${layout.y}">
+              <div class="layout-values"><span>Live preview</span><span>No extra credits</span></div>
+            </div>
             <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
-              <a class="btn btn-gold" href="${job.videoUrl}" download>Download MP4</a>
+              <button class="btn btn-gold" id="applyLayoutBtn" ${state.layoutBusy ? "disabled" : ""}>${state.layoutBusy ? "Applying…" : "Apply size & position"}</button>
+              <button class="btn btn-ghost" id="resetLayoutBtn">Reset</button>
+              <a class="btn btn-ghost" href="${job.videoUrl}" download>Download MP4</a>
               ${job.srtUrl ? `<a class="btn btn-ghost" href="${job.srtUrl}" download>Download SRT</a>` : ""}
               ${job.status !== "approved" ? `<button class="btn btn-dark" id="approveBtn">Approve</button>` : ""}
-            </div>` : `<p class="muted">${job.status === "running" || job.status === "queued" ? "Production is in progress." : "No MP4 yet. Render this storyboard when the scenes look right."}</p>
+            </div>` : `<p class="muted">${job.status === "running" || job.status === "queued" ? "Production is in progress. You can stop this video at any time." : job.status === "stopped" ? "This video was stopped. Render again when the storyboard looks right." : "No MP4 yet. Render this storyboard when the scenes look right."}</p>
+            ${canStop(job) ? `<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">${stopButton(job)}</div>` : ""}
             ${job.spec && !["queued", "running"].includes(job.status) ? `<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
               <button class="btn btn-gold" data-render="preview">Render preview</button>
               <button class="btn btn-dark" data-render="full">Full production</button>
@@ -657,6 +794,52 @@ function readFile(file, cb) {
   reader.readAsDataURL(file);
 }
 
+function fileExt(file, fallback) {
+  const fromName = (file.name.split(".").pop() || "").toLowerCase();
+  if (fromName) return fromName === "jpeg" ? "jpg" : fromName;
+  return fallback;
+}
+
+function bindReferenceUploads() {
+  const refDrop = $("#refDrop");
+  const refInput = $("#refInput");
+  const voiceDrop = $("#voiceDrop");
+  const voiceSampleInput = $("#voiceSampleInput");
+  if (refDrop && refInput) {
+    refDrop.addEventListener("click", () => refInput.click());
+    refInput.addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      readFile(file, (b64) => {
+        state.referenceVideoBase64 = b64;
+        state.referenceVideoExt = fileExt(file, "mp4");
+        state.referenceVideoName = file.name;
+        render();
+      });
+    });
+  }
+  if (voiceDrop && voiceSampleInput) {
+    voiceDrop.addEventListener("click", () => voiceSampleInput.click());
+    voiceSampleInput.addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      readFile(file, (b64) => {
+        state.voiceSampleBase64 = b64;
+        state.voiceSampleExt = fileExt(file, "wav");
+        state.voiceSampleName = file.name;
+        render();
+      });
+    });
+  }
+}
+
+function clearReferenceUploads() {
+  state.referenceVideoBase64 = null;
+  state.referenceVideoName = "";
+  state.voiceSampleBase64 = null;
+  state.voiceSampleName = "";
+}
+
 function bindPage() {
   const authFormEl = $("#authForm");
   if (authFormEl) {
@@ -677,6 +860,52 @@ function bindPage() {
     });
   }
 
+  const matchForm = $("#matchForm");
+  if (matchForm) {
+    bindReferenceUploads();
+    matchForm.querySelectorAll("[data-mode]").forEach((el) => {
+      el.addEventListener("click", () => { state.mode = el.dataset.mode; render(); });
+    });
+    matchForm.querySelectorAll("[data-language]").forEach((el) => {
+      el.addEventListener("click", () => { state.language = el.dataset.language; syncVoiceSelection(); render(); });
+    });
+    matchForm.querySelectorAll("[data-gender]").forEach((el) => {
+      el.addEventListener("click", () => { state.gender = el.dataset.gender; syncVoiceSelection(); render(); });
+    });
+    matchForm.querySelectorAll("[data-voice]").forEach((el) => {
+      el.addEventListener("click", () => { state.voiceId = el.dataset.voice; render(); });
+    });
+    matchForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      state.error = "";
+      const form = new FormData(matchForm);
+      try {
+        const data = await api("/api/jobs", {
+          method: "POST",
+          body: JSON.stringify({
+            module: "match",
+            topic: form.get("topic"),
+            mode: state.mode,
+            voiceId: state.voiceId,
+            language: state.language,
+            videoType: "current_affairs",
+            referenceVideoBase64: state.referenceVideoBase64,
+            referenceVideoExt: state.referenceVideoExt,
+            voiceSampleBase64: state.voiceSampleBase64,
+            voiceSampleExt: state.voiceSampleExt,
+            voiceTranscript: form.get("voiceTranscript"),
+          }),
+        });
+        clearReferenceUploads();
+        state.user = data.user;
+        go(`/app/jobs/${data.job.id}`);
+      } catch (err) {
+        state.error = err.message;
+        render();
+      }
+    });
+  }
+
   const studioForm = $("#studioForm");
   if (studioForm) {
     const dropzone = $("#dropzone");
@@ -686,6 +915,7 @@ function bindPage() {
       const file = e.target.files[0];
       if (file) readFile(file, (b64, ext) => { state.imageBase64 = b64; state.imageExt = ext; render(); });
     });
+    bindReferenceUploads();
     document.querySelectorAll("[data-mode]").forEach((el) => {
       el.addEventListener("click", () => { state.mode = el.dataset.mode; render(); });
     });
@@ -715,7 +945,8 @@ function bindPage() {
     studioForm.addEventListener("submit", async (event) => {
       event.preventDefault();
       state.error = "";
-      const topic = new FormData(studioForm).get("topic");
+      const form = new FormData(studioForm);
+      const topic = form.get("topic");
       try {
         const data = await api("/api/jobs", {
           method: "POST",
@@ -723,12 +954,20 @@ function bindPage() {
             topic,
             mode: state.mode,
             voiceId: state.voiceId,
+            language: state.language,
             videoType: state.videoType,
             imageBase64: state.imageBase64,
             imageExt: state.imageExt,
+            referenceVideoBase64: state.referenceVideoBase64,
+            referenceVideoExt: state.referenceVideoExt,
+            voiceSampleBase64: state.voiceSampleBase64,
+            voiceSampleExt: state.voiceSampleExt,
+            voiceTranscript: form.get("voiceTranscript"),
+            module: state.referenceVideoBase64 || state.voiceSampleBase64 ? "match" : "studio",
           }),
         });
         state.imageBase64 = null;
+        clearReferenceUploads();
         state.user = data.user;
         go(`/app/jobs/${data.job.id}`);
       } catch (err) {
@@ -794,6 +1033,8 @@ function bindPage() {
         });
         state.job = data.job;
         state.user = data.user;
+        state.layout = null;
+        state.layoutJobId = null;
         render();
       } catch (err) {
         state.error = err.message;
@@ -801,6 +1042,118 @@ function bindPage() {
       }
     });
   });
+
+  bindLayoutEditor();
+  bindStopButtons();
+}
+
+async function stopJob(jobId) {
+  const data = await api(`/api/jobs/${jobId}/stop`, { method: "POST", body: "{}" });
+  if (state.job && state.job.id === jobId) state.job = data.job;
+  if (data.user) state.user = data.user;
+  await refreshJobs();
+  render();
+}
+
+function bindStopButtons() {
+  document.querySelectorAll("[data-stop]").forEach((btn) => {
+    btn.addEventListener("click", async (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      btn.disabled = true;
+      btn.textContent = "Stopping…";
+      try {
+        await stopJob(btn.dataset.stop);
+      } catch (err) {
+        btn.disabled = false;
+        btn.textContent = "Stop";
+        alert(err.message);
+      }
+    });
+  });
+}
+
+function bindLayoutEditor() {
+  const stage = $("#layoutStage");
+  const handle = $("#layoutHandle");
+  const sizeInput = $("#layoutSize");
+  const xInput = $("#layoutX");
+  const yInput = $("#layoutY");
+  if (!stage || !sizeInput || !xInput || !yInput) return;
+
+  const syncFromInputs = () => {
+    state.layout = {
+      scale: Number(sizeInput.value) / 100,
+      x: Number(xInput.value),
+      y: Number(yInput.value),
+    };
+    state.layoutJobId = state.job.id;
+    applyLayoutPreview();
+  };
+  sizeInput.addEventListener("input", syncFromInputs);
+  xInput.addEventListener("input", syncFromInputs);
+  yInput.addEventListener("input", syncFromInputs);
+
+  let dragging = false;
+  let startX = 0;
+  let startY = 0;
+  let originX = 0;
+  let originY = 0;
+  handle.addEventListener("pointerdown", (event) => {
+    dragging = true;
+    startX = event.clientX;
+    startY = event.clientY;
+    const layout = currentLayout();
+    originX = layout.x;
+    originY = layout.y;
+    handle.setPointerCapture(event.pointerId);
+    event.preventDefault();
+  });
+  handle.addEventListener("pointermove", (event) => {
+    if (!dragging) return;
+    const rect = stage.getBoundingClientRect();
+    const layout = currentLayout();
+    layout.x = Math.max(-45, Math.min(45, originX + ((event.clientX - startX) / rect.width) * 100));
+    layout.y = Math.max(-45, Math.min(45, originY + ((event.clientY - startY) / rect.height) * 100));
+    applyLayoutPreview();
+  });
+  handle.addEventListener("pointerup", () => { dragging = false; });
+  handle.addEventListener("pointercancel", () => { dragging = false; });
+
+  const resetBtn = $("#resetLayoutBtn");
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      state.layout = defaultLayout();
+      state.layoutJobId = state.job.id;
+      applyLayoutPreview();
+    });
+  }
+
+  const applyBtn = $("#applyLayoutBtn");
+  if (applyBtn) {
+    applyBtn.addEventListener("click", async () => {
+      const layout = currentLayout();
+      state.layoutBusy = true;
+      applyBtn.disabled = true;
+      applyBtn.textContent = "Applying…";
+      try {
+        const data = await api(`/api/jobs/${state.job.id}/layout`, {
+          method: "POST",
+          body: JSON.stringify(layout),
+        });
+        state.job = data.job;
+        state.layout = { ...defaultLayout(), ...(data.job.layout || layout) };
+        state.layoutJobId = data.job.id;
+        state.layoutBusy = false;
+        render();
+      } catch (err) {
+        state.layoutBusy = false;
+        applyBtn.disabled = false;
+        applyBtn.textContent = "Apply size & position";
+        alert(err.message);
+      }
+    });
+  }
 }
 
 async function render() {
@@ -839,6 +1192,7 @@ async function render() {
   else if (path === "/signup") app.innerHTML = authForm("signup");
   else if (path === "/app") app.innerHTML = overview();
   else if (path === "/app/studio") app.innerHTML = studio();
+  else if (path === "/app/match") app.innerHTML = matchPage();
   else if (path === "/app/library") app.innerHTML = library();
   else if (path === "/app/brand") app.innerHTML = brandPage();
   else if (path === "/app/billing") app.innerHTML = billing();
@@ -872,10 +1226,23 @@ window.addEventListener("paste", (event) => {
 
 setInterval(async () => {
   const path = route();
+  const busy = (state.jobs || []).some((job) => ["queued", "running"].includes(job.status))
+    || (state.job && ["queued", "running"].includes(state.job.status));
+  if (!busy) return;
   if (path.startsWith("/app/jobs/") && state.job && ["queued", "running"].includes(state.job.status)) {
     try {
       const data = await api(`/api/jobs/${state.job.id}`);
       state.job = data.job;
+      render();
+    } catch (_) {}
+    return;
+  }
+  if (path === "/app" || path === "/app/library" || path === "/app/admin") {
+    try {
+      await refreshJobs();
+      if (path === "/app/admin" && state.user?.role === "admin") {
+        state.admin = await api("/api/admin/overview");
+      }
       render();
     } catch (_) {}
   }

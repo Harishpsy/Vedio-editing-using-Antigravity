@@ -1,0 +1,14 @@
+{
+  "name": "Cloned sample",
+  "language": "en-IN",
+  "engine": "f5",
+  "model": "F5TTS_v1_Base",
+  "ref_file": "ref.wav",
+  "raw_file": "ref.wav",
+  "ref_text": "How to prepare a weekly study plan",
+  "recommended_params": {
+    "nfe_step": 24,
+    "speed": 0.96,
+    "seed": 42
+  }
+}

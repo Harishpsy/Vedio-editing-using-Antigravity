@@ -1,0 +1,736 @@
+{
+  "fps": 30,
+  "totalSeconds": 36.633,
+  "totalFrames": 1099,
+  "scenes": {
+    "scene1": {
+      "startSec": 0.0,
+      "endSec": 3.8,
+      "durationSec": 3.8,
+      "startFrame": 0,
+      "endFrame": 114,
+      "durationFrames": 114
+    },
+    "scene2": {
+      "startSec": 3.8,
+      "endSec": 15.067,
+      "durationSec": 11.267,
+      "voStartSec": 4.1,
+      "voDurationSec": 10.417,
+      "startFrame": 114,
+      "endFrame": 452,
+      "durationFrames": 338
+    },
+    "scene3": {
+      "startSec": 15.067,
+      "endSec": 20.083,
+      "durationSec": 5.017,
+      "voStartSec": 15.367,
+      "voDurationSec": 4.167,
+      "startFrame": 452,
+      "endFrame": 602,
+      "durationFrames": 150
+    },
+    "scene4": {
+      "startSec": 20.083,
+      "endSec": 31.767,
+      "durationSec": 11.683,
+      "voStartSec": 20.383,
+      "voDurationSec": 10.833,
+      "startFrame": 602,
+      "endFrame": 953,
+      "durationFrames": 351
+    },
+    "scene5": {
+      "startSec": 31.767,
+      "endSec": 36.633,
+      "durationSec": 4.867,
+      "voStartSec": 32.067,
+      "voDurationSec": 2.917,
+      "startFrame": 953,
+      "endFrame": 1099,
+      "durationFrames": 146
+    }
+  },
+  "subtitleChunks": [
+    {
+      "startFrame": 123,
+      "endFrame": 181,
+      "startSec": 4.1,
+      "endSec": 6.049,
+      "words": [
+        {
+          "word": "Here",
+          "tag": "normal",
+          "startSec": 4.1,
+          "endSec": 4.399,
+          "startFrame": 123,
+          "endFrame": 132
+        },
+        {
+          "word": "is",
+          "tag": "normal",
+          "startSec": 4.399,
+          "endSec": 4.596,
+          "startFrame": 132,
+          "endFrame": 138
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 4.596,
+          "endSec": 4.742,
+          "startFrame": 138,
+          "endFrame": 142
+        },
+        {
+          "word": "current",
+          "tag": "normal",
+          "startSec": 4.742,
+          "endSec": 5.195,
+          "startFrame": 142,
+          "endFrame": 156
+        },
+        {
+          "word": "affairs",
+          "tag": "normal",
+          "startSec": 5.195,
+          "endSec": 5.648,
+          "startFrame": 156,
+          "endFrame": 169
+        },
+        {
+          "word": "update",
+          "tag": "normal",
+          "startSec": 5.648,
+          "endSec": 6.049,
+          "startFrame": 169,
+          "endFrame": 181
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 181,
+      "endFrame": 236,
+      "startSec": 6.049,
+      "endSec": 7.861,
+      "words": [
+        {
+          "word": "on",
+          "tag": "normal",
+          "startSec": 6.049,
+          "endSec": 6.246,
+          "startFrame": 181,
+          "endFrame": 187
+        },
+        {
+          "word": "Create",
+          "tag": "gold",
+          "startSec": 6.246,
+          "endSec": 6.648,
+          "startFrame": 187,
+          "endFrame": 199
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 6.648,
+          "endSec": 6.794,
+          "startFrame": 199,
+          "endFrame": 204
+        },
+        {
+          "word": "highly",
+          "tag": "normal",
+          "startSec": 6.794,
+          "endSec": 7.195,
+          "startFrame": 204,
+          "endFrame": 216
+        },
+        {
+          "word": "realistic,",
+          "tag": "normal",
+          "startSec": 7.195,
+          "endSec": 7.861,
+          "startFrame": 216,
+          "endFrame": 236
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 236,
+      "endFrame": 317,
+      "startSec": 7.861,
+      "endSec": 10.578,
+      "words": [
+        {
+          "word": "cinematic",
+          "tag": "normal",
+          "startSec": 7.861,
+          "endSec": 8.416,
+          "startFrame": 236,
+          "endFrame": 252
+        },
+        {
+          "word": "defence-news",
+          "tag": "normal",
+          "startSec": 8.416,
+          "endSec": 9.074,
+          "startFrame": 252,
+          "endFrame": 272
+        },
+        {
+          "word": "explainer",
+          "tag": "normal",
+          "startSec": 9.074,
+          "endSec": 9.629,
+          "startFrame": 272,
+          "endFrame": 289
+        },
+        {
+          "word": "video",
+          "tag": "normal",
+          "startSec": 9.629,
+          "endSec": 9.98,
+          "startFrame": 289,
+          "endFrame": 299
+        },
+        {
+          "word": "using",
+          "tag": "normal",
+          "startSec": 9.98,
+          "endSec": 10.33,
+          "startFrame": 299,
+          "endFrame": 310
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 10.33,
+          "endSec": 10.578,
+          "startFrame": 310,
+          "endFrame": 317
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 317,
+      "endFrame": 404,
+      "startSec": 10.578,
+      "endSec": 13.457,
+      "words": [
+        {
+          "word": "uploaded",
+          "tag": "normal",
+          "startSec": 10.578,
+          "endSec": 11.083,
+          "startFrame": 317,
+          "endFrame": 332
+        },
+        {
+          "word": "infog,",
+          "tag": "normal",
+          "startSec": 11.083,
+          "endSec": 11.543,
+          "startFrame": 332,
+          "endFrame": 346
+        },
+        {
+          "word": "explained",
+          "tag": "normal",
+          "startSec": 11.543,
+          "endSec": 12.099,
+          "startFrame": 346,
+          "endFrame": 363
+        },
+        {
+          "word": "clearly",
+          "tag": "normal",
+          "startSec": 12.099,
+          "endSec": 12.551,
+          "startFrame": 363,
+          "endFrame": 377
+        },
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 12.551,
+          "endSec": 12.8,
+          "startFrame": 377,
+          "endFrame": 384
+        },
+        {
+          "word": "competitive",
+          "tag": "normal",
+          "startSec": 12.8,
+          "endSec": 13.457,
+          "startFrame": 384,
+          "endFrame": 404
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 404,
+      "endFrame": 435,
+      "startSec": 13.457,
+      "endSec": 14.517,
+      "words": [
+        {
+          "word": "exam",
+          "tag": "normal",
+          "startSec": 13.457,
+          "endSec": 13.757,
+          "startFrame": 404,
+          "endFrame": 413
+        },
+        {
+          "word": "aspirants.",
+          "tag": "normal",
+          "startSec": 13.757,
+          "endSec": 14.517,
+          "startFrame": 413,
+          "endFrame": 435
+        }
+      ],
+      "sceneId": "scene2"
+    },
+    {
+      "startFrame": 461,
+      "endFrame": 514,
+      "startSec": 15.367,
+      "endSec": 17.148,
+      "words": [
+        {
+          "word": "Video",
+          "tag": "normal",
+          "startSec": 15.367,
+          "endSec": 15.753,
+          "startFrame": 461,
+          "endFrame": 473
+        },
+        {
+          "word": "Format:**",
+          "tag": "normal",
+          "startSec": 15.753,
+          "endSec": 16.197,
+          "startFrame": 473,
+          "endFrame": 486
+        },
+        {
+          "word": "Aspect",
+          "tag": "normal",
+          "startSec": 16.197,
+          "endSec": 16.64,
+          "startFrame": 486,
+          "endFrame": 499
+        },
+        {
+          "word": "Ratio:",
+          "tag": "normal",
+          "startSec": 16.64,
+          "endSec": 17.148,
+          "startFrame": 499,
+          "endFrame": 514
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 514,
+      "endFrame": 563,
+      "startSec": 17.148,
+      "endSec": 18.769,
+      "words": [
+        {
+          "word": "9:16",
+          "tag": "normal",
+          "startSec": 17.148,
+          "endSec": 17.422,
+          "startFrame": 514,
+          "endFrame": 523
+        },
+        {
+          "word": "(Vertical)",
+          "tag": "normal",
+          "startSec": 17.422,
+          "endSec": 17.978,
+          "startFrame": 523,
+          "endFrame": 539
+        },
+        {
+          "word": "Resolution:",
+          "tag": "normal",
+          "startSec": 17.978,
+          "endSec": 18.769,
+          "startFrame": 539,
+          "endFrame": 563
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 563,
+      "endFrame": 586,
+      "startSec": 18.769,
+      "endSec": 19.533,
+      "words": [
+        {
+          "word": "1080",
+          "tag": "normal",
+          "startSec": 18.769,
+          "endSec": 19.099,
+          "startFrame": 563,
+          "endFrame": 573
+        },
+        {
+          "word": "\u00d7",
+          "tag": "normal",
+          "startSec": 19.099,
+          "endSec": 19.203,
+          "startFrame": 573,
+          "endFrame": 576
+        },
+        {
+          "word": "1920",
+          "tag": "normal",
+          "startSec": 19.203,
+          "endSec": 19.533,
+          "startFrame": 576,
+          "endFrame": 586
+        }
+      ],
+      "sceneId": "scene3"
+    },
+    {
+      "startFrame": 612,
+      "endFrame": 673,
+      "startSec": 20.383,
+      "endSec": 22.432,
+      "words": [
+        {
+          "word": "Revise",
+          "tag": "normal",
+          "startSec": 20.383,
+          "endSec": 20.791,
+          "startFrame": 612,
+          "endFrame": 624
+        },
+        {
+          "word": "Create",
+          "tag": "gold",
+          "startSec": 20.791,
+          "endSec": 21.199,
+          "startFrame": 624,
+          "endFrame": 636
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 21.199,
+          "endSec": 21.347,
+          "startFrame": 636,
+          "endFrame": 640
+        },
+        {
+          "word": "highly",
+          "tag": "normal",
+          "startSec": 21.347,
+          "endSec": 21.756,
+          "startFrame": 640,
+          "endFrame": 653
+        },
+        {
+          "word": "realistic,",
+          "tag": "normal",
+          "startSec": 21.756,
+          "endSec": 22.432,
+          "startFrame": 653,
+          "endFrame": 673
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 673,
+      "endFrame": 756,
+      "startSec": 22.432,
+      "endSec": 25.192,
+      "words": [
+        {
+          "word": "cinematic",
+          "tag": "normal",
+          "startSec": 22.432,
+          "endSec": 22.996,
+          "startFrame": 673,
+          "endFrame": 690
+        },
+        {
+          "word": "defence-news",
+          "tag": "normal",
+          "startSec": 22.996,
+          "endSec": 23.664,
+          "startFrame": 690,
+          "endFrame": 710
+        },
+        {
+          "word": "explainer",
+          "tag": "normal",
+          "startSec": 23.664,
+          "endSec": 24.228,
+          "startFrame": 710,
+          "endFrame": 727
+        },
+        {
+          "word": "video",
+          "tag": "normal",
+          "startSec": 24.228,
+          "endSec": 24.584,
+          "startFrame": 727,
+          "endFrame": 738
+        },
+        {
+          "word": "using",
+          "tag": "normal",
+          "startSec": 24.584,
+          "endSec": 24.94,
+          "startFrame": 738,
+          "endFrame": 748
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 24.94,
+          "endSec": 25.192,
+          "startFrame": 748,
+          "endFrame": 756
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 756,
+      "endFrame": 831,
+      "startSec": 25.192,
+      "endSec": 27.708,
+      "words": [
+        {
+          "word": "uploaded",
+          "tag": "normal",
+          "startSec": 25.192,
+          "endSec": 25.704,
+          "startFrame": 756,
+          "endFrame": 771
+        },
+        {
+          "word": "infog,",
+          "tag": "normal",
+          "startSec": 25.704,
+          "endSec": 26.172,
+          "startFrame": 771,
+          "endFrame": 785
+        },
+        {
+          "word": "including",
+          "tag": "normal",
+          "startSec": 26.172,
+          "endSec": 26.736,
+          "startFrame": 785,
+          "endFrame": 802
+        },
+        {
+          "word": "Video",
+          "tag": "normal",
+          "startSec": 26.736,
+          "endSec": 27.092,
+          "startFrame": 802,
+          "endFrame": 813
+        },
+        {
+          "word": "Format:**.",
+          "tag": "normal",
+          "startSec": 27.092,
+          "endSec": 27.708,
+          "startFrame": 813,
+          "endFrame": 831
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 831,
+      "endFrame": 891,
+      "startSec": 27.708,
+      "endSec": 29.688,
+      "words": [
+        {
+          "word": "Keep",
+          "tag": "normal",
+          "startSec": 27.708,
+          "endSec": 28.012,
+          "startFrame": 831,
+          "endFrame": 840
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 28.012,
+          "endSec": 28.264,
+          "startFrame": 840,
+          "endFrame": 848
+        },
+        {
+          "word": "related",
+          "tag": "normal",
+          "startSec": 28.264,
+          "endSec": 28.724,
+          "startFrame": 848,
+          "endFrame": 862
+        },
+        {
+          "word": "Static",
+          "tag": "normal",
+          "startSec": 28.724,
+          "endSec": 29.132,
+          "startFrame": 862,
+          "endFrame": 874
+        },
+        {
+          "word": "GK",
+          "tag": "normal",
+          "startSec": 29.132,
+          "endSec": 29.332,
+          "startFrame": 874,
+          "endFrame": 880
+        },
+        {
+          "word": "ready",
+          "tag": "normal",
+          "startSec": 29.332,
+          "endSec": 29.688,
+          "startFrame": 880,
+          "endFrame": 891
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 891,
+      "endFrame": 936,
+      "startSec": 29.688,
+      "endSec": 31.217,
+      "words": [
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 29.688,
+          "endSec": 29.941,
+          "startFrame": 891,
+          "endFrame": 898
+        },
+        {
+          "word": "prelims",
+          "tag": "normal",
+          "startSec": 29.941,
+          "endSec": 30.401,
+          "startFrame": 898,
+          "endFrame": 912
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 30.401,
+          "endSec": 30.653,
+          "startFrame": 912,
+          "endFrame": 920
+        },
+        {
+          "word": "mains.",
+          "tag": "normal",
+          "startSec": 30.653,
+          "endSec": 31.217,
+          "startFrame": 920,
+          "endFrame": 936
+        }
+      ],
+      "sceneId": "scene4"
+    },
+    {
+      "startFrame": 962,
+      "endFrame": 1030,
+      "startSec": 32.067,
+      "endSec": 34.325,
+      "words": [
+        {
+          "word": "Follow",
+          "tag": "normal",
+          "startSec": 32.067,
+          "endSec": 32.469,
+          "startFrame": 962,
+          "endFrame": 974
+        },
+        {
+          "word": "Demo",
+          "tag": "gold",
+          "startSec": 32.469,
+          "endSec": 32.768,
+          "startFrame": 974,
+          "endFrame": 983
+        },
+        {
+          "word": "Institute",
+          "tag": "gold",
+          "startSec": 32.768,
+          "endSec": 33.324,
+          "startFrame": 983,
+          "endFrame": 1000
+        },
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 33.324,
+          "endSec": 33.572,
+          "startFrame": 1000,
+          "endFrame": 1007
+        },
+        {
+          "word": "more",
+          "tag": "normal",
+          "startSec": 33.572,
+          "endSec": 33.872,
+          "startFrame": 1007,
+          "endFrame": 1016
+        },
+        {
+          "word": "current",
+          "tag": "normal",
+          "startSec": 33.872,
+          "endSec": 34.325,
+          "startFrame": 1016,
+          "endFrame": 1030
+        }
+      ],
+      "sceneId": "scene5"
+    },
+    {
+      "startFrame": 1030,
+      "endFrame": 1049,
+      "startSec": 34.325,
+      "endSec": 34.983,
+      "words": [
+        {
+          "word": "affairs.",
+          "tag": "normal",
+          "startSec": 34.325,
+          "endSec": 34.983,
+          "startFrame": 1030,
+          "endFrame": 1049
+        }
+      ],
+      "sceneId": "scene5"
+    }
+  ]
+}

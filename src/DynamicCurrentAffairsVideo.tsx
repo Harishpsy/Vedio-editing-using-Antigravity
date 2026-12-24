@@ -11,6 +11,8 @@ export interface DynamicVideoProps extends Record<string, unknown> {
     slug: string;
     title: string;
     fps?: number;
+    width?: number;
+    height?: number;
     scenes: SceneData[];
     brand?: BrandKit;
   };

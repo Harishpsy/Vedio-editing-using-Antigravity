@@ -171,8 +171,8 @@ export const RemotionRoot: React.FC = () => {
             return {
               durationInFrames: Math.max(1, p.audioManifest?.totalFrames ?? 240),
               fps: p.audioManifest?.fps ?? p.spec?.fps ?? 30,
-              width: 1080,
-              height: 1920,
+              width: p.spec?.width ?? 1080,
+              height: p.spec?.height ?? 1920,
             };
           }}
         />

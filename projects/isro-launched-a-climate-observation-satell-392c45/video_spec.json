@@ -1,0 +1,181 @@
+{
+  "slug": "isro-launched-a-climate-observation-satell-392c45",
+  "title": "ISRO launched a climate observation satellite on 22 December 2026.",
+  "fps": 30,
+  "voice_profile": "clone",
+  "language": "en",
+  "video_type": "current_affairs",
+  "keywords": {
+    "gold": [
+      "Demo Institute",
+      "ISRO",
+      "2026"
+    ],
+    "cyan": [
+      "2026"
+    ]
+  },
+  "assets": {
+    "hero_visual": {
+      "queries": [
+        "ISRO launched climate observation satellite December",
+        "ISRO launched climate observation satellite December photo",
+        "India Gate New Delhi"
+      ],
+      "skip": [
+        "logo",
+        "map",
+        "cartoon"
+      ]
+    },
+    "support_visual": {
+      "queries": [
+        "ISRO launched climate observation satellite December detail",
+        "New Delhi government building"
+      ],
+      "skip": [
+        "logo"
+      ]
+    },
+    "topic_visual": {
+      "queries": [
+        "ISRO launched climate observation satellite December",
+        "ISRO launched climate observation satellite December India",
+        "India Gate New Delhi"
+      ],
+      "skip": [
+        "logo",
+        "cartoon",
+        "watermark"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "template": "intro",
+      "theme": "breaking_news",
+      "durationSec": 3.8,
+      "bgAssets": [
+        "hero_visual",
+        "support_visual"
+      ],
+      "title": "CURRENT AFFAIRS",
+      "subtitle": "EXPLAINED",
+      "dateBadge": "DEMO INSTITUTE \u2022 2026"
+    },
+    {
+      "id": "scene2",
+      "template": "headline",
+      "theme": "breaking_news",
+      "tag": "BREAKING NEWS",
+      "bgAsset": "support_visual",
+      "heroAsset": "hero_visual",
+      "heroCaption": "ISRO launched a climate observation satellite on 22 December 2026.",
+      "heroSubcaption": "Exam Brief",
+      "title": "ISRO LAUNCHED A CLIMATE OBSERVATION SATELLITE ON",
+      "subtitle": "EXPLAINED FOR EXAMS",
+      "voiceover": "Here is a current affairs update on ISRO launched a climate observation satellite on 22 December 2026., explained clearly for competitive exam aspirants.",
+      "leadIn": 0.3,
+      "tailPad": 0.55
+    },
+    {
+      "id": "scene3",
+      "template": "overview",
+      "theme": "breaking_news",
+      "tag": "KEY FACTS",
+      "bgAsset": "topic_visual",
+      "title": "WHAT YOU MUST REMEMBER",
+      "subtitle": "FROM THIS BRIEF",
+      "rows": [
+        {
+          "label": "TOPIC",
+          "value": "ISRO launched a climate observation satell"
+        },
+        {
+          "label": "POINT 1",
+          "value": "Match the uploaded reference video as clos"
+        },
+        {
+          "label": "POINT 2",
+          "value": "ISRO launched a climate observation satell"
+        },
+        {
+          "label": "POINT 3",
+          "value": "Revise the headline, institutions, and exa"
+        }
+      ],
+      "voiceover": "Match the uploaded reference video as closely as possible: aspect 9:16 vertical, about 5 scenes, average shot length 6.33 seconds, dominant color #292A2B, theme breaking_news, accent #E8A317. ISRO launched a climate observation satellite on 22 December 2026. Revise the headline, institutions, and exam keywords from this brief.",
+      "leadIn": 0.3,
+      "tailPad": 0.55
+    },
+    {
+      "id": "scene4",
+      "template": "static_gk",
+      "theme": "breaking_news",
+      "tag": "STATIC GK",
+      "bgAsset": "hero_visual",
+      "title": "KEY FACTS",
+      "subtitle": "EXAM ESSENTIALS",
+      "facts": [
+        {
+          "label": "TOPIC",
+          "value": "ISRO launched a climate obse",
+          "sub": "Current affairs",
+          "asset": "topic_visual"
+        },
+        {
+          "label": "FOCUS",
+          "value": "Match the uploaded reference",
+          "sub": "Must Remember",
+          "asset": "support_visual"
+        },
+        {
+          "label": "NOTE",
+          "value": "ISRO launched a climate obse",
+          "sub": "Revise the headline, institu",
+          "asset": "hero_visual"
+        }
+      ],
+      "voiceover": "Revise ISRO launched a climate observation satellite on 22 December 2026., including Match the uploaded reference video as closely as possible: aspect 9:16 vertical, about 5 scenes, average shot length 6.33 seconds, dominant color #292A2B, theme breaking_news, accent #E8A317.. Keep the related Static GK ready for prelims and mains.",
+      "leadIn": 0.3,
+      "tailPad": 0.55
+    },
+    {
+      "id": "scene5",
+      "template": "closing",
+      "theme": "closing_finale",
+      "bgAsset": "hero_visual",
+      "title": "FOLLOW DEMO INSTITUTE",
+      "ctaText": "FOR DAILY EXAM UPDATES",
+      "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+      "tailPad": 1.65,
+      "voiceover": "Follow Demo Institute for more current affairs."
+    }
+  ],
+  "brand": {
+    "name": "Demo Institute",
+    "followTitle": "FOLLOW DEMO INSTITUTE",
+    "ctaText": "FOR DAILY EXAM UPDATES",
+    "ctaButton": "SUBSCRIBE \u2022 LIKE \u2022 SHARE",
+    "accent": "#E8A317"
+  },
+  "referenceStyle": {
+    "source": "225bf8e737286cdc.ref.mp4",
+    "width": 1080,
+    "height": 1920,
+    "sourceWidth": 1080,
+    "sourceHeight": 1920,
+    "durationSec": 31.63,
+    "fps": 30.0,
+    "sceneCount": 5,
+    "paceSec": 6.33,
+    "avgColor": "#292A2B",
+    "accent": "#E8A317",
+    "theme": "breaking_news",
+    "hasAudio": true,
+    "portrait": true
+  },
+  "width": 1080,
+  "height": 1920
+}
