@@ -41,10 +41,22 @@ import { AirIndiaSafVideo } from "./AirIndiaSafVideo";
 import safManifest from "./data/safAudioManifest.json";
 import { CoirVikasYojanaVideo } from "./CoirVikasYojanaVideo";
 import coirManifest from "./data/coirAudioManifest.json";
+import { NationalPESADayVideo } from "./NationalPESADayVideo";
+import pesaManifest from "./data/pesaAudioManifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="National-PESA-Day-2026">
+        <Composition
+          id="NationalPESADayReel"
+          component={NationalPESADayVideo}
+          durationInFrames={pesaManifest.totalFrames}
+          fps={pesaManifest.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
       <Folder name="Coir-Vikas-Yojana-2026">
         <Composition
           id="CoirVikasYojanaReel"
