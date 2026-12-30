@@ -155,7 +155,7 @@ Select a **distinct, content-matched color palette per scene** and use **lighter
 - [ ] Enlarged Topic Intro (exact video topic headline, not `"CURRENT AFFAIRS EXPLAINED"`) with centered `BrandLogo` (`~156px`)
 - [ ] Branded Outro with centered `BrandLogo` (`~172px`), `FOLLOW CAREERSCLOUD / FOR MORE CURRENT AFFAIRS`, and `SAVE FOR EXAM REVISION` bookmark cue
 - [ ] Dedicated `1080×1920` cover thumbnail (`thumbnail.png`) framed inside the center `1:1` / `4:5` Instagram grid safe zone
-- [ ] Smooth zero-drift scene transitions, micro-SFX markers, and active-speaker spotlighting in multi-item scenes
+- [ ] Smooth zero-drift scene transitions and Whisper-synced active-speaker spotlighting in multi-item scenes
 - [ ] Pure clean Shashmitha narration + subtle low-passed ambient pad (zero synthetic alarm chimes/pings, zero whoosh/woof sweeps)
 - [ ] Whisper-verified word-level subtitle sync (non-overlapping chunk handoff) + card clearance `>= 100px` above `1490px` subtitles
 - [ ] Subtle `FilmGrainOverlay` + lighter frosted-glass cards + `@remotion/noise` drift + 3D `perspective` tilt-in entrances
