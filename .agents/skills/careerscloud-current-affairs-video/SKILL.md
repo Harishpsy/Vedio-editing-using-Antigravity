@@ -64,7 +64,9 @@ A universal, topic-agnostic workflow for producing broadcast-quality 9:16 (`1080
   - Wrap scenes with **zero-drift smooth transitions** (10-frame fade-in/out + gentle micro-scale settle + subtle light-sweep glow at exact manifest boundaries) so cuts feel seamless without shifting audio sync.
   - Use **lighter translucent frosted-glass layering** (`opacity: 0.66–0.82`, `backdropFilter: "blur(6px)"`, thin `1.5px` accent borders) and a subtle **animated documentary `FilmGrainOverlay`** (`opacity ~0.04`, `mixBlendMode: "overlay"`, rendered beneath subtitles) so rich authentic photography stays vibrant rather than feeling like heavy boxed UI.
   - Use **`@remotion/noise` (`noise2D`)** for organic handheld camera micro-drift inside `KenBurnsPhoto`, and subtle **`perspective(1200px) rotateX(...)`** 3D tilt-in entrances on hero cards/maps.
-  - Inside multi-item scenes (e.g., 3-pillar bands, ranked leaderboards, multi-stat scorecards), **spotlight the exact item currently being spoken** (subtle scale/border glow while dimming inactive items gently) and keep all items lit clearly as the beat settles.
+  - Inside multi-item scenes (e.g., 3-pillar bands, ranked leaderboards, multi-stat scorecards), **spotlight the exact item currently being spoken using actual Whisper word timestamps** (never equal-split guesses!) and keep all items clearly lit once the narration finishes.
+  - Keep every card/leaderboard/band strictly ending at **`y <= 1390px`** (`>= 100px` vertical clearance above `1490px` subtitles) so no caption pill ever overlaps content even during `scale` spotlighting.
+  - Never allow subtitle chunks to linger past `nextChunk.startFrame - 1` so spoken captions swap frame-accurately with zero overlap.
   - Include a thin bottom timeline progress bar with subtle chapter ticks marking scene boundaries.
 - **Factual Integrity:**
   - Preserve every supplied fact, ranking, score, date, figure, and institution name verbatim. Never invent unstated details or guess unnamed items in aggregate claims (highlight explicitly named items distinctly and label aggregate totals honestly).
@@ -126,7 +128,7 @@ Select a **distinct, content-matched color palette per scene** and use **lighter
 1. Run `scripts/generate_<topic>_audio.py` using `voices/shashmitha/voice_config.json` (`shashmitha_ref_10s.wav` sliced from `shashmitha_raw.wav`).
 2. **Never rush narration to fit a fixed duration.** Use natural speed (`0.96–1.0×`) and compute every scene's `startSec`, `endSec`, `startFrame`, and `durationFrames` directly from the generated WAV duration plus natural breathing pads (`lead_in: 0.20–0.25s`, `tail_pad: 0.35–0.40s`, closing hold `~1.60s`).
 3. **Exact Word-Level Subtitle Alignment (`faster-whisper`):** Run local `faster-whisper` (`word_timestamps=True`, e.g., `base` int8 CPU model) on each generated narration WAV to snap every spoken subtitle word and 5-color highlight to the exact millisecond (falling back gracefully to weighted timing only if a token is missed), and print each Whisper transcript to verify pronunciation of names, numbers, and acronyms.
-4. Mix narration over a subtle, ducked, **topic-matched documentary instrumental bed** (use a user-supplied/licensed royalty-free stem when provided to protect against platform copyright claims, else synthesize a subtle ambient procedural bed) plus gentle per-beat micro-SFX (soft whoosh/chime on scene cuts, subtle tick pings on ranked/key stat reveals), master to **`-14 LUFS`** (`TP=-1.0`, Instagram Reels target) as `final_mix.wav`, and export `src/data/<topic>AudioManifest.json` + `output/<topic>/subtitles.srt`.
+4. Mix narration over a subtle, ducked, **topic-matched documentary instrumental bed** (use a user-supplied/licensed royalty-free stem when provided; otherwise use an ultra-gentle, warm, low-passed `< 260 Hz` ambient harmonic pad at `-28 to -32 dB` under speech). **NEVER** synthesize high-pitched pure-sine chimes/pings/ticks (`> 500 Hz`) that sound like digital alarms, and **NEVER** add filtered white-noise `"whoosh/woof"` sweeps on transitions. Master cleanly (`highpass=f=60,alimiter=limit=0.95`) so voiceover remains crisp and free of background artifacts, and export `src/data/<topic>AudioManifest.json` + `output/<topic>/subtitles.srt`.
 5. Note upfront if Hugging Face F5-TTS / Vocos weights need to download on first run.
 
 ### Step 6: Full Render, Cover Thumbnail, FFmpeg Mux & Post-Render QA
@@ -146,7 +148,8 @@ Select a **distinct, content-matched color palette per scene** and use **lighter
 - [ ] Branded Outro with centered `BrandLogo` (`~172px`), `FOLLOW CAREERSCLOUD / FOR MORE CURRENT AFFAIRS`, and `SAVE FOR EXAM REVISION` bookmark cue
 - [ ] Dedicated `1080×1920` cover thumbnail (`thumbnail.png`) framed inside the center `1:1` / `4:5` Instagram grid safe zone
 - [ ] Smooth zero-drift scene transitions, micro-SFX markers, and active-speaker spotlighting in multi-item scenes
-- [ ] Whisper-verified word-level subtitle sync + pronunciation check, mastered to **`-14 LUFS`**
+- [ ] Pure clean Shashmitha narration + subtle low-passed ambient pad (zero synthetic alarm chimes/pings, zero whoosh/woof sweeps)
+- [ ] Whisper-verified word-level subtitle sync (non-overlapping chunk handoff) + card clearance `>= 100px` above `1490px` subtitles
 - [ ] Subtle `FilmGrainOverlay` + lighter frosted-glass cards + `@remotion/noise` drift + 3D `perspective` tilt-in entrances
 - [ ] Fast scoped bundler (`make_scoped_public.py`) used & automated post-render QA (`watch_video.py`) verified on final MP4
 - [ ] All photos authentic, high-res, watermark-free, non-duplicated, and visually verified via `read_file`

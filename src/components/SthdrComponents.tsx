@@ -288,13 +288,28 @@ export const ProgressiveSubtitles: React.FC<{
   topPx?: number;
 }> = ({ chunks, topPx = STHDR_SAFE.subtitleTop }) => {
   const frame = useCurrentFrame();
-  const activeChunk = chunks.find((c) => frame >= c.startFrame - 2 && frame <= c.endFrame + 10);
-  if (!activeChunk) return null;
+  // Pick the latest active chunk strictly so previous phrases never linger/overlap the next spoken phrase
+  let activeIdx = -1;
+  for (let i = 0; i < chunks.length; i++) {
+    const c = chunks[i];
+    const nextStart = i + 1 < chunks.length ? chunks[i + 1].startFrame - 1 : c.endFrame + 12;
+    const endCap = Math.min(c.endFrame + 10, nextStart);
+    if (frame >= c.startFrame - 2 && frame <= endCap) {
+      activeIdx = i;
+    }
+  }
+  if (activeIdx === -1) return null;
+  const activeChunk = chunks[activeIdx];
+  const nextStartFrame = activeIdx + 1 < chunks.length ? chunks[activeIdx + 1].startFrame - 1 : activeChunk.endFrame + 12;
+  const fadeOutEnd = Math.min(activeChunk.endFrame + 10, nextStartFrame);
 
-  const fadeOut = interpolate(frame, [activeChunk.endFrame, activeChunk.endFrame + 10], [1, 0], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
+  const fadeOut =
+    fadeOutEnd > activeChunk.endFrame
+      ? interpolate(frame, [activeChunk.endFrame, fadeOutEnd], [1, 0], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        })
+      : 1;
 
   const colorForTag = (tag: SthdrSubtitleTag) => {
     switch (tag) {

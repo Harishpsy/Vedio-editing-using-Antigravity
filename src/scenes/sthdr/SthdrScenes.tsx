@@ -623,12 +623,12 @@ export const Scene4TopStates: React.FC<{ durationFrames: number }> = ({ duration
       />
 
       <div style={{ ...COL_STYLE, top: 108 }}>
-        <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", marginBottom: 18 }}>
+        <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", marginBottom: 14 }}>
           <h2
             style={{
               margin: 0,
               fontFamily: STHDR_FONTS.display,
-              fontSize: 60,
+              fontSize: 58,
               fontWeight: 900,
               color: STHDR_COLORS.white,
               textShadow: "0 6px 24px rgba(0,0,0,0.85)",
@@ -636,31 +636,31 @@ export const Scene4TopStates: React.FC<{ durationFrames: number }> = ({ duration
           >
             TOP 5 <span style={{ color: STHDR_COLORS.gold }}>STATES</span>
           </h2>
-          <span style={{ fontSize: 22, fontWeight: 800, color: STHDR_COLORS.cyan, letterSpacing: 1.4, marginBottom: 8 }}>
+          <span style={{ fontSize: 21, fontWeight: 800, color: STHDR_COLORS.cyan, letterSpacing: 1.4, marginBottom: 6 }}>
             ST-HDR SCORE
           </span>
         </div>
 
-        {/* Massive Crisp Animated India Map */}
+        {/* Crisp Animated India Map — Sized so Row #5 clears 1490px subtitles by >120px! */}
         <div
           style={{
             width: "100%",
-            height: 575,
-            borderRadius: 30,
-            background: "rgba(12, 13, 18, 0.66)",
+            height: 490,
+            borderRadius: 28,
+            background: "rgba(12, 13, 18, 0.68)",
             backdropFilter: "blur(6px)",
-            border: `1.5px solid rgba(252,211,77,0.38)`,
+            border: `1.5px solid rgba(252,211,77,0.40)`,
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
             boxShadow: "0 18px 46px rgba(0,0,0,0.58)",
-            marginBottom: 28,
+            marginBottom: 20,
             transform: `perspective(1200px) rotateX(${interpolate(spring({ frame, fps, config: { damping: 16, stiffness: 85 } }), [0, 1], [8, 0])}deg)`,
           }}
         >
           <SthdrIndiaMap
-            width={560}
-            height={545}
+            width={500}
+            height={468}
             mode="india"
             defaultFill="rgba(38, 36, 36, 0.88)"
             pulseState="Sikkim"
@@ -676,36 +676,41 @@ export const Scene4TopStates: React.FC<{ durationFrames: number }> = ({ duration
           />
         </div>
 
-        {/* Expanded 5-Row Leaderboard with Active-Speaker Spotlighting */}
-        <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
+        {/* Expanded 5-Row Leaderboard — Whisper-Synced Active-Speaker Spotlighting */}
+        <div style={{ display: "flex", flexDirection: "column", gap: 13 }}>
           {states.map((st, idx) => {
             const p = spring({
               frame: Math.max(0, frame - st.appear),
               fps,
               config: { damping: 15, stiffness: 115 },
             });
-            // Active-speaker spotlight rotates through each state as named, then lights all at end
-            const beatLen = Math.max(20, (durationFrames * 0.80) / 5);
-            const activeBeat = Math.floor(frame / beatLen);
-            const isSpeakingThis = activeBeat === idx && activeBeat < 5;
-            const settleAll = activeBeat >= 5;
+            // Exact Whisper spoken windows relative to Scene 04 start (28.30s)
+            const localSec = frame / fps;
+            const activeBeat =
+              localSec < 3.65 ? 0 :
+              localSec < 5.75 ? 1 :
+              localSec < 8.25 ? 2 :
+              localSec < 12.05 ? 3 :
+              localSec < 14.95 ? 4 : -1;
+            const isSpeakingThis = activeBeat === idx;
+            const settleAll = activeBeat === -1;
             const barPct = ((st.score - 0.70) / 0.22) * 100 * p;
             const isFirst = st.rank === 1;
-            const spotScale = isSpeakingThis ? 1.022 : 1.0;
+            const spotScale = isSpeakingThis ? 1.018 : 1.0;
             const rowOpacity = settleAll
               ? interpolate(p, [0, 1], [0.25, 1])
               : isSpeakingThis
                 ? 1
-                : interpolate(p, [0, 1], [0.25, 0.76]);
+                : interpolate(p, [0, 1], [0.25, 0.72]);
             return (
               <div
                 key={st.name}
                 style={{
                   display: "flex",
                   alignItems: "center",
-                  gap: 20,
-                  padding: isFirst ? "25px 26px" : "20px 26px",
-                  borderRadius: 22,
+                  gap: 18,
+                  padding: isFirst ? "19px 22px" : "15px 22px",
+                  borderRadius: 20,
                   background: isFirst
                     ? "linear-gradient(90deg, rgba(252,211,77,0.34), rgba(24,18,12,0.92))"
                     : isSpeakingThis
@@ -723,16 +728,16 @@ export const Scene4TopStates: React.FC<{ durationFrames: number }> = ({ duration
               >
                 <div
                   style={{
-                    width: 60,
-                    height: 60,
-                    borderRadius: 16,
+                    width: 54,
+                    height: 54,
+                    borderRadius: 15,
                     backgroundColor: isFirst ? STHDR_COLORS.gold : `${st.color}25`,
                     border: `2.5px solid ${st.color}`,
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
                     fontFamily: STHDR_FONTS.display,
-                    fontSize: 34,
+                    fontSize: 31,
                     fontWeight: 900,
                     color: isFirst ? "#14100B" : st.color,
                     flexShrink: 0,
@@ -741,11 +746,11 @@ export const Scene4TopStates: React.FC<{ durationFrames: number }> = ({ duration
                   {st.rank}
                 </div>
                 <div style={{ flex: 1 }}>
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 10 }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 8 }}>
                     <span
                       style={{
                         fontFamily: STHDR_FONTS.display,
-                        fontSize: isFirst ? 37 : 33,
+                        fontSize: isFirst ? 34 : 30,
                         fontWeight: 900,
                         color: isFirst ? STHDR_COLORS.gold : STHDR_COLORS.white,
                         letterSpacing: 0.4,
@@ -756,7 +761,7 @@ export const Scene4TopStates: React.FC<{ durationFrames: number }> = ({ duration
                     <span
                       style={{
                         fontFamily: STHDR_FONTS.display,
-                        fontSize: isFirst ? 44 : 38,
+                        fontSize: isFirst ? 40 : 35,
                         fontWeight: 900,
                         color: st.color,
                       }}
@@ -764,7 +769,7 @@ export const Scene4TopStates: React.FC<{ durationFrames: number }> = ({ duration
                       {st.score.toFixed(2)}
                     </span>
                   </div>
-                  <div style={{ height: 17, borderRadius: 99, backgroundColor: "rgba(255,255,255,0.12)", overflow: "hidden" }}>
+                  <div style={{ height: 14, borderRadius: 99, backgroundColor: "rgba(255,255,255,0.12)", overflow: "hidden" }}>
                     <div
                       style={{
                         width: `${Math.min(100, Math.max(8, barPct))}%`,
@@ -858,10 +863,16 @@ export const Scene5Parameters: React.FC<{ durationFrames: number }> = ({ duratio
           const panX = interpolate(frame, [0, durationFrames], [-18 * b.panDir, 18 * b.panDir]);
           const zoom = interpolate(frame, [0, durationFrames], [1.03, 1.12]);
           const Icon = b.icon;
-          // Active-speaker spotlight across Health -> Education -> Livelihood, then all 3 bright
-          const progFrac = frame / Math.max(1, durationFrames);
+          // Exact Whisper-synced active-speaker spotlight across Health / Education / Livelihood (Scene 5 starts 44.16s)
+          const localSec = frame / fps;
           const activeBand =
-            progFrac < 0.22 ? -1 : progFrac < 0.44 ? 0 : progFrac < 0.66 ? 1 : progFrac < 0.86 ? 2 : -1;
+            localSec < 3.0 ? -1 :
+            localSec < 3.75 ? 0 :
+            localSec < 4.55 ? 1 :
+            localSec < 5.45 ? 2 :
+            localSec < 7.20 ? 0 :
+            localSec < 9.75 ? 1 :
+            localSec < 11.40 ? 2 : -1;
           const isSpot = activeBand === bIdx;
           const isDim = activeBand !== -1 && activeBand !== bIdx;
 
