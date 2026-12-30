@@ -43,10 +43,29 @@ import { CoirVikasYojanaVideo } from "./CoirVikasYojanaVideo";
 import coirManifest from "./data/coirAudioManifest.json";
 import { NationalPESADayVideo } from "./NationalPESADayVideo";
 import pesaManifest from "./data/pesaAudioManifest.json";
+import { Sthdr2025Video } from "./SthdrVideo";
+import { SthdrThumbnail } from "./SthdrThumbnail";
+import sthdrManifest from "./data/sthdrAudioManifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="ST-HDR-2025">
+        <Composition
+          id="STHDR2025Reel"
+          component={Sthdr2025Video}
+          durationInFrames={sthdrManifest.totalFrames}
+          fps={sthdrManifest.fps}
+          width={1080}
+          height={1920}
+        />
+        <Still
+          id="STHDR2025Thumbnail"
+          component={SthdrThumbnail}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
       <Folder name="National-PESA-Day-2026">
         <Composition
           id="NationalPESADayReel"

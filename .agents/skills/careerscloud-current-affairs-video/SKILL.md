@@ -1,130 +1,157 @@
 ---
 name: careerscloud-current-affairs-video
-description: Creates premium 9:16 (1080×1920, 30 FPS) cinematic current affairs documentary videos for CareersCloud using Remotion, Shashmitha F5-TTS voiceover, authentic Wikimedia Commons photography, content-driven per-scene color grading, official top-right BrandLogo, and Instagram Reels safe progressive word-by-word subtitles. Use whenever the user asks to turn a current affairs topic, news infographic, or static GK brief into a CareersCloud Reel, YouTube Short, or documentary video.
+description: Creates premium 9:16 (1080×1920, 30 FPS) cinematic current affairs documentary videos for CareersCloud using Remotion, Shashmitha F5-TTS voiceover, authentic Wikimedia Commons photography, content-driven per-scene color grading, clean headerless Insta-safe symmetric layouts, topic-first enlarged intro, crisp topographic maps, unclipped glowing SVG gauges, and lowered progressive word-by-word subtitles. Use whenever the user asks to turn any current affairs topic, news infographic, or static GK brief into a CareersCloud Reel, YouTube Short, or documentary video.
 ---
 
 # CareersCloud Cinematic Current Affairs Video
 
-A common, topic-agnostic workflow for producing broadcast-quality 9:16 (`1080×1920`, `30 FPS`) current affairs documentaries for CareersCloud across any domain (Politics, Appointments, Banking & Economy, Defence, Sports, Science & Tech, Environment, Awards, Summits, and Static GK).
+A universal, topic-agnostic workflow for producing broadcast-quality 9:16 (`1080×1920`, `30 FPS`) current affairs documentaries for CareersCloud across any domain (Politics, Appointments, Banking & Economy, Defence, Sports, Science & Tech, Environment, Awards, Summits, Indices & Reports, Culture, and Static GK).
 
 ---
 
-## 1. Non-Negotiable Branding & Platform Safety Standards
+## 1. Non-Negotiable Layout, Branding & Instagram Safe-Zone Standards
 
-- **Official Logo (`BrandLogo`)**:
-  - Always import `BrandLogo` (or `BrandWatermark`) from `src/components/BrandLogo.tsx`.
-  - Never hardcode logo image paths or substitute plain text for the logo.
-  - Keep `BrandLogo` continuously visible in the **top-right corner** (`top: 44, right: 44, zIndex: 100`, `width={205}`).
-  - Use `variant="dark"` (white SVG) on dark backgrounds and `variant="light"` (color SVG) on light backgrounds.
-- **Branded Intro & Closing**:
-  - **Intro (3.5–4.0s)**: Cinematic CareersCloud logo reveal + `CURRENT AFFAIRS EXPLAINED` transitioning into the topic's lead visuals.
-  - **Closing (4.0–5.0s)**: Cinematic topic backdrop + CareersCloud logo + `FOLLOW CAREERSCLOUD / FOR MORE CURRENT AFFAIRS` + subtle animated follow CTA.
-- **Instagram Reels / YouTube Shorts Safe Area**:
-  - **NEVER** place voiceover subtitles in the bottom 25% of the screen (`y >= 1440px`).
-  - Position subtitles in the **central safe zone** (`top: 1195–1220px`, `left: 60, right: 60`, `maxWidth: 820px`) using a neutral dark smoked-glass pill (`rgba(12, 13, 16, 0.88)`).
-  - Keep primary headlines, portraits, charts, and fact cards cleanly inside `y: 150–1150px` with generous margins on all sides.
-- **Progressive Word-by-Word Subtitles**:
-  - Never display the full narration sentence at once. Reveal words progressively strictly as spoken (`frame >= word.startFrame`).
-  - Keyword highlighting (highlight only exam-relevant facts, never every word):
+- **Instagram Edge-Crop Safe Symmetric Margins (Mandatory on Every Frame):**
+  - Use **strictly equal left and right margins: `left: 116px`, `right: 116px`** (centered **`848px` content column** inside `1080×1920`).
+  - Prevents content from expanding or getting cropped on tall smartphones (`19.5:9` / `20:9`) when posted to Instagram Reels.
+  - Background photographs, atmospheric vignettes, and full-bleed horizontal photo bands still extend **100% edge-to-edge** (`0 → 1080px`).
+- **Clean Headerless Content Frames (Scenes 02 to N−1):**
+  - **Do NOT** place a persistent top-right `BrandLogo` overlay across content frames.
+  - **Do NOT** place a top-left pill badge (`BroadcastTag`) on content frames.
+  - Always import `BrandLogo` from `src/components/BrandLogo.tsx` (never hardcode logo paths or substitute plain text) and display it **prominently centered** only on:
+    - **Intro (Scene 01):** `height={156}` (`variant="dark"` on dark backgrounds, `"light"` on light backgrounds).
+    - **Outro (Final Scene):** `height={172}` above the closing CTA card.
+- **Topic-First Enlarged Intro (Scene 01):**
+  - **Do NOT** use generic `"CURRENT AFFAIRS EXPLAINED"` text.
+  - Display the **exact video topic headline**:
+    - Concise Cyan eyebrow label (source, ministry, agency, organizer, or date; `~32px`, `900`, tracked).
+    - Bold 2-line topic title (White `~66px` + Golden Yellow `~44px`, sized to fit cleanly inside `848px` with zero orphan wrap).
+  - Follow with an enlarged hero visual card (primary metric/score/date/portrait + optional contextual map) and a tall dual authentic subject photo strip (`~350px` tall).
+- **Full-Canvas Vertical Expansion (`top: 108–130px` → `~1420px`):**
+  - Reclaim the freed top header area and space above the lowered subtitles to **scale up cards, maps, circular gauges (`~294px`), leaderboard/comparison rows, full-width photo bands (`~395px` each), photo strips (`350–365px`), and mobile-first bold typography (`30–68px`)**.
+  - Maintain balanced vertical rhythm with zero cramped containers, zero overlapping elements, and comfortable breathing room above subtitles.
+- **Branded Outro (Final Scene):**
+  - Cinematic topic backdrop + centered `BrandLogo` (`height={172}`) + concise topic summary pill + bold CTA card:
+    - `FOLLOW CAREERSCLOUD` (`54px` Gold)
+    - `FOR MORE CURRENT AFFAIRS` (`40px` White)
+  - Include a subtle compact bookmark cue directly below the CTA card (`Bookmark` icon + `SAVE FOR EXAM REVISION`) to boost Instagram Saves & Shares.
+- **Dedicated Instagram Cover Thumbnail (`<Still>`):**
+  - Always register a companion `<Still>` composition (`1080×1920`) and export `output/<topic>/thumbnail.png`.
+  - Frame the primary headline, hero metric/visual, and official `BrandLogo` inside the **center `1080×1080` (`1:1`) and `1080×1350` (`4:5`) profile-grid safe zone** so the feed crop stays crisp and centered.
+- **Lowered Progressive Word-by-Word Subtitles (`top: 1490px`):**
+  - Position `ProgressiveSubtitles` at **`top: 1490px`** (`left: 116px`, `right: 116px`, `maxWidth: 848px`), centered horizontally in a dark smoked-glass pill (`rgba(10, 12, 16, 0.90)`, `borderRadius: 22`, `padding: 16px 24px`, `fontSize: 34px`, bold).
+  - Keeps subtitles cleanly below all expanded scene cards and leaves `~345px` clear at the bottom above Instagram's caption bar.
+  - Never display the full narration sentence at once; reveal words progressively strictly as spoken (`frame >= word.startFrame`), tuning chunk length/padding so short closing CTAs fit cleanly on **one centered line**.
+  - **5-Color Keyword Highlighting** (highlight exam-relevant terms only, never every word):
     - Normal spoken words: **White** (`#FFFFFF`)
-    - Primary exam-relevant terms (names, dates, titles, institutions, capitals, currencies, awards): **Golden Yellow** (`#FCD34D`)
-    - Secondary figures (votes, amounts, percentages, counts, rankings, years): **Bright Cyan** (`#38BDF8`)
+    - Important keywords / institutions / concepts / names: **Golden Yellow** (`#FCD34D`)
+    - Numerical statistics / scores / years / amounts / percentages: **Bright Cyan** (`#38BDF8`)
+    - States / countries / cities / locations: **Warm Gold** (`#F5B041`)
+    - Rankings / positions / titles: **Bright Yellow** (`#FDE047`)
 
 ---
 
-## 2. Content-Driven Visual Direction (No Single Repetitive Background)
+## 2. Maps & Data Visualization Quality Standards
 
-Do **not** default to the same flat dark-blue background with heavy 85–95% opaque washes across every scene or every video. Select a **distinct, content-matched color palette per scene** and use **lighter translucent vignettes** (`0.35–0.75` mid opacity) so authentic background photographs remain clearly visible.
+- **Crisp Geographic Maps (`d3-geo` + vector GeoJSON):**
+  - Use a full national/world map for broad overviews, sequential rankings, and HQ/venue pins.
+  - Use a zoomed regional map for multi-state or regional clusters, offsetting label badges cleanly so no borders collide.
+  - **Never** spotlight a small state/territory solely as a tiny speck inside a large national map, **nor** as a flat solid glowing yellow polygon. Render single-region spotlights as a **zoomed-in dark-teal topographic contour map** (`#1B5E6B → #0A2832` fill, thin cyan border `#38BDF8`, clipped subtle elevation contour rings, muted neighboring border context labels, and a pulsing golden capital/city pin with a compact pill label).
+- **Unclipped Glowing SVG Gauges (`RadialGauge` / Progress Rings):**
+  - Always give circular gauge SVGs a **padded `viewBox={`-16 -16 ${size + 32} ${size + 32}`}`**, `overflow: "visible"`, `display: "block"`, and an inset radius `r = (size - stroke - 8) / 2`.
+  - Never allow SVG drop-shadow glows or arc edges to clip flat against a square SVG bounding box.
+- **Motion, Smooth Transitions, Cinema Texture & Active-Speaker Spotlighting:**
+  - Wrap scenes with **zero-drift smooth transitions** (10-frame fade-in/out + gentle micro-scale settle + subtle light-sweep glow at exact manifest boundaries) so cuts feel seamless without shifting audio sync.
+  - Use **lighter translucent frosted-glass layering** (`opacity: 0.66–0.82`, `backdropFilter: "blur(6px)"`, thin `1.5px` accent borders) and a subtle **animated documentary `FilmGrainOverlay`** (`opacity ~0.04`, `mixBlendMode: "overlay"`, rendered beneath subtitles) so rich authentic photography stays vibrant rather than feeling like heavy boxed UI.
+  - Use **`@remotion/noise` (`noise2D`)** for organic handheld camera micro-drift inside `KenBurnsPhoto`, and subtle **`perspective(1200px) rotateX(...)`** 3D tilt-in entrances on hero cards/maps.
+  - Inside multi-item scenes (e.g., 3-pillar bands, ranked leaderboards, multi-stat scorecards), **spotlight the exact item currently being spoken** (subtle scale/border glow while dimming inactive items gently) and keep all items lit clearly as the beat settles.
+  - Include a thin bottom timeline progress bar with subtle chapter ticks marking scene boundaries.
+- **Factual Integrity:**
+  - Preserve every supplied fact, ranking, score, date, figure, and institution name verbatim. Never invent unstated details or guess unnamed items in aggregate claims (highlight explicitly named items distinctly and label aggregate totals honestly).
+
+---
+
+## 3. Content-Driven Visual Direction (No Single Repetitive Background)
+
+Select a **distinct, content-matched color palette per scene** and use **lighter translucent vignettes** (`0.30–0.70` mid opacity) so authentic background photographs remain clearly visible:
 
 | Domain / Scene Mood | Base Background | Accent Colors | Photo Grading |
 |---|---|---|---|
 | Brand Intro / Sunrise / Heritage | Warm espresso `#14100B` | Gold `#FCD34D` | Warm golden vignette |
-| Breaking News / Headlines | Neutral charcoal `#111318` | Red `#EF4444` + Gold | Balanced neutral contrast |
-| Govt / Law / Architecture / Courts | Warm sandstone `#1A1612` | Amber `#D99A1B` + Ivory | Subtle warm stone tone |
-| Parliament / Votes / Comparisons | Obsidian `#0E1010` | Split Emerald `#10B981` / Crimson `#EF4444` | Vivid chamber/venue kept visible |
-| Elections / Civic / Policy Process | Civic teal-charcoal `#0C1A1C` | Teal `#2DD4BF` + Gold | Clean translucent slate-teal |
-| Military / Defence / History / Bio | Olive-bronze `#141711` | Khaki gold `#D4B46A` | Subtle `sepia(0.18)` documentary look |
-| Economy / Banking / Markets | Deep graphite `#101614` | Mint `#34D399` + Gold | Clean crisp contrast |
-| Environment / Climate / Wildlife | Deep forest `#0B1A14` | Leaf green `#22C55E` + Amber | Natural vibrant greens |
-| Sports / Awards / Achievements | Midnight plum-charcoal `#16101B` | Gold `#FCD34D` + Cyan `#38BDF8` | High-energy dramatic spotlight |
-| Science / Space / Technology | Deep obsidian-indigo `#0D1021` | Cyan `#38BDF8` + Violet `#A78BFA` | Crisp futuristic sheen |
-| Static GK / Geography / Facts | Warm amber-slate `#1A1510` | Gold + Cyan | Keep daylight scenes radiant |
-| Closing / CTA Finale | Twilight charcoal `#150F12` | Sunset gold `#FCD34D` | Natural warm glow (avoid forced `hue-rotate` blue) |
+| Breaking News / Headlines / Releases | Warm sandstone-charcoal `#17130F` | Gold + Cyan `#38BDF8` | Balanced neutral contrast |
+| Govt / Law / Architecture / Institutions | Royal sandstone-umber `#18130E` | Warm Gold `#F5B041` + Cyan | Subtle warm stone tone |
+| Overview / Civic / Policy Process | Civic slate-teal `#0B181A` | Teal `#2DD4BF` + Gold | Clean translucent slate-teal |
+| Rankings / Votes / Leaderboards | Midnight bronze-slate `#12100E` | Gold / Cyan / Emerald | High-contrast clean backdrop |
+| Defence / History / Biography | Olive-bronze `#141711` | Khaki gold `#D4B46A` | Subtle documentary warmth |
+| Environment / Health / Core Pillars | Deep forest-emerald `#0B1A14` | Emerald `#22C55E` + Gold | Natural vibrant greens |
+| Profiles / Science / Tech / Space | Alpine glacier-slate `#0C161D` | Cyan `#38BDF8` + Gold | Crisp radiant contrast |
+| Regional / Economy / Trends | Pine-charcoal `#111612` | Emerald + Coral `#F87171` | Clean readable backdrop |
+| Sports / Awards / Achievements | Midnight plum-charcoal `#16101B` | Gold `#FCD34D` + Cyan | Dramatic spotlight |
+| Closing / CTA Finale | Twilight charcoal `#150F12` | Sunset gold `#FCD34D` | Natural warm glow |
 
 ---
 
-## 3. Universal End-to-End Production Workflow
+## 4. Universal End-to-End Production Workflow
 
 ### Step 1: Analyze Brief & Plan Scenes
-- Extract **every single fact, date, name, figure, and Static GK point** from the user's prompt or infographic. Do not omit, alter, or invent facts.
-- Flag any unverified sensitive claim before presenting it as confirmed.
-- Structure into modular scenes:
-  1. Branded Intro (`3.5–4.0s`)
-  2. Main News Headline & Lead Visual
-  3. Overview / Key Facts (`WHAT / WHO / WHEN / WHERE`)
-  4. Core Data / Process / Comparison (animated counters, charts, seat maps, timelines, or geographical maps)
-  5. Background / Profile / Context
-  6. Static GK Essentials (all requested points readable at once)
-  7. Branded Closing CTA
+- Extract **every single fact, date, name, figure, ranking, and Static GK point** from the user's prompt or infographic. Do not omit, alter, or invent facts.
+- Structure into modular scenes (Intro → Lead Announcement → Overview/Facts → Core Data/Comparisons/Maps → Context/Breakdown/Profile → Institution/Background/Static GK → Outro CTA).
+- Produce a concise Shot Sheet (using `shot-director`) covering camera moves, color mood per scene, and transitions.
 
 ### Step 2: Fetch & Visually Verify Authentic Photos
-1. Create `scripts/fetch_<topic>_assets.py` to download high-resolution authentic photographs from Wikimedia Commons into `public/assets/images/<topic>/`.
-   - Reject logos, icons, SVG diagrams, low-resolution thumbnails, and watermarked sources.
-2. **Mandatory Visual QA**: Open and inspect downloaded images with `read_file` before writing scene code.
-   - Replace any image with watermarks/signatures, wrong individuals, cluttered foregrounds, or mismatched style (e.g., B&W archival when modern color is expected).
+1. Fetch high-resolution authentic photographs from Wikimedia Commons (fall back to `Category:` listings when search returns sparse results) into `public/assets/images/<topic>/`.
+   - Reject logos, icons, SVG diagrams, low-resolution thumbnails, unrelated portraits/events, and watermarked sources.
+2. **Mandatory Visual QA**: Open and inspect **every** downloaded image with `read_file` before writing scene code. Replace any photo with watermarks/signatures, cluttered foregrounds, wrong subjects, or duplicated scenes. Never fabricate official logos, seals, or report covers.
 
-### Step 3: Generate Natural-Speed Voiceover & Dynamic Timeline
-1. Create `scripts/generate_<topic>_audio.py` using `voices/shashmitha/voice_config.json` (`shashmitha_ref_10s.wav` / `shashmitha_raw.wav`).
-2. **Never rush narration to fit a fixed duration.** Dynamically calculate every scene's `startSec`, `endSec`, `startFrame`, and `durationFrames` directly from the generated WAV duration plus natural breathing pads (`lead_in: 0.30–0.35s`, `tail_pad: 0.55s`, closing hold `~1.65s`).
-3. Recommended F5-TTS settings:
-   - Auto-select `cuda` if available, else `cpu` (`nfe_step=12` on CPU for balanced speed & natural quality; `24` on GPU).
-   - `speed=0.96`, `seed=42`, and `flush=True` progress logging.
-4. Mix narration over a subtle, ducked cinematic news bed (`final_mix.wav`) and export:
-   - `src/data/<topic>AudioManifest.json` (dynamic scene windows + progressive word-level subtitle chunks with `normal` / `gold` / `cyan` tags)
-   - `output/<topic>/subtitles.srt`
-
-### Step 4: Build Modular Remotion Components & Composition
-- Create reusable topic-neutral primitives:
-  - `KenBurnsPhoto` (smooth zoom/pan, configurable grading filter & lighter vignette)
-  - `NewsGridBackdrop` (content-driven ambient radial glow + subtle grid)
-  - `BroadcastTag` (top-left pill badge — never overlaps the top-right logo)
-  - `GoldDivider` (animated accent rule)
-  - `ProgressiveSubtitles` (central Instagram-safe word-by-word reveal pill)
-  - Topic-specific data visuals as needed (animated counters, progress bars, timelines, maps, or SVG charts)
-- Wire scenes inside `src/<Topic>Video.tsx` using exact durations from `src/data/<topic>AudioManifest.json`.
+### Step 3: Build Modular Remotion Components & Composition
+- Build reusable topic-agnostic primitives (`KenBurnsPhoto`, `GoldDivider`, unclipped `RadialGauge`, `ProgressiveSubtitles` at `top: 1490px` / `left: 116px` / `right: 116px`, and `d3-geo` map component with national / zoomed regional / zoomed dark-teal topographic spotlight modes).
+- Wire all scenes cleanly inside `src/<Topic>Video.tsx` (no top-right logo overlay, no top-left pill badges on content frames) using dynamic frame windows from `src/data/<topic>AudioManifest.json`.
 - Register the `<Composition>` (`1080×1920`, `fps` and `durationInFrames` from manifest) in `src/Root.tsx`.
 
-### Step 5: Preview Stills QA (Mandatory Before Full Render)
-1. Render 3–4 representative stills covering key scenes:
-   ```powershell
-   npx remotion still src/index.ts <CompositionId> output/<topic>/previews/sX.png --frame=<midFrame>
-   ```
-2. Visually inspect every still with `read_file`:
-   - `BrandLogo` is sharp and unobstructed in the top-right corner.
-   - Real photos are clearly visible and each scene has a distinct, content-appropriate color mood.
-   - Subtitles sit centered in the central Instagram-safe area (`top ~1215px`) with accurate white / gold / cyan highlighting.
-   - Zero overlapping text, clipped headings, or covered faces.
-3. Fix any visual defects before proceeding to the full render.
+### Step 4: Preview All Scene Frames & Contact Sheet QA (Mandatory Before Audio/Render)
+1. **Fast Scoped Bundling:** Run `python scripts/make_scoped_public.py --topic <topic>` and pass `--public-dir=.scoped_public/<topic>` to `npx remotion bundle` / `still` / `render` so Remotion only copies shared brand logos and the current topic's assets (5–10× faster than bundling the entire `public/` archive).
+2. Render **1 preview PNG (`1080×1920`) for every single scene** into `output/<topic>/previews/s1..sN.png` from that single pre-built bundle.
+2. Stitch all preview frames into a labeled **overview grid contact sheet** (e.g., 3-column grid covering all scenes) saved as `output/<topic>/previews/all_<N>_scenes_grid.png`.
+3. Visually inspect **every preview frame and the overview grid** with `read_file`:
+   - Strictly equal **`116px / 116px`** symmetric left/right margins on every frame.
+   - No top-right logo overlay and no top-left pill badge on content frames.
+   - Scene 01 shows the enlarged **exact video topic headline** (never `"CURRENT AFFAIRS EXPLAINED"`).
+   - Subtitles sit cleanly at **`top: 1490px`**, `34px` bold, 5-color tags, zero overlap with scene cards, single clean line on closing CTA.
+   - Any zoomed single-region map uses the crisp dark-teal topographic contour style (no flat solid yellow blob).
+   - All circular SVG gauges render smoothly 360° with zero box/edge clipping.
+   - Zero watermarks, zero clipped headings, zero awkward single-word orphan wraps.
+4. Present the **overview grid, stacked gallery artifact, and all individual clickable frame links** to the user and **wait for explicit approval** before generating full audio or rendering the MP4.
 
-### Step 6: Full Render & FFmpeg Mux
+### Step 5: Generate Natural-Speed Voiceover, Whisper Word-Sync & Dynamic Timeline
+1. Run `scripts/generate_<topic>_audio.py` using `voices/shashmitha/voice_config.json` (`shashmitha_ref_10s.wav` sliced from `shashmitha_raw.wav`).
+2. **Never rush narration to fit a fixed duration.** Use natural speed (`0.96–1.0×`) and compute every scene's `startSec`, `endSec`, `startFrame`, and `durationFrames` directly from the generated WAV duration plus natural breathing pads (`lead_in: 0.20–0.25s`, `tail_pad: 0.35–0.40s`, closing hold `~1.60s`).
+3. **Exact Word-Level Subtitle Alignment (`faster-whisper`):** Run local `faster-whisper` (`word_timestamps=True`, e.g., `base` int8 CPU model) on each generated narration WAV to snap every spoken subtitle word and 5-color highlight to the exact millisecond (falling back gracefully to weighted timing only if a token is missed), and print each Whisper transcript to verify pronunciation of names, numbers, and acronyms.
+4. Mix narration over a subtle, ducked, **topic-matched documentary instrumental bed** (use a user-supplied/licensed royalty-free stem when provided to protect against platform copyright claims, else synthesize a subtle ambient procedural bed) plus gentle per-beat micro-SFX (soft whoosh/chime on scene cuts, subtle tick pings on ranked/key stat reveals), master to **`-14 LUFS`** (`TP=-1.0`, Instagram Reels target) as `final_mix.wav`, and export `src/data/<topic>AudioManifest.json` + `output/<topic>/subtitles.srt`.
+5. Note upfront if Hugging Face F5-TTS / Vocos weights need to download on first run.
+
+### Step 6: Full Render, Cover Thumbnail, FFmpeg Mux & Post-Render QA
 1. Add a `render:<topic>` script to `package.json`.
-2. Render silent H.264 video:
-   ```powershell
-   npx remotion render src/index.ts <CompositionId> output/<topic>/video_silent.mp4 --codec=h264 --image-format=png --pixel-format=yuv420p --crf=16 --concurrency=6
-   ```
-3. Mux with `final_mix.wav` via `scripts/mux_<topic>_audio.py`:
-   - Flags: `-c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest`
-4. Verify the final MP4 output (resolution, FPS, duration, file size, audio stream) and share clickable links to all deliverables.
+2. Export the dedicated cover thumbnail (`output/<topic>/thumbnail.png`) and inspect with `read_file`.
+3. Render silent H.264 video (`1080×1920`, `30 FPS`, `yuv420p`, `crf=16`).
+4. Mux with `final_mix.wav` (`-c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest`).
+5. **Automated Post-Render QA (`watch` skill):** Run `python scripts/watch_video.py "output/<topic>/<final>.mp4" --out "output/<topic>/watch_report" --whisper-model base` to extract scene keyframes, run OCR checks for typos/clipping, verify resolution/FPS/duration/audio stream, and confirm Whisper transcript sync before delivering clickable links.
 
 ---
 
 ## Final Quality Checklist
-- [ ] Every fact, date, name, number, and Static GK item from the brief is included accurately
-- [ ] Official CareersCloud `BrandLogo` is continuously visible in the top-right corner
-- [ ] Branded intro (`CURRENT AFFAIRS EXPLAINED`) and closing (`FOLLOW CAREERSCLOUD FOR MORE CURRENT AFFAIRS`) included
-- [ ] All photos are authentic, high-res, watermark-free, and visually verified
-- [ ] Each scene uses a distinct, content-driven background color with readable photo contrast
-- [ ] Voiceover uses Shashmitha's natural voice speed with zero artificial rush
-- [ ] Dynamic subtitles appear progressively word-by-word with white / gold / cyan highlights
-- [ ] Subtitles sit inside the central Instagram-safe area (never bottom 25%, never overlapping right buttons or top-right logo)
-- [ ] Final MP4 exported at `1080×1920`, `30 FPS`, H.264 + AAC 192 kbps with `+faststart`
+- [ ] Every fact, date, name, score, ranking, and Static GK item preserved accurately
+- [ ] Strictly equal **`116px / 116px`** symmetric Instagram edge-crop safe margins on every frame
+- [ ] Clean headerless content frames (no persistent top-right logo overlay, no top-left pill badges)
+- [ ] Enlarged Topic Intro (exact video topic headline, not `"CURRENT AFFAIRS EXPLAINED"`) with centered `BrandLogo` (`~156px`)
+- [ ] Branded Outro with centered `BrandLogo` (`~172px`), `FOLLOW CAREERSCLOUD / FOR MORE CURRENT AFFAIRS`, and `SAVE FOR EXAM REVISION` bookmark cue
+- [ ] Dedicated `1080×1920` cover thumbnail (`thumbnail.png`) framed inside the center `1:1` / `4:5` Instagram grid safe zone
+- [ ] Smooth zero-drift scene transitions, micro-SFX markers, and active-speaker spotlighting in multi-item scenes
+- [ ] Whisper-verified word-level subtitle sync + pronunciation check, mastered to **`-14 LUFS`**
+- [ ] Subtle `FilmGrainOverlay` + lighter frosted-glass cards + `@remotion/noise` drift + 3D `perspective` tilt-in entrances
+- [ ] Fast scoped bundler (`make_scoped_public.py`) used & automated post-render QA (`watch_video.py`) verified on final MP4
+- [ ] All photos authentic, high-res, watermark-free, non-duplicated, and visually verified via `read_file`
+- [ ] Zoomed single-region maps rendered as crisp dark-teal topographic contour maps (no flat solid yellow blob)
+- [ ] All circular SVG gauges use padded `viewBox` + `overflow: "visible"` (zero clipped glow edges)
+- [ ] Lowered `ProgressiveSubtitles` at **`top: 1490px`**, `34px` bold, 5-color tags, one clean line on closing CTA
+- [ ] Overview grid + all individual scene frames shown & approved before audio synthesis / MP4 render
+- [ ] Shashmitha natural-speed voiceover + ducked topic-matched BGM muxed at H.264 + AAC `192 kbps` (`+faststart`)

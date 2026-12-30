@@ -7,6 +7,7 @@ venv/
 dist/
 .remotion/
 .cache/
+.scoped_public/
 
 # Python
 __pycache__/
