@@ -136,7 +136,15 @@ Select a **distinct, content-matched color palette per scene** and use **lighter
 2. Export the dedicated cover thumbnail (`output/<topic>/thumbnail.png`) and inspect with `read_file`.
 3. Render silent H.264 video (`1080×1920`, `30 FPS`, `yuv420p`, `crf=16`).
 4. Mux with `final_mix.wav` (`-c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest`).
-5. **Automated Post-Render QA (`watch` skill):** Run `python scripts/watch_video.py "output/<topic>/<final>.mp4" --out "output/<topic>/watch_report" --whisper-model base` to extract scene keyframes, run OCR checks for typos/clipping, verify resolution/FPS/duration/audio stream, and confirm Whisper transcript sync before delivering clickable links.
+5. **Mandatory Blind-Spot-Free Post-Render QA (`scripts/qa_verify_video.py`):** Run:
+   ```powershell
+   python scripts/qa_verify_video.py --video "output/<topic>/<final>.mp4" --manifest "src/data/<topic>AudioManifest.json" --audio "output/<topic>/final_mix.wav" --out "output/<topic>/qa_verify"
+   ```
+   This enforces all 3 automated gates on the **actual final deliverables**:
+   - **Audio Mix Gate:** checks `final_mix.wav` (not just raw TTS clips) for peak safety and silent-intro `>300 Hz` tone/noise ratio `<= 0.08` (catches alarm chimes/pings and whoosh/woof sweeps).
+   - **Timing Gate:** asserts zero inter-scene or subtitle-chunk overlap.
+   - **Mid-Speech Visual Gate:** extracts exact **mid-speech frames** (never transition fade-outs!) with active subtitle pills visible, runs OCR clearance check above `top: 1490px`, and stitches `qa_midspeech_grid.png` for mandatory visual inspection via `read_file` before delivery.
+   - Re-verify affected mid-speech stills any time card heights, font sizes, or `scale` spotlighting change *after* initial preview approval.
 
 ---
 
@@ -151,7 +159,7 @@ Select a **distinct, content-matched color palette per scene** and use **lighter
 - [ ] Pure clean Shashmitha narration + subtle low-passed ambient pad (zero synthetic alarm chimes/pings, zero whoosh/woof sweeps)
 - [ ] Whisper-verified word-level subtitle sync (non-overlapping chunk handoff) + card clearance `>= 100px` above `1490px` subtitles
 - [ ] Subtle `FilmGrainOverlay` + lighter frosted-glass cards + `@remotion/noise` drift + 3D `perspective` tilt-in entrances
-- [ ] Fast scoped bundler (`make_scoped_public.py`) used & automated post-render QA (`watch_video.py`) verified on final MP4
+- [ ] Fast scoped bundler (`make_scoped_public.py`) used & **`scripts/qa_verify_video.py`** passed (`overall_ok: true` + `qa_midspeech_grid.png` inspected visually)
 - [ ] All photos authentic, high-res, watermark-free, non-duplicated, and visually verified via `read_file`
 - [ ] Zoomed single-region maps rendered as crisp dark-teal topographic contour maps (no flat solid yellow blob)
 - [ ] All circular SVG gauges use padded `viewBox` + `overflow: "visible"` (zero clipped glow edges)
