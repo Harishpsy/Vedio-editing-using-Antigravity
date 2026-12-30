@@ -54,7 +54,8 @@ const CleanBottomSubtitles: React.FC<{
   keywords?: string[];
   accent: string;
   currentSec: number;
-}> = ({ words, keywords = [], accent, currentSec }) => {
+  compact?: boolean;
+}> = ({ words, keywords = [], accent, currentSec, compact = false }) => {
   if (!words || words.length === 0) return null;
 
   const CHUNK_SIZE = 10;
@@ -71,25 +72,26 @@ const CleanBottomSubtitles: React.FC<{
     <div
       style={{
         position: "absolute",
-        left: 96,
-        right: 96,
-        bottom: 122,
+        left: compact ? 48 : 96,
+        right: compact ? 48 : 96,
+        bottom: compact ? 22 : 122,
         display: "flex",
         justifyContent: "center",
         pointerEvents: "none",
+        zIndex: 30,
       }}
     >
       <div
         style={{
-          background: "rgba(5, 8, 16, 0.80)",
+          background: "rgba(5, 8, 16, 0.88)",
           border: "1.5px solid rgba(255,255,255,0.18)",
-          borderRadius: 18,
-          padding: "18px 36px",
-          maxWidth: 1680,
+          borderRadius: compact ? 14 : 18,
+          padding: compact ? "12px 30px" : "18px 36px",
+          maxWidth: compact ? 1780 : 1680,
           textAlign: "center",
-          fontSize: 40,
+          fontSize: compact ? 28 : 40,
           fontWeight: 800,
-          lineHeight: 1.32,
+          lineHeight: compact ? 1.24 : 1.32,
           backdropFilter: "blur(10px)",
           boxShadow: "0 14px 40px rgba(0,0,0,0.65)",
         }}
@@ -157,7 +159,7 @@ export const ColorEconomies3DVideo: React.FC<{
             {!muteAudio && seg.wavFile && <Audio src={staticFile(seg.wavFile)} volume={1.0} />}
 
             {/* Full-Screen 1920x1080 Real-World Movie Backdrop with Cinematic Ken Burns & Crossfade */}
-            {(() => {
+            {seg.id !== "hook" && (() => {
               const slots =
                 econ?.imageSlots ??
                 (seg.id === "channel_intro"
@@ -203,15 +205,17 @@ export const ColorEconomies3DVideo: React.FC<{
             })()}
 
             {/* Subtle Cinematic Vignette (keeps text razor-sharp over real footage) */}
-            <AbsoluteFill
-              style={{
-                background:
-                  seg.id === "hook" || seg.id === "recap" || seg.id === "closing"
-                    ? "radial-gradient(circle at 50% 45%, rgba(5,7,13,0.28) 0%, rgba(5,7,13,0.78) 100%)"
-                    : "linear-gradient(90deg, rgba(5,7,13,0.88) 0%, rgba(5,7,13,0.58) 50%, rgba(5,7,13,0.16) 100%)",
-                pointerEvents: "none",
-              }}
-            />
+            {seg.id !== "hook" && (
+              <AbsoluteFill
+                style={{
+                  background:
+                    seg.id === "recap" || seg.id === "closing"
+                      ? "radial-gradient(circle at 50% 45%, rgba(5,7,13,0.28) 0%, rgba(5,7,13,0.78) 100%)"
+                      : "linear-gradient(90deg, rgba(5,7,13,0.88) 0%, rgba(5,7,13,0.58) 50%, rgba(5,7,13,0.16) 100%)",
+                  pointerEvents: "none",
+                }}
+              />
+            )}
 
             {/* Segment 01: AffairsCloud Channel Introduction HUD */}
             {seg.id === "channel_intro" && (
@@ -257,64 +261,109 @@ export const ColorEconomies3DVideo: React.FC<{
               </div>
             )}
 
-            {/* Segment 02/03: Cinematic Topic Reveal */}
-            {seg.id === "hook" && (
-              <div
-                style={{
-                  position: "absolute",
-                  inset: 0,
-                  display: "flex",
-                  flexDirection: "column",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  textAlign: "center",
-                  padding: "0 140px",
-                }}
-              >
-                <div
+            {/* Segment 02: 12 Color Economies Master Overview Infographic (after intro, before #1 Orange) */}
+            {seg.id === "hook" && (() => {
+              const segProg = Math.max(0, Math.min(1, localFrame / Math.max(1, seg.durationFrames)));
+              const thumbScale = interpolate(segProg, [0, 1], [1.0, 1.028]);
+              const thumbFadeOut = interpolate(
+                localFrame,
+                [Math.max(0, seg.durationFrames - 18), seg.durationFrames],
+                [1, 0],
+                { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
+              );
+              const overviewSrc =
+                IMGS["thumbnail_overview_12"] ?? "assets/images/color_economies/thumbnail_overview_12.jpg";
+              return (
+                <AbsoluteFill
                   style={{
-                    color: "#FACC15",
-                    fontSize: 24,
-                    fontWeight: 700,
-                    letterSpacing: 4,
-                    textTransform: "uppercase",
-                    marginBottom: 18,
+                    background: "radial-gradient(circle at 50% 44%, #102438 0%, #091826 52%, #06101B 100%)",
+                    opacity: fadeIn * thumbFadeOut,
+                    overflow: "hidden",
                   }}
                 >
-                  3D Educational Documentary
-                </div>
-                <div
-                  style={{
-                    color: "#FFFFFF",
-                    fontSize: 78,
-                    fontWeight: 900,
-                    lineHeight: 1.06,
-                    textShadow: "0 10px 40px rgba(0,0,0,0.65)",
-                  }}
-                >
-                  COLOUR-CODED
-                  <br />
-                  <span style={{ color: "#F59E0B" }}>ECONOMIC FRAMEWORKS</span>
-                </div>
-                <div style={{ color: "#E2E8F0", fontSize: 32, fontWeight: 600, marginTop: 20, letterSpacing: 2 }}>
-                  12 Types Explained
-                </div>
-                <div
-                  style={{
-                    color: "#94A3B8",
-                    fontSize: 20,
-                    marginTop: 28,
-                    maxWidth: 920,
-                    background: "rgba(15,23,42,0.7)",
-                    border: "1px solid rgba(148,163,184,0.3)",
-                    padding: "10px 22px",
-                    borderRadius: 10,
-                  }}
-                >
-                  Note: Classifications are not universally standardised; meanings may vary across institutions and policy contexts.
-                </div>
-              </div>
-            )}
+                  {/* Soft ambient atmospheric particles behind/around the wheel */}
+                  <AbsoluteFill style={{ pointerEvents: "none", opacity: 0.25 }}>
+                    <Segment3DStage segId={seg.id} durationFrames={seg.durationFrames} />
+                  </AbsoluteFill>
+
+                  {/* Framed 16:9 infographic shifted slightly up so bottom subtitle never covers #7 Yellow */}
+                  <div
+                    style={{
+                      position: "absolute",
+                      top: 8,
+                      left: 0,
+                      right: 0,
+                      bottom: 108,
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      overflow: "hidden",
+                    }}
+                  >
+                    <div
+                      style={{
+                        width: 1712,
+                        height: 963,
+                        overflow: "hidden",
+                        borderRadius: 18,
+                        position: "relative",
+                        boxShadow: "0 20px 70px rgba(0,0,0,0.55), 0 0 0 1px rgba(255,255,255,0.06)",
+                      }}
+                    >
+                      <Img
+                        src={staticFile(overviewSrc)}
+                        style={{
+                          width: "100%",
+                          height: "100%",
+                          objectFit: "cover",
+                          transform: `scale(${thumbScale})`,
+                          filter: "brightness(1.02) contrast(1.04) saturate(1.05)",
+                        }}
+                      />
+                    </div>
+                  </div>
+
+                  {/* Subtle top-left overview label (leaves entire 12-economy wheel unobstructed) */}
+                  <div
+                    style={{
+                      position: "absolute",
+                      top: 26,
+                      left: 38,
+                      display: "flex",
+                      alignItems: "center",
+                      gap: 10,
+                      background: "rgba(6, 16, 29, 0.82)",
+                      border: "1.5px solid rgba(250, 204, 21, 0.55)",
+                      borderRadius: 999,
+                      padding: "8px 20px",
+                      boxShadow: "0 8px 24px rgba(0,0,0,0.45)",
+                      zIndex: 25,
+                    }}
+                  >
+                    <div
+                      style={{
+                        width: 10,
+                        height: 10,
+                        borderRadius: "50%",
+                        backgroundColor: "#FACC15",
+                        boxShadow: "0 0 10px #FACC15",
+                      }}
+                    />
+                    <span
+                      style={{
+                        color: "#FEF08A",
+                        fontSize: 19,
+                        fontWeight: 800,
+                        letterSpacing: 1.8,
+                        textTransform: "uppercase",
+                      }}
+                    >
+                      Overview • 12 Colour Economies
+                    </span>
+                  </div>
+                </AbsoluteFill>
+              );
+            })()}
 
             {/* Segment 04: 12 Individual Colour-Coded Economies */}
             {econ && (
@@ -500,6 +549,7 @@ export const ColorEconomies3DVideo: React.FC<{
                 keywords={seg.keywords}
                 accent={segTheme.accent}
                 currentSec={localSec}
+                compact={seg.id === "hook"}
               />
             )}
           </Sequence>
