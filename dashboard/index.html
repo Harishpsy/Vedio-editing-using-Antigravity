@@ -3,416 +3,389 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CareersCloud Video Agent Dashboard</title>
+  <title>CareersCloud Reels Agent v2 Dashboard</title>
   <style>
     :root {
-      --bg: #0B0E14;
-      --panel: #121722;
-      --panel-alt: #181F2E;
-      --border: #253047;
-      --gold: #FCD34D;
-      --cyan: #38BDF8;
-      --green: #10B981;
-      --red: #EF4444;
-      --text: #F8FAFC;
-      --muted: #94A3B8;
+      --bg: #0A0D13; --panel: #111722; --panel-alt: #182030; --border: #26324A;
+      --gold: #FCD34D; --cyan: #38BDF8; --green: #10B981; --amber: #F59E0B;
+      --red: #EF4444; --text: #F8FAFC; --muted: #94A3B8;
     }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      background: radial-gradient(circle at 18% 0%, #192236 0%, var(--bg) 52%);
-      color: var(--text);
-      min-height: 100vh;
-    }
-    header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 18px 28px;
-      border-bottom: 1px solid var(--border);
-      background: rgba(11, 14, 20, 0.85);
-      backdrop-filter: blur(8px);
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
+    body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: radial-gradient(circle at 18% 0%, #19243A 0%, var(--bg) 52%); color: var(--text); min-height: 100vh; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 16px 26px; border-bottom: 1px solid var(--border); background: rgba(10,13,19,.88); backdrop-filter: blur(8px); position: sticky; top: 0; z-index: 20; }
     .brand { display: flex; align-items: center; gap: 12px; }
-    .dot {
-      width: 12px; height: 12px; border-radius: 50%;
-      background: var(--gold); box-shadow: 0 0 12px var(--gold);
-    }
-    .brand h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: 0.4px; }
+    .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 12px var(--gold); }
+    .brand h1 { margin: 0; font-size: 19px; font-weight: 800; }
     .brand span { color: var(--gold); }
-    .pill {
-      padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 700;
-      border: 1px solid var(--border); background: var(--panel);
-    }
+    .pill { padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; border: 1px solid var(--border); background: var(--panel); }
     .pill.ok { border-color: rgba(16,185,129,.5); color: var(--green); }
-    .pill.warn { border-color: rgba(239,68,68,.55); color: var(--red); }
+    .pill.warn { border-color: rgba(245,158,11,.55); color: var(--amber); }
+    .pill.err { border-color: rgba(239,68,68,.55); color: var(--red); }
 
-    main {
-      max-width: 1320px;
-      margin: 24px auto;
-      padding: 0 24px 48px;
-      display: grid;
-      grid-template-columns: 1.25fr 0.95fr;
-      gap: 22px;
-    }
-    @media (max-width: 980px) { main { grid-template-columns: 1fr; } }
-
-    .card {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 20px;
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.32);
-    }
-    .card h2 {
-      margin: 0 0 14px;
-      font-size: 15px;
-      text-transform: uppercase;
-      letter-spacing: 1.4px;
-      color: var(--gold);
-    }
-    label { display: block; font-size: 13px; color: var(--muted); margin: 12px 0 6px; font-weight: 600; }
-    textarea, input[type="text"] {
-      width: 100%;
-      background: var(--panel-alt);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      color: var(--text);
-      padding: 12px 14px;
-      font: inherit;
-      font-size: 14px;
-      outline: none;
-    }
-    textarea:focus, input[type="text"]:focus { border-color: var(--cyan); }
-    textarea { min-height: 126px; resize: vertical; line-height: 1.45; }
-
-    .dropzone {
-      margin-top: 8px;
-      border: 2px dashed #334155;
-      border-radius: 12px;
-      padding: 20px;
-      text-align: center;
-      cursor: pointer;
-      background: rgba(24, 31, 46, 0.55);
-      transition: border-color .15s, background .15s;
-    }
+    main { max-width: 1420px; margin: 22px auto; padding: 0 22px 48px; display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; }
+    @media (max-width: 1040px) { main { grid-template-columns: 1fr; } }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 18px; box-shadow: 0 14px 34px rgba(0,0,0,.32); }
+    .card h2 { margin: 0 0 12px; font-size: 14px; text-transform: uppercase; letter-spacing: 1.3px; color: var(--gold); display: flex; align-items: center; justify-content: space-between; }
+    label { display: block; font-size: 12px; color: var(--muted); margin: 10px 0 5px; font-weight: 600; }
+    textarea, input[type="text"], select { width: 100%; background: var(--panel-alt); border: 1px solid var(--border); border-radius: 10px; color: var(--text); padding: 10px 12px; font: inherit; font-size: 13px; outline: none; }
+    textarea { min-height: 110px; resize: vertical; line-height: 1.45; }
+    textarea.code { font-family: 'Cascadia Code', Consolas, monospace; font-size: 12px; min-height: 220px; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .dropzone { margin-top: 8px; border: 2px dashed #334155; border-radius: 12px; padding: 16px; text-align: center; cursor: pointer; background: rgba(24,31,46,.55); font-size: 13px; color: var(--muted); }
     .dropzone:hover, .dropzone.drag { border-color: var(--gold); background: rgba(252,211,77,.06); }
-    .dropzone p { margin: 4px 0; font-size: 14px; color: var(--muted); }
-    .dropzone strong { color: var(--text); }
-    .img-preview {
-      margin-top: 12px; position: relative; display: inline-block; max-width: 100%;
-    }
-    .img-preview img {
-      max-height: 210px; max-width: 100%; border-radius: 10px;
-      border: 1px solid var(--border);
-    }
-    .remove-btn {
-      position: absolute; top: 6px; right: 6px;
-      background: rgba(0,0,0,.78); color: #fff; border: 1px solid #475569;
-      border-radius: 999px; width: 26px; height: 26px; cursor: pointer; font-weight: 700;
-    }
-
-    .options { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 14px; }
-    .check { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); cursor: pointer; margin: 0; }
-
-    .btn-primary {
-      width: 100%; margin-top: 18px; padding: 14px 20px; border: none;
-      border-radius: 12px; font-size: 15px; font-weight: 800; letter-spacing: 0.6px;
-      cursor: pointer; color: #0B0E14;
-      background: linear-gradient(90deg, var(--gold), #F59E0B);
-      box-shadow: 0 8px 24px rgba(252,211,77,.28);
-    }
-    .btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
-
-    .stages {
-      display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-bottom: 14px;
-    }
-    .stage {
-      text-align: center; padding: 7px 4px; border-radius: 8px; font-size: 11px; font-weight: 700;
-      background: var(--panel-alt); color: var(--muted); border: 1px solid var(--border);
-    }
+    .img-preview { margin-top: 10px; position: relative; display: inline-block; }
+    .img-preview img { max-height: 180px; border-radius: 10px; border: 1px solid var(--border); }
+    .remove-btn { position: absolute; top: 6px; right: 6px; background: rgba(0,0,0,.78); color: #fff; border: 1px solid #475569; border-radius: 999px; width: 24px; height: 24px; cursor: pointer; }
+    .options { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+    .check { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); cursor: pointer; margin: 0; }
+    .btn { padding: 11px 16px; border: none; border-radius: 10px; font-size: 13px; font-weight: 800; cursor: pointer; }
+    .btn-primary { width: 100%; margin-top: 14px; color: #0A0D13; background: linear-gradient(90deg, var(--gold), #F59E0B); }
+    .btn-green { background: var(--green); color: #062118; }
+    .btn-cyan { background: var(--cyan); color: #082230; }
+    .btn-dark { background: #0F172A; color: var(--text); border: 1px solid var(--border); }
+    .btn:disabled { opacity: .5; cursor: not-allowed; }
+    .stages { display: grid; grid-template-columns: repeat(8, 1fr); gap: 5px; margin-bottom: 12px; }
+    .stage { text-align: center; padding: 6px 2px; border-radius: 8px; font-size: 10px; font-weight: 700; background: var(--panel-alt); color: var(--muted); border: 1px solid var(--border); }
     .stage.active { color: var(--gold); border-color: var(--gold); background: rgba(252,211,77,.12); }
-    .stage.done { color: var(--green); border-color: rgba(16,185,129,.5); background: rgba(16,185,129,.10); }
-
-    .log-box {
-      background: #07090E; border: 1px solid var(--border); border-radius: 10px;
-      padding: 12px; height: 220px; overflow-y: auto;
-      font-family: 'Cascadia Code', Consolas, monospace; font-size: 12px; line-height: 1.5; color: #CBD5E1;
-      white-space: pre-wrap;
-    }
-    .err-banner {
-      display: none; margin: 10px 0; padding: 10px 14px; border-radius: 10px;
-      background: rgba(239,68,68,.14); border: 1px solid rgba(239,68,68,.55); color: #FCA5A5; font-size: 13px;
-    }
-    video {
-      width: 100%; max-height: 460px; border-radius: 12px; background: #000;
-      border: 1px solid var(--border); margin-top: 8px;
-    }
-    .video-list { display: flex; flex-direction: column; gap: 10px; max-height: 290px; overflow-y: auto; }
-    .v-item {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      padding: 10px 12px; border-radius: 10px; background: var(--panel-alt); border: 1px solid var(--border);
-    }
-    .v-item .name { font-size: 13px; font-weight: 700; word-break: break-all; }
-    .v-item .meta { font-size: 11px; color: var(--muted); margin-top: 2px; }
-    .v-actions { display: flex; gap: 6px; flex-shrink: 0; }
-    .btn-sm {
-      padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border);
-      background: #0F172A; color: var(--cyan); font-size: 12px; font-weight: 700;
-      cursor: pointer; text-decoration: none;
-    }
-    .btn-sm:hover { border-color: var(--cyan); }
+    .stage.done { color: var(--green); border-color: rgba(16,185,129,.5); background: rgba(16,185,129,.1); }
+    .log-box { background: #06080C; border: 1px solid var(--border); border-radius: 10px; padding: 10px; height: 190px; overflow-y: auto; font-family: 'Cascadia Code', Consolas, monospace; font-size: 11.5px; line-height: 1.45; color: #CBD5E1; white-space: pre-wrap; }
+    .err-banner { display: none; margin: 10px 0; padding: 9px 12px; border-radius: 9px; background: rgba(239,68,68,.14); border: 1px solid rgba(239,68,68,.5); color: #FCA5A5; font-size: 12.5px; }
+    .thumb-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+    .thumb-strip img { width: 100%; border-radius: 8px; border: 1px solid var(--border); cursor: pointer; background: #000; max-height: 220px; object-fit: contain; }
+    video { width: 100%; max-height: 400px; border-radius: 12px; background: #000; border: 1px solid var(--border); margin-top: 8px; }
+    .list { display: flex; flex-direction: column; gap: 8px; max-height: 220px; overflow-y: auto; }
+    .item { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 9px 11px; border-radius: 10px; background: var(--panel-alt); border: 1px solid var(--border); font-size: 12.5px; }
+    .btn-sm { padding: 5px 9px; border-radius: 7px; border: 1px solid var(--border); background: #0F172A; color: var(--cyan); font-size: 11.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
+    pre.copy-box { background: #070A10; border: 1px solid var(--border); border-radius: 10px; padding: 10px; font-family: inherit; font-size: 12px; white-space: pre-wrap; max-height: 150px; overflow-y: auto; color: #E2E8F0; margin: 6px 0; }
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.86); z-index: 50; align-items: center; justify-content: center; padding: 20px; }
+    .modal img { max-width: 96vw; max-height: 92vh; border-radius: 10px; }
   </style>
 </head>
 <body>
   <header>
     <div class="brand">
       <div class="dot"></div>
-      <h1>Careers<span>Cloud</span> Video Agent Dashboard</h1>
+      <h1>Careers<span>Cloud</span> Reels Agent v2</h1>
     </div>
     <div id="keyPill" class="pill">Checking API key…</div>
   </header>
 
   <main>
-    <!-- LEFT: Create Video -->
-    <div style="display:flex; flex-direction:column; gap:20px;">
+    <div style="display:flex; flex-direction:column; gap:18px;">
       <section class="card">
-        <h2>1. Paste Prompt or Infographic Image</h2>
-        <label for="topic">Prompt / Current Affairs Brief</label>
-        <textarea id="topic" placeholder="Paste your news topic, script brief, or bullet points here…"></textarea>
-
-        <label>Infographic Image (Drag &amp; Drop, Click, or Press <strong>Ctrl+V</strong> anywhere)</label>
+        <h2>1. New Reel (Text Brief or Infographic)</h2>
+        <label for="topic">Current Affairs Brief</label>
+        <textarea id="topic" placeholder="Paste topic text, facts, dates, rankings…"></textarea>
         <div id="dropzone" class="dropzone">
-          <p><strong>Drop image here</strong> or click to browse (PNG / JPG / WEBP)</p>
-          <p>You can also press <strong>Ctrl+V</strong> to paste a screenshot directly!</p>
+          <strong>Drop infographic PNG/JPG/WEBP</strong>, click to browse, or press <strong>Ctrl+V</strong>
           <input id="fileInput" type="file" accept="image/png,image/jpeg,image/webp" hidden />
         </div>
         <div id="previewWrap" style="display:none; text-align:center;">
-          <div class="img-preview">
-            <img id="imgPreview" alt="Infographic preview" />
-            <button type="button" id="removeImg" class="remove-btn" title="Remove image">×</button>
+          <div class="img-preview"><img id="imgPreview" alt="Infographic" /><button id="removeImg" class="remove-btn">×</button></div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="slug">Optional Slug</label>
+            <input id="slug" type="text" placeholder="auto-generated if blank" />
+          </div>
+          <div>
+            <label for="preset">Pacing Preset</label>
+            <select id="preset">
+              <option value="hook_first_60s" selected>Hook-First 60–72s (Viral)</option>
+              <option value="documentary">Documentary (3s Intro)</option>
+            </select>
           </div>
         </div>
-
-        <label for="slug">Optional Output Folder Slug</label>
-        <input id="slug" type="text" placeholder="e.g. rbi-repo-rate-2026 (auto-generated if blank)" />
-
         <div class="options">
-          <label class="check"><input id="skipPreviews" type="checkbox" /> Skip preview stills (faster)</label>
+          <label class="check"><input id="autoMode" type="checkbox" /> Skip preview approval (auto)</label>
+          <label class="check"><input id="noVisionQa" type="checkbox" /> Skip Vision photo QA</label>
           <label class="check"><input id="specOnly" type="checkbox" /> Spec JSON only</label>
-          <label class="check"><input id="dryRunAudio" type="checkbox" /> Dry-run audio (test mode)</label>
         </div>
-
         <div id="errBanner" class="err-banner"></div>
-        <button id="genBtn" class="btn-primary">Generate Current Affairs Video</button>
+        <button id="genBtn" class="btn btn-primary">Plan Spec + Fetch Photos + Render Previews</button>
       </section>
 
       <section class="card">
         <h2>2. Live Pipeline Progress</h2>
         <div class="stages" id="stages">
-          <div class="stage" data-stage="spec">Spec</div>
-          <div class="stage" data-stage="fetch">Images</div>
+          <div class="stage" data-stage="spec">Plan</div>
+          <div class="stage" data-stage="fetch">Photos</div>
+          <div class="stage" data-stage="previews">Preview</div>
+          <div class="stage" data-stage="awaiting_approval">Approve</div>
           <div class="stage" data-stage="audio">Voice</div>
-          <div class="stage" data-stage="bundle">Bundle</div>
-          <div class="stage" data-stage="previews">Previews</div>
           <div class="stage" data-stage="render">Render</div>
           <div class="stage" data-stage="mux">Mux</div>
+          <div class="stage" data-stage="qa">QA</div>
         </div>
-        <div id="logBox" class="log-box">Ready. Paste a prompt or infographic image and click Generate.</div>
+        <div id="logBox" class="log-box">Ready.</div>
+      </section>
+
+      <section class="card">
+        <h2>3. Projects &amp; Recent Videos</h2>
+        <div class="list" id="projectList"></div>
       </section>
     </div>
 
-    <!-- RIGHT: Output Player & Library -->
-    <div style="display:flex; flex-direction:column; gap:20px;">
-      <section class="card">
-        <h2>Video Preview</h2>
-        <video id="videoPlayer" controls playsinline></video>
-        <div style="margin-top:10px; display:flex; justify-content:space-between; align-items:center;">
-          <span id="nowPlaying" style="font-size:12px; color:var(--muted);">No video selected</span>
-          <a id="downloadLink" class="btn-sm" href="#" download style="display:none;">Download MP4</a>
+    <div style="display:flex; flex-direction:column; gap:18px;">
+      <section class="card" id="gateCard">
+        <h2>
+          <span>Approval Gate &amp; QA Review</span>
+          <span id="gateStatus" class="pill">Select a project</span>
+        </h2>
+        <div id="gateEmpty" style="font-size:13px; color:var(--muted);">Generate a new Reel or click a project on the left to review previews, swap photos, upload Colab T4 WAVs, and approve rendering.</div>
+        <div id="gateBody" style="display:none;">
+          <div class="thumb-strip">
+            <div><label>Asset Contact Sheet</label><img id="imgContact" alt="Contact Sheet" onclick="zoom(this.src)" /></div>
+            <div><label>All Scene Previews</label><img id="imgGrid" alt="Scene Grid" onclick="zoom(this.src)" /></div>
+            <div><label>Cover Thumbnail</label><img id="imgThumb" alt="Thumbnail" onclick="zoom(this.src)" /></div>
+          </div>
+
+          <div class="row" style="margin-top:10px;">
+            <input id="bgmPath" type="text" placeholder="Optional licensed BGM path (e.g. audio/bgm.mp3)" />
+            <div style="display:flex; align-items:center; gap:6px;">
+              <input id="wavZipInput" type="file" accept=".zip" hidden />
+              <button class="btn btn-dark" style="width:100%;" onclick="document.getElementById('wavZipInput').click()">Upload Colab WAV ZIP (<span id="wavCount">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="row" style="margin-top:10px;">
+            <button id="approveCpuBtn" class="btn btn-green">Approve (Local CPU Voice)</button>
+            <button id="approveColabBtn" class="btn btn-cyan">Approve (Colab WAVs Ready)</button>
+          </div>
+
+          <label style="margin-top:14px;">Swap Single Photo</label>
+          <div class="row">
+            <select id="swapKey"></select>
+            <div style="display:flex; gap:6px;">
+              <input id="swapQuery" type="text" placeholder="New Wikimedia search query" />
+              <button class="btn btn-dark" onclick="doSwap()">Swap</button>
+            </div>
+          </div>
+
+          <label style="margin-top:14px;">Instagram Caption &amp; Pinned MCQ</label>
+          <pre id="copyPreview" class="copy-box"></pre>
+          <div style="display:flex; gap:8px;">
+            <button class="btn-sm" onclick="copyText('caption')">Copy Caption</button>
+            <button class="btn-sm" onclick="copyText('mcq')">Copy Pinned MCQ</button>
+          </div>
+
+          <details style="margin-top:12px;">
+            <summary style="cursor:pointer; font-size:12px; font-weight:700; color:var(--cyan);">Edit video_spec.json directly</summary>
+            <textarea id="specEditor" class="code" style="margin-top:8px;"></textarea>
+            <button class="btn btn-dark" style="margin-top:6px;" onclick="saveSpec()">Validate, Save &amp; Refresh Previews</button>
+          </details>
         </div>
       </section>
 
       <section class="card">
-        <h2>Generated Videos</h2>
-        <div id="videoList" class="video-list">
-          <div style="font-size:13px; color:var(--muted);">Loading…</div>
+        <h2>
+          <span>Final Video &amp; Mid-Speech QA</span>
+          <span id="qaBadge" class="pill">—</span>
+        </h2>
+        <video id="videoPlayer" controls playsinline></video>
+        <div style="margin-top:8px; display:flex; justify-content:space-between; align-items:center;">
+          <span id="nowPlaying" style="font-size:12px; color:var(--muted);">No video selected</span>
+          <div style="display:flex; gap:6px;">
+            <a id="srtLink" class="btn-sm" href="#" download style="display:none;">SRT</a>
+            <a id="dlLink" class="btn-sm" href="#" download style="display:none;">MP4</a>
+          </div>
+        </div>
+        <div id="qaGridWrap" style="display:none; margin-top:10px;">
+          <label>Mid-Speech QA Contact Sheet (click to zoom)</label>
+          <img id="imgQaGrid" style="width:100%; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="zoom(this.src)" />
         </div>
       </section>
     </div>
   </main>
 
-  <script>
-    const STAGE_ORDER = ["spec", "fetch", "audio", "bundle", "previews", "render", "mux"];
-    let imageBase64 = null;
-    let imageExt = "png";
-    let lastVideoCount = 0;
+  <div id="modal" class="modal" onclick="this.style.display='none'"><img id="modalImg" alt="Zoomed" /></div>
 
-    const dropzone = document.getElementById("dropzone");
-    const fileInput = document.getElementById("fileInput");
-    const previewWrap = document.getElementById("previewWrap");
-    const imgPreview = document.getElementById("imgPreview");
-    const errBanner = document.getElementById("errBanner");
-    const genBtn = document.getElementById("genBtn");
-    const logBox = document.getElementById("logBox");
-    const videoPlayer = document.getElementById("videoPlayer");
-    const nowPlaying = document.getElementById("nowPlaying");
-    const downloadLink = document.getElementById("downloadLink");
+  <script>
+    const STAGE_ORDER = ["spec", "fetch", "previews", "awaiting_approval", "audio", "render", "mux", "qa"];
+    let imageBase64 = null, imageExt = "png", activeSlug = "", activeDetail = null, lastProjHash = "";
+
+    function zoom(src) { if (!src) return; document.getElementById("modalImg").src = src; document.getElementById("modal").style.display = "flex"; }
+    function showError(msg) { const e = document.getElementById("errBanner"); e.textContent = msg || ""; e.style.display = msg ? "block" : "none"; }
 
     function setImageFile(file) {
       if (!file || !file.type.startsWith("image/")) return;
       imageExt = (file.type.split("/")[1] || "png").replace("jpeg", "jpg");
-      const reader = new FileReader();
-      reader.onload = () => {
-        imageBase64 = reader.result;
-        imgPreview.src = reader.result;
-        previewWrap.style.display = "block";
-      };
-      reader.readAsDataURL(file);
+      const r = new FileReader();
+      r.onload = () => { imageBase64 = r.result; document.getElementById("imgPreview").src = r.result; document.getElementById("previewWrap").style.display = "block"; };
+      r.readAsDataURL(file);
     }
 
-    dropzone.addEventListener("click", () => fileInput.click());
-    fileInput.addEventListener("change", (e) => setImageFile(e.target.files[0]));
-    dropzone.addEventListener("dragover", (e) => { e.preventDefault(); dropzone.classList.add("drag"); });
-    dropzone.addEventListener("dragleave", () => dropzone.classList.remove("drag"));
-    dropzone.addEventListener("drop", (e) => {
-      e.preventDefault();
-      dropzone.classList.remove("drag");
-      setImageFile(e.dataTransfer.files[0]);
-    });
-    document.addEventListener("paste", (e) => {
-      const items = (e.clipboardData || {}).items || [];
-      for (const it of items) {
-        if (it.type.startsWith("image/")) {
-          setImageFile(it.getAsFile());
-          break;
-        }
-      }
-    });
-    document.getElementById("removeImg").addEventListener("click", () => {
-      imageBase64 = null;
-      fileInput.value = "";
-      previewWrap.style.display = "none";
-    });
+    const dz = document.getElementById("dropzone"), fi = document.getElementById("fileInput");
+    dz.onclick = () => fi.click();
+    fi.onchange = (e) => setImageFile(e.target.files[0]);
+    dz.ondragover = (e) => { e.preventDefault(); dz.classList.add("drag"); };
+    dz.ondragleave = () => dz.classList.remove("drag");
+    dz.ondrop = (e) => { e.preventDefault(); dz.classList.remove("drag"); setImageFile(e.dataTransfer.files[0]); };
+    document.addEventListener("paste", (e) => { for (const it of (e.clipboardData || {}).items || []) { if (it.type.startsWith("image/")) { setImageFile(it.getAsFile()); break; } } });
+    document.getElementById("removeImg").onclick = () => { imageBase64 = null; fi.value = ""; document.getElementById("previewWrap").style.display = "none"; };
 
-    function showError(msg) {
-      if (!msg) { errBanner.style.display = "none"; return; }
-      errBanner.textContent = msg;
-      errBanner.style.display = "block";
-    }
-
-    function playVideo(url, label) {
-      videoPlayer.src = url;
-      nowPlaying.textContent = label;
-      downloadLink.href = url;
-      downloadLink.style.display = "inline-block";
-    }
-
-    function updateStages(current, status) {
-      const els = document.querySelectorAll(".stage");
-      const activeIdx = STAGE_ORDER.indexOf(current);
-      els.forEach((el, idx) => {
-        el.classList.remove("active", "done");
-        if (status === "done" || (activeIdx >= 0 && idx < activeIdx)) {
-          el.classList.add("done");
-        } else if (status === "running" && idx === activeIdx) {
-          el.classList.add("active");
-        }
-      });
-    }
-
-    genBtn.addEventListener("click", async () => {
+    document.getElementById("genBtn").onclick = async () => {
       showError("");
       const topic = document.getElementById("topic").value.trim();
-      if (!topic && !imageBase64) {
-        showError("Please paste a prompt/topic or an infographic image.");
-        return;
+      if (!topic && !imageBase64) return showError("Enter a topic brief or attach an infographic.");
+      const res = await fetch("/api/generate", {
+        method: "POST", headers: {"Content-Type":"application/json"},
+        body: JSON.stringify({
+          topic, slug: document.getElementById("slug").value.trim(),
+          preset: document.getElementById("preset").value,
+          imageBase64, imageExt,
+          autoMode: document.getElementById("autoMode").checked,
+          noVisionQa: document.getElementById("noVisionQa").checked,
+          specOnly: document.getElementById("specOnly").checked,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) showError(data.error || "Failed to start job");
+    };
+
+    async function loadProject(slug) {
+      activeSlug = slug;
+      const res = await fetch(`/api/project/${encodeURIComponent(slug)}`);
+      if (!res.ok) return;
+      const d = await res.json();
+      activeDetail = d;
+      document.getElementById("gateEmpty").style.display = "none";
+      document.getElementById("gateBody").style.display = "block";
+      const gs = document.getElementById("gateStatus");
+      gs.textContent = `${slug} • ${d.status}`;
+      gs.className = "pill " + (d.status === "done" ? "ok" : d.status === "awaiting_approval" ? "warn" : d.status === "qa_failed" || d.status === "error" ? "err" : "");
+
+      const t = Date.now();
+      document.getElementById("imgContact").src = d.contactSheetUrl ? `${d.contactSheetUrl}?t=${t}` : "";
+      document.getElementById("imgGrid").src = d.gridUrl ? `${d.gridUrl}?t=${t}` : "";
+      document.getElementById("imgThumb").src = d.thumbUrl ? `${d.thumbUrl}?t=${t}` : "";
+      document.getElementById("wavCount").textContent = d.wavCount || 0;
+
+      const sk = document.getElementById("swapKey");
+      sk.innerHTML = (d.assetKeys || []).map((k) => `<option value="${k}">${k}</option>`).join("");
+      document.getElementById("specEditor").value = JSON.stringify(d.spec || {}, null, 2);
+
+      const pc = d.postCopy || {};
+      const mcq = pc.pinnedMcq || {};
+      const txt = [
+        pc.title ? `Title: ${pc.title}` : "",
+        pc.caption || "",
+        (pc.hashtags || []).join(" "),
+        mcq.question ? `\nMCQ: ${mcq.question}\n${(mcq.options||[]).join("\n")}\nAns: ${mcq.answer} — ${mcq.explanation}` : "",
+      ].filter(Boolean).join("\n");
+      document.getElementById("copyPreview").textContent = txt || "(no postCopy yet)";
+
+      if (d.finalVideoUrl) {
+        const vp = document.getElementById("videoPlayer");
+        if (vp.getAttribute("src") !== d.finalVideoUrl) vp.src = d.finalVideoUrl;
+        document.getElementById("nowPlaying").textContent = `${slug}.mp4`;
+        const dl = document.getElementById("dlLink"); dl.href = d.finalVideoUrl; dl.style.display = "inline-block";
       }
-      genBtn.disabled = true;
-      genBtn.textContent = "Generating…";
-      try {
-        const res = await fetch("/api/generate", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            topic,
-            slug: document.getElementById("slug").value.trim(),
-            imageBase64,
-            imageExt,
-            skipPreviews: document.getElementById("skipPreviews").checked,
-            specOnly: document.getElementById("specOnly").checked,
-            dryRunAudio: document.getElementById("dryRunAudio").checked,
-          }),
-        });
-        const data = await res.json();
-        if (!res.ok) {
-          showError(data.error || "Failed to start generation");
-          genBtn.disabled = false;
-          genBtn.textContent = "Generate Current Affairs Video";
-        }
-      } catch (err) {
-        showError(String(err));
-        genBtn.disabled = false;
-        genBtn.textContent = "Generate Current Affairs Video";
-      }
-    });
+      const sl = document.getElementById("srtLink");
+      if (d.srtUrl) { sl.href = d.srtUrl; sl.style.display = "inline-block"; } else { sl.style.display = "none"; }
+
+      const qb = document.getElementById("qaBadge");
+      if (d.qaReport) {
+        qb.textContent = d.qaReport.overall_ok ? "QA PASS" : "QA FAIL";
+        qb.className = "pill " + (d.qaReport.overall_ok ? "ok" : "err");
+      } else { qb.textContent = "No QA yet"; qb.className = "pill"; }
+      const qw = document.getElementById("qaGridWrap");
+      if (d.qaGridUrl) { document.getElementById("imgQaGrid").src = `${d.qaGridUrl}?t=${t}`; qw.style.display = "block"; } else { qw.style.display = "none"; }
+    }
+
+    async function approve(mode) {
+      if (!activeSlug) return;
+      const res = await fetch("/api/approve", {
+        method: "POST", headers: {"Content-Type":"application/json"},
+        body: JSON.stringify({ slug: activeSlug, voiceMode: mode, bgmPath: document.getElementById("bgmPath").value.trim() }),
+      });
+      const data = await res.json();
+      if (!res.ok) showError(data.error || "Approve failed");
+    }
+    document.getElementById("approveCpuBtn").onclick = () => approve("cpu");
+    document.getElementById("approveColabBtn").onclick = () => approve("colab_skip_tts");
+
+    document.getElementById("wavZipInput").onchange = (e) => {
+      const f = e.target.files[0]; if (!f || !activeSlug) return;
+      const r = new FileReader();
+      r.onload = async () => {
+        const res = await fetch("/api/upload-wavs", { method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify({ slug: activeSlug, zipBase64: r.result }) });
+        const d = await res.json();
+        if (res.ok) loadProject(activeSlug); else showError(d.error || "Upload failed");
+      };
+      r.readAsDataURL(f);
+    };
+
+    async function doSwap() {
+      const query = document.getElementById("swapQuery").value.trim();
+      const assetKey = document.getElementById("swapKey").value;
+      if (!activeSlug || !assetKey || !query) return;
+      const res = await fetch("/api/swap-photo", {
+        method: "POST", headers: {"Content-Type":"application/json"},
+        body: JSON.stringify({ slug: activeSlug, assetKey, query, noVisionQa: document.getElementById("noVisionQa").checked }),
+      });
+      const d = await res.json();
+      if (!res.ok) showError(d.error || "Swap failed");
+    }
+
+    async function saveSpec() {
+      if (!activeSlug) return;
+      let parsed;
+      try { parsed = JSON.parse(document.getElementById("specEditor").value); } catch (e) { return showError("Invalid JSON: " + e.message); }
+      const res = await fetch("/api/save-spec", { method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify({ slug: activeSlug, spec: parsed }) });
+      const d = await res.json();
+      if (!res.ok) showError(d.error || "Validation error");
+    }
+
+    function copyText(kind) {
+      const pc = (activeDetail && activeDetail.postCopy) || {};
+      let txt = "";
+      if (kind === "caption") txt = `${pc.caption || ""}\n\n${(pc.hashtags || []).join(" ")}`.trim();
+      else { const m = pc.pinnedMcq || {}; txt = `${m.question || ""}\n${(m.options || []).join("\n")}\nAnswer: ${m.answer || ""} — ${m.explanation || ""}`.trim(); }
+      if (txt) navigator.clipboard.writeText(txt);
+    }
+
+    function updateStages(curr, status) {
+      const els = document.querySelectorAll(".stage");
+      const ai = STAGE_ORDER.indexOf(curr);
+      els.forEach((el, i) => {
+        el.classList.remove("active", "done");
+        if (status === "done" || (ai >= 0 && i < ai)) el.classList.add("done");
+        else if ((status === "running" || status === "awaiting_approval") && i === ai) el.classList.add("active");
+      });
+    }
 
     async function poll() {
       try {
         const res = await fetch("/api/status");
         const st = await res.json();
-        const keyPill = document.getElementById("keyPill");
-        if (st.hasApiKey) {
-          keyPill.className = "pill ok";
-          keyPill.textContent = "Gemini API Key Ready (.env)";
-        } else {
-          keyPill.className = "pill warn";
-          keyPill.textContent = "Missing GEMINI_API_KEY in .env";
-        }
-
-        genBtn.disabled = st.running;
-        genBtn.textContent = st.running ? "Generating… (see live logs)" : "Generate Current Affairs Video";
+        const kp = document.getElementById("keyPill");
+        kp.className = "pill " + (st.hasApiKey ? "ok" : "err");
+        kp.textContent = st.hasApiKey ? "Gemini Key Ready (.env)" : "Missing GEMINI_API_KEY";
+        document.getElementById("genBtn").disabled = st.running;
         updateStages(st.stage, st.status);
-        if (st.error) showError(st.error);
         if (st.logs && st.logs.length) {
-          logBox.textContent = st.logs.join("\n");
-          logBox.scrollTop = logBox.scrollHeight;
+          const lb = document.getElementById("logBox"); lb.textContent = st.logs.join("\n"); lb.scrollTop = lb.scrollHeight;
         }
-        if (st.finalVideoUrl && st.status === "done" && videoPlayer.getAttribute("src") !== st.finalVideoUrl) {
-          playVideo(st.finalVideoUrl, `${st.slug} (Latest)`);
+        if (st.error) showError(st.error);
+        if (st.slug && (st.status === "awaiting_approval" || st.status === "done" || st.status === "qa_failed") && (!activeSlug || activeSlug === st.slug) && !st.running) {
+          if (activeDetail?.status !== st.status) loadProject(st.slug);
         }
-
-        const listEl = document.getElementById("videoList");
-        const vids = st.videos || [];
-        if (vids.length !== lastVideoCount) {
-          lastVideoCount = vids.length;
-          if (!vids.length) {
-            listEl.innerHTML = '<div style="font-size:13px; color:var(--muted);">No rendered MP4 videos found yet.</div>';
-          } else {
-            listEl.innerHTML = vids.map((v) => `
-              <div class="v-item">
-                <div>
-                  <div class="name">${v.filename}</div>
-                  <div class="meta">${v.slug} • ${v.sizeMb} MB</div>
-                </div>
-                <div class="v-actions">
-                  <button class="btn-sm" onclick="playVideo('${v.url}','${v.filename}')">Play</button>
-                  <a class="btn-sm" href="${v.url}" download>DL</a>
-                </div>
-              </div>
-            `).join("");
-            if (!videoPlayer.getAttribute("src")) playVideo(vids[0].url, vids[0].filename);
-          }
+        const projs = st.projects || [];
+        const h = JSON.stringify(projs);
+        if (h !== lastProjHash) {
+          lastProjHash = h;
+          const pl = document.getElementById("projectList");
+          pl.innerHTML = projs.length ? projs.map((p) => `
+            <div class="item">
+              <div><strong>${p.slug}</strong> <span style="color:var(--muted);">• ${p.status}</span></div>
+              <button class="btn-sm" onclick="loadProject('${p.slug}')">Open</button>
+            </div>`).join("") : '<div style="font-size:12px; color:var(--muted);">No projects yet.</div>';
         }
       } catch (_) {}
     }
-
     poll();
-    setInterval(poll, 2000);
+    setInterval(poll, 2200);
   </script>
 </body>
 </html>

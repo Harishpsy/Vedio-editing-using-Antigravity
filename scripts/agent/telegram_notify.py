@@ -1,10 +1,11 @@
 """
-Lightweight Telegram Bot API helper (send message, video MP4, document SRT).
+Lightweight Telegram Bot API helper (messages, inline keyboards, photos, videos, documents).
 Reads TELEGRAM_BOT_TOKEN and optional TELEGRAM_CHAT_ID from environment / .env.
 """
 
+import json
 import os
-from typing import Optional
+from typing import Any, Dict, List, Optional
 import requests
 
 
@@ -28,12 +29,45 @@ def _api_url(token: str, method: str) -> str:
     return f"https://api.telegram.org/bot{token}/{method}"
 
 
-def send_message(token: str, chat_id: str, text: str) -> dict:
-    r = requests.post(
-        _api_url(token, "sendMessage"),
-        json={"chat_id": chat_id, "text": text},
-        timeout=30,
-    )
+def send_message(token: str, chat_id: str, text: str, reply_markup: Optional[Dict[str, Any]] = None) -> dict:
+    payload: Dict[str, Any] = {"chat_id": chat_id, "text": text[:4096]}
+    if reply_markup:
+        payload["reply_markup"] = reply_markup
+    r = requests.post(_api_url(token, "sendMessage"), json=payload, timeout=30)
+    r.raise_for_status()
+    return r.json()
+
+
+def answer_callback_query(token: str, callback_query_id: str, text: str = "") -> None:
+    try:
+        requests.post(
+            _api_url(token, "answerCallbackQuery"),
+            json={"callback_query_id": callback_query_id, "text": text[:190]},
+            timeout=15,
+        )
+    except Exception:
+        pass
+
+
+def send_photo(
+    token: str,
+    chat_id: str,
+    photo_path: str,
+    caption: str = "",
+    reply_markup: Optional[Dict[str, Any]] = None,
+) -> dict:
+    if not os.path.exists(photo_path):
+        return {"ok": False, "reason": "missing"}
+    data: Dict[str, Any] = {"chat_id": chat_id, "caption": caption[:1000]}
+    if reply_markup:
+        data["reply_markup"] = json.dumps(reply_markup)
+    with open(photo_path, "rb") as f:
+        r = requests.post(
+            _api_url(token, "sendPhoto"),
+            data=data,
+            files={"photo": (os.path.basename(photo_path), f)},
+            timeout=90,
+        )
     r.raise_for_status()
     return r.json()
 
@@ -80,8 +114,11 @@ def send_document(token: str, chat_id: str, doc_path: str, caption: str = "") ->
     return r.json()
 
 
+def build_inline_keyboard(rows: List[List[Dict[str, str]]]) -> Dict[str, Any]:
+    return {"inline_keyboard": rows}
+
+
 def notify_channel_video(root_dir: str, video_path: str, caption: str, srt_path: Optional[str] = None) -> None:
-    """Optional one-shot auto-send if TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID are configured."""
     load_dotenv(root_dir)
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()

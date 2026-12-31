@@ -34,11 +34,23 @@ def read_wav_mono(path: str):
     return arr, sr
 
 
-def check_audio_mix(audio_path: str, intro_sec: float) -> dict:
+def check_audio_mix(audio_path: str, intro_sec: float, first_speech_sec: float | None = None) -> dict:
     arr, sr = read_wav_mono(audio_path)
     dur = len(arr) / sr
     peak = float(np.max(np.abs(arr)))
-    seg_end = max(1, int(min(dur, max(0.5, intro_sec - 0.2)) * sr))
+    # In hook-first Reels (speech starts <= 0.45s), skip the silent-intro FFT check so real speech
+    # isn't misread as >300 Hz alarm noise; still enforce peak safety.
+    silent_window = (first_speech_sec if first_speech_sec is not None else intro_sec) - 0.15
+    if silent_window < 0.35:
+        return {
+            "ok": peak <= 0.995,
+            "mode": "hook_first_no_silent_intro",
+            "duration_sec": round(dur, 2),
+            "peak": round(peak, 4),
+            "intro_peak": None,
+            "intro_gt300hz_ratio": None,
+        }
+    seg_end = max(1, int(min(dur, silent_window) * sr))
     intro = arr[:seg_end]
     intro_peak = float(np.max(np.abs(intro)))
     spec = np.abs(np.fft.rfft(intro))
@@ -47,6 +59,7 @@ def check_audio_mix(audio_path: str, intro_sec: float) -> dict:
     ok = (hi_ratio <= 0.08) and (peak <= 0.995)
     return {
         "ok": ok,
+        "mode": "silent_intro_fft",
         "duration_sec": round(dur, 2),
         "peak": round(peak, 4),
         "intro_peak": round(intro_peak, 4),
@@ -194,7 +207,9 @@ def main():
         manifest = json.load(f)
 
     intro_sec = manifest["scenes"].get("scene1", {}).get("durationSec", 3.0)
-    res_audio = check_audio_mix(args.audio, intro_sec)
+    chunks = manifest.get("subtitleChunks", [])
+    first_speech_sec = chunks[0]["startSec"] if chunks else None
+    res_audio = check_audio_mix(args.audio, intro_sec, first_speech_sec=first_speech_sec)
     res_manifest = check_manifest(manifest)
     res_visual = extract_midspeech_and_check_ocr(args.video, manifest, args.out, args.sub_top, args.sub_bottom)
 

@@ -1,4 +1,4 @@
-"""Valid content-driven scene themes and templates mirrored from src/theme/sceneThemes.ts."""
+"""Valid content-driven scene themes, templates, and subtitle tags mirrored from src/theme/."""
 
 VALID_THEMES = {
     "sunrise_heritage",
@@ -23,5 +23,13 @@ VALID_TEMPLATES = {
     "process_steps",
     "timeline_bio",
     "static_gk",
+    "ranking_map",
     "closing",
 }
+
+VALID_PRESETS = {
+    "hook_first_60s",
+    "documentary",
+}
+
+VALID_SUBTITLE_TAGS = {"normal", "gold", "cyan", "state", "rank"}

@@ -13,6 +13,7 @@ import { DholaviraShortVideo } from "./DholaviraShortVideo";
 import {
   DEFAULT_DYNAMIC_PROPS,
   DynamicCurrentAffairsVideo,
+  DynamicThumbnail,
   DynamicVideoProps,
 } from "./DynamicCurrentAffairsVideo";
 import { Thumbnail } from "./Thumbnail";
@@ -218,6 +219,13 @@ export const RemotionRoot: React.FC = () => {
               height: 1920,
             };
           }}
+        />
+        <Still
+          id="DynamicThumbnail"
+          component={DynamicThumbnail}
+          width={1080}
+          height={1920}
+          defaultProps={DEFAULT_DYNAMIC_PROPS}
         />
       </Folder>
 
