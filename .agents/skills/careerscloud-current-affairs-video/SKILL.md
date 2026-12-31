@@ -60,6 +60,7 @@ A universal, topic-agnostic workflow for producing broadcast-quality 9:16 (`1080
 - **Unclipped Glowing SVG Gauges (`RadialGauge` / Progress Rings):**
   - Always give circular gauge SVGs a **padded `viewBox={`-16 -16 ${size + 32} ${size + 32}`}`**, `overflow: "visible"`, `display: "block"`, and an inset radius `r = (size - stroke - 8) / 2`.
   - Never allow SVG drop-shadow glows or arc edges to clip flat against a square SVG bounding box.
+  - Import layout constants and spring presets from `src/theme/reelsTokens.ts`; always use `REELS_SPRING.clampedCounter` (`overshootClamping: true`) for numeric displays so counters never briefly flash past their target value (e.g., `0.89` → `0.90`).
 - **Motion, Smooth Transitions, Cinema Texture & Active-Speaker Spotlighting:**
   - Wrap scenes with **zero-drift smooth transitions** (10-frame fade-in/out + gentle micro-scale settle + subtle light-sweep glow at exact manifest boundaries) so cuts feel seamless without shifting audio sync.
   - Use **lighter translucent frosted-glass layering** (`opacity: 0.66–0.82`, `backdropFilter: "blur(6px)"`, thin `1.5px` accent borders) and a subtle **animated documentary `FilmGrainOverlay`** (`opacity ~0.04`, `mixBlendMode: "overlay"`, rendered beneath subtitles) so rich authentic photography stays vibrant rather than feeling like heavy boxed UI.
@@ -145,6 +146,31 @@ Select a **distinct, content-matched color palette per scene** and use **lighter
    - **Timing Gate:** asserts zero inter-scene or subtitle-chunk overlap.
    - **Mid-Speech Visual Gate:** extracts exact **mid-speech frames** (never transition fade-outs!) with active subtitle pills visible, runs OCR clearance check above `top: 1490px`, and stitches `qa_midspeech_grid.png` for mandatory visual inspection via `read_file` before delivery.
    - Re-verify affected mid-speech stills any time card heights, font sizes, or `scale` spotlighting change *after* initial preview approval.
+
+---
+
+## 5. Fast Reusable Master Pipeline (8–12 Min End-to-End)
+
+For all new videos, avoid writing one-off duplicated scripts. Copy `projects/_template/spec.json` to `projects/<topic>/spec.json` and run:
+
+1. **Fetch Assets (`Category:` first + single contact sheet):**
+   ```powershell
+   python scripts/reels_fetch_assets.py --spec projects/<topic>/spec.json
+   ```
+   Inspect `public/assets/images/<topic>/assets_contact_sheet.png` once with `read_file` before coding scenes.
+2. **Generate Voiceover (2 Options):**
+   - **Fastest (~30–60s on free GPU):** Upload `shashmitha_ref_10s.wav`, `voice_config.json`, and `spec.json` to `notebooks/shashmitha_f5tts_colab_t4.ipynb` on Google Colab T4, unzip WAVs into `public/assets/audio/<topic>/`, then run:
+     ```powershell
+     python scripts/reels_generate_audio.py --spec projects/<topic>/spec.json --skip-tts
+     ```
+   - **Local CPU (offline cached):** Omit `--skip-tts`. Pass `--bgm path/to/licensed_track.mp3` optionally to swap in a royalty-free stem; otherwise a clean `< 240 Hz` ambient pad is used automatically.
+   - Includes built-in **16 kHz NumPy `faster-whisper` forced alignment** (no PyAV bug, no separate resync script).
+3. **Iterate & Render via One Orchestrator (`scripts/reels_pipeline.py`):**
+   - Live hot-reload preview (zero `60s` re-bundles): `python scripts/reels_pipeline.py --spec projects/<topic>/spec.json --mode studio`
+   - All-scenes grid preview: `--mode previews`
+   - Fast final render (`JPEG-92` intermediates + `AAC 192 kbps` + `+faststart` + `qa_verify_video.py`): `--mode render`
+   - Audio-only tweak (`2.8s` re-mux, no re-render): `--mode remux`
+   - Standalone QA gate: `--mode qa`
 
 ---
 

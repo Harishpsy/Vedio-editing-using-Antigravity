@@ -1,0 +1,47 @@
+{
+  "topic": "example-topic",
+  "compositionId": "ExampleTopicReel",
+  "fps": 30,
+  "introSec": 3.0,
+  "outputFile": "example_topic_final.mp4",
+  "voice": {
+    "profileDir": "voices/shashmitha",
+    "speed": 1.0,
+    "nfeStep": 12,
+    "seed": 42
+  },
+  "subtitles": {
+    "maxWordsPerChunk": 6,
+    "keywordsGold": ["scheduled tribe", "health", "education", "livelihood", "careerscloud"],
+    "numbersCyan": ["2025", "0.89", "22 states", "66.4%"],
+    "statesWarm": ["sikkim", "new delhi"],
+    "rankingsYellow": ["top position", "9th", "fourth"]
+  },
+  "assets": [
+    {
+      "filename": "hero_landscape.jpg",
+      "category": "Gangtok",
+      "queries": ["Kanchenjunga Sikkim", "Sikkim mountains"],
+      "requireAny": ["sikkim", "kanchenjunga", "gangtok"],
+      "minW": 900
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene2",
+      "wavFile": "seg_02_announcement.wav",
+      "leadIn": 0.20,
+      "tailPad": 0.40,
+      "text": "Replace with exact display narration text.",
+      "ttsText": "Replace with pronunciation-friendly narration text."
+    },
+    {
+      "id": "scene9",
+      "wavFile": "seg_09_outro.wav",
+      "leadIn": 0.20,
+      "tailPad": 1.60,
+      "text": "Follow CareersCloud for more current affairs.",
+      "ttsText": "Follow CareersCloud for more current affairs."
+    }
+  ]
+}
