@@ -111,11 +111,52 @@ def run_ocr_on_keyframes(keyframes: list[dict[str, Any]]) -> None:
         kf["ocr_text"] = lines
 
 
+def _decode_audio_for_whisper(video_path: Path, sample_rate: int = 16000):
+    import shutil
+    import subprocess
+    import numpy as np
+
+    ffmpeg_exe = shutil.which("ffmpeg")
+    if not ffmpeg_exe:
+        try:
+            import imageio_ffmpeg
+
+            ffmpeg_exe = imageio_ffmpeg.get_ffmpeg_exe()
+        except Exception as exc:
+            raise RuntimeError("No ffmpeg executable found for audio decoding.") from exc
+
+    cmd = [
+        ffmpeg_exe,
+        "-nostdin",
+        "-i",
+        str(video_path),
+        "-f",
+        "f32le",
+        "-ac",
+        "1",
+        "-acodec",
+        "pcm_f32le",
+        "-ar",
+        str(sample_rate),
+        "-loglevel",
+        "error",
+        "pipe:1",
+    ]
+    res = subprocess.run(cmd, capture_output=True, check=False)
+    if res.returncode != 0:
+        err = res.stderr.decode("utf-8", errors="replace").strip()
+        raise RuntimeError(f"ffmpeg audio decode failed: {err}")
+    if not res.stdout:
+        raise RuntimeError("No audio samples decoded (missing or empty audio track).")
+    return np.frombuffer(res.stdout, dtype=np.float32).copy()
+
+
 def run_whisper(video_path: Path, model_size: str = "base") -> list[dict[str, Any]]:
     from faster_whisper import WhisperModel
 
+    audio = _decode_audio_for_whisper(video_path, sample_rate=16000)
     model = WhisperModel(model_size, device="cpu", compute_type="int8")
-    segments, _info = model.transcribe(str(video_path), word_timestamps=True, vad_filter=True)
+    segments, _info = model.transcribe(audio, word_timestamps=True, vad_filter=True)
 
     output = []
     for seg in segments:

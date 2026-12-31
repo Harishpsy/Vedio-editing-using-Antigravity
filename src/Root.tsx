@@ -47,10 +47,25 @@ import pesaManifest from "./data/pesaAudioManifest.json";
 import { Sthdr2025Video } from "./SthdrVideo";
 import { SthdrThumbnail } from "./SthdrThumbnail";
 import sthdrManifest from "./data/sthdrAudioManifest.json";
+import {
+  SUPERHERO_RESCUE_FPS,
+  SUPERHERO_RESCUE_FRAMES,
+  SuperheroRescueVideo,
+} from "./SuperheroRescueVideo";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Superhero-Rescue-Promo">
+        <Composition
+          id="SuperheroRescueShort"
+          component={SuperheroRescueVideo}
+          durationInFrames={SUPERHERO_RESCUE_FRAMES}
+          fps={SUPERHERO_RESCUE_FPS}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
       <Folder name="ST-HDR-2025">
         <Composition
           id="STHDR2025Reel"
