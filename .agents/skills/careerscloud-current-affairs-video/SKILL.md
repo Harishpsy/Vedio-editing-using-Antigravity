@@ -174,6 +174,17 @@ For all new videos, avoid writing one-off duplicated scripts. Copy `projects/_te
 
 ---
 
+## 6. Viral Reels Hook-First Preset (`35–48s` High-Retention Cut)
+
+When optimizing specifically for **Instagram Reels non-follower reach**, prefer this preset over a slow `90s` documentary cut:
+- **Zero Dead Intro:** Start spoken narration at **`0.15s`** (NO silent `3s` logo intro!).
+- **Scroll-Stop Hook (`0–3s`):** Use a **Myth-Bust** (`"Not X. Not Y."`), **Exam-Trap** (`"90% get this wrong..."`), or **Shock Stat** (`"66.4% gone..."`) hook that creates curiosity *before* revealing the answer.
+- **Target `35–48s` Total Runtime (~`95–120` spoken words):** Aim for `70–100%+` average watch time with visual beat changes every `2–3s`.
+- **Save / Comment / Share CTA + Seamless Loop:** Replace bare `"Follow"` endings with `SAVE FOR EXAM REVISION` + `COMMENT [specific question] BELOW` + `SEND TO 1 EXAM FRIEND`, plus a **pinned MCQ first comment** and **4–5 targeted niche hashtags**.
+- **Energy:** Optionally layer a subtle licensed upbeat/documentary track via `--bgm <track.mp3>` (or IG's in-app library at `5–10%` volume).
+
+---
+
 ## Final Quality Checklist
 - [ ] Every fact, date, name, score, ranking, and Static GK item preserved accurately
 - [ ] Strictly equal **`116px / 116px`** symmetric Instagram edge-crop safe margins on every frame

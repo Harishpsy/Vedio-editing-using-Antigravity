@@ -294,7 +294,10 @@ def main():
 
     # 2. Build dynamic timeline + Whisper word-level alignment
     intro_f = int(round(intro_sec * fps))
-    scenes_m = {"scene1": {"startSec": 0.0, "endSec": round(intro_sec, 3), "durationSec": round(intro_sec, 3), "startFrame": 0, "endFrame": intro_f, "durationFrames": intro_f}}
+    first_id = spec["scenes"][0]["id"] if spec["scenes"] else ""
+    scenes_m = {}
+    if intro_sec >= 1.0 and first_id != "scene1":
+        scenes_m["scene1"] = {"startSec": 0.0, "endSec": round(intro_sec, 3), "durationSec": round(intro_sec, 3), "startFrame": 0, "endFrame": intro_f, "durationFrames": intro_f}
     cursor = intro_sec
     sub_cfg = spec.get("subtitles", {})
     max_w = sub_cfg.get("maxWordsPerChunk", 6)
