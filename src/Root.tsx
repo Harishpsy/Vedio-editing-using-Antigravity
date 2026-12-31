@@ -46,10 +46,22 @@ import pesaManifest from "./data/pesaAudioManifest.json";
 import { Sthdr2025Video } from "./SthdrVideo";
 import { SthdrThumbnail } from "./SthdrThumbnail";
 import sthdrManifest from "./data/sthdrAudioManifest.json";
+import { PinakaLRGRVideo } from "./PinakaVideo";
+import pinakaManifest from "./data/pinakaAudioManifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="DRDO-Pinaka-LRGR-2026">
+        <Composition
+          id="PinakaLRGRReel"
+          component={PinakaLRGRVideo}
+          durationInFrames={pinakaManifest.totalFrames}
+          fps={pinakaManifest.fps}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
       <Folder name="ST-HDR-2025">
         <Composition
           id="STHDR2025Reel"

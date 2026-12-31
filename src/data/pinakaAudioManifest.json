@@ -1,0 +1,1782 @@
+{
+  "topic": "DRDO Pinaka Long Range Guided Rocket (LRGR-120)",
+  "provisional": false,
+  "usePibDec2025": true,
+  "fps": 30,
+  "totalSeconds": 85.067,
+  "totalFrames": 2552,
+  "voiceSpeed": 1.0,
+  "scenes": {
+    "scene1": {
+      "startSec": 0.0,
+      "endSec": 3.0,
+      "durationSec": 3.0,
+      "startFrame": 0,
+      "endFrame": 90,
+      "durationFrames": 90
+    },
+    "scene2": {
+      "startSec": 3.0,
+      "endSec": 12.4,
+      "durationSec": 9.4,
+      "startFrame": 90,
+      "endFrame": 372,
+      "durationFrames": 282
+    },
+    "scene3": {
+      "startSec": 12.4,
+      "endSec": 27.1,
+      "durationSec": 14.7,
+      "startFrame": 372,
+      "endFrame": 813,
+      "durationFrames": 441
+    },
+    "scene4": {
+      "startSec": 27.1,
+      "endSec": 37.533,
+      "durationSec": 10.433,
+      "startFrame": 813,
+      "endFrame": 1126,
+      "durationFrames": 313
+    },
+    "scene5": {
+      "startSec": 37.533,
+      "endSec": 53.0,
+      "durationSec": 15.467,
+      "startFrame": 1126,
+      "endFrame": 1590,
+      "durationFrames": 464
+    },
+    "scene6": {
+      "startSec": 53.0,
+      "endSec": 70.533,
+      "durationSec": 17.533,
+      "startFrame": 1590,
+      "endFrame": 2116,
+      "durationFrames": 526
+    },
+    "scene7": {
+      "startSec": 70.533,
+      "endSec": 80.867,
+      "durationSec": 10.333,
+      "startFrame": 2116,
+      "endFrame": 2426,
+      "durationFrames": 310
+    },
+    "scene8": {
+      "startSec": 80.867,
+      "endSec": 85.067,
+      "durationSec": 4.2,
+      "startFrame": 2426,
+      "endFrame": 2552,
+      "durationFrames": 126
+    }
+  },
+  "subtitleChunks": [
+    {
+      "sceneId": "scene2",
+      "startSec": 3.2,
+      "endSec": 4.62,
+      "startFrame": 96,
+      "endFrame": 139,
+      "words": [
+        {
+          "word": "India's",
+          "tag": "org",
+          "startSec": 3.2,
+          "endSec": 3.68,
+          "startFrame": 96,
+          "endFrame": 110
+        },
+        {
+          "word": "Defence",
+          "tag": "org",
+          "startSec": 3.68,
+          "endSec": 3.86,
+          "startFrame": 110,
+          "endFrame": 116
+        },
+        {
+          "word": "Research",
+          "tag": "org",
+          "startSec": 3.86,
+          "endSec": 4.32,
+          "startFrame": 116,
+          "endFrame": 130
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 4.32,
+          "endSec": 4.62,
+          "startFrame": 130,
+          "endFrame": 139
+        }
+      ]
+    },
+    {
+      "sceneId": "scene2",
+      "startSec": 4.62,
+      "endSec": 5.94,
+      "startFrame": 139,
+      "endFrame": 178,
+      "words": [
+        {
+          "word": "Development",
+          "tag": "org",
+          "startSec": 4.62,
+          "endSec": 4.94,
+          "startFrame": 139,
+          "endFrame": 148
+        },
+        {
+          "word": "Organisation",
+          "tag": "org",
+          "startSec": 4.94,
+          "endSec": 5.78,
+          "startFrame": 148,
+          "endFrame": 173
+        },
+        {
+          "word": "has",
+          "tag": "normal",
+          "startSec": 5.78,
+          "endSec": 5.94,
+          "startFrame": 173,
+          "endFrame": 178
+        }
+      ]
+    },
+    {
+      "sceneId": "scene2",
+      "startSec": 5.94,
+      "endSec": 7.32,
+      "startFrame": 178,
+      "endFrame": 220,
+      "words": [
+        {
+          "word": "successfully",
+          "tag": "gold",
+          "startSec": 5.94,
+          "endSec": 6.46,
+          "startFrame": 178,
+          "endFrame": 194
+        },
+        {
+          "word": "flight-tested",
+          "tag": "gold",
+          "startSec": 6.46,
+          "endSec": 6.84,
+          "startFrame": 194,
+          "endFrame": 205
+        },
+        {
+          "word": "its",
+          "tag": "normal",
+          "startSec": 6.84,
+          "endSec": 7.32,
+          "startFrame": 205,
+          "endFrame": 220
+        }
+      ]
+    },
+    {
+      "sceneId": "scene2",
+      "startSec": 7.32,
+      "endSec": 9.64,
+      "startFrame": 220,
+      "endFrame": 289,
+      "words": [
+        {
+          "word": "advanced",
+          "tag": "normal",
+          "startSec": 7.32,
+          "endSec": 7.54,
+          "startFrame": 220,
+          "endFrame": 226
+        },
+        {
+          "word": "Pinaka",
+          "tag": "gold",
+          "startSec": 7.54,
+          "endSec": 8.1,
+          "startFrame": 226,
+          "endFrame": 243
+        },
+        {
+          "word": "Long",
+          "tag": "gold",
+          "startSec": 8.1,
+          "endSec": 8.62,
+          "startFrame": 243,
+          "endFrame": 259
+        },
+        {
+          "word": "Range",
+          "tag": "org",
+          "startSec": 8.62,
+          "endSec": 9.12,
+          "startFrame": 259,
+          "endFrame": 274
+        },
+        {
+          "word": "Guided",
+          "tag": "gold",
+          "startSec": 9.12,
+          "endSec": 9.64,
+          "startFrame": 274,
+          "endFrame": 289
+        }
+      ]
+    },
+    {
+      "sceneId": "scene2",
+      "startSec": 9.64,
+      "endSec": 11.9,
+      "startFrame": 289,
+      "endFrame": 357,
+      "words": [
+        {
+          "word": "Rocket",
+          "tag": "gold",
+          "startSec": 9.64,
+          "endSec": 9.96,
+          "startFrame": 289,
+          "endFrame": 299
+        },
+        {
+          "word": "at",
+          "tag": "normal",
+          "startSec": 9.96,
+          "endSec": 10.3,
+          "startFrame": 299,
+          "endFrame": 309
+        },
+        {
+          "word": "Chandipur",
+          "tag": "org",
+          "startSec": 10.3,
+          "endSec": 10.52,
+          "startFrame": 309,
+          "endFrame": 316
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 10.52,
+          "endSec": 11.2,
+          "startFrame": 316,
+          "endFrame": 336
+        },
+        {
+          "word": "Odisha.",
+          "tag": "org",
+          "startSec": 11.2,
+          "endSec": 11.9,
+          "startFrame": 336,
+          "endFrame": 357
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 12.6,
+      "endSec": 14.2,
+      "startFrame": 378,
+      "endFrame": 426,
+      "words": [
+        {
+          "word": "The",
+          "tag": "normal",
+          "startSec": 12.6,
+          "endSec": 12.84,
+          "startFrame": 378,
+          "endFrame": 385
+        },
+        {
+          "word": "trial",
+          "tag": "normal",
+          "startSec": 12.84,
+          "endSec": 13.1,
+          "startFrame": 385,
+          "endFrame": 393
+        },
+        {
+          "word": "was",
+          "tag": "normal",
+          "startSec": 13.1,
+          "endSec": 13.3,
+          "startFrame": 393,
+          "endFrame": 399
+        },
+        {
+          "word": "conducted",
+          "tag": "normal",
+          "startSec": 13.3,
+          "endSec": 13.74,
+          "startFrame": 399,
+          "endFrame": 412
+        },
+        {
+          "word": "at",
+          "tag": "normal",
+          "startSec": 13.74,
+          "endSec": 14.2,
+          "startFrame": 412,
+          "endFrame": 426
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 14.2,
+      "endSec": 15.72,
+      "startFrame": 426,
+      "endFrame": 472,
+      "words": [
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 14.2,
+          "endSec": 14.38,
+          "startFrame": 426,
+          "endFrame": 431
+        },
+        {
+          "word": "Integrated",
+          "tag": "org",
+          "startSec": 14.38,
+          "endSec": 14.92,
+          "startFrame": 431,
+          "endFrame": 448
+        },
+        {
+          "word": "Test",
+          "tag": "normal",
+          "startSec": 14.92,
+          "endSec": 15.16,
+          "startFrame": 448,
+          "endFrame": 455
+        },
+        {
+          "word": "Range",
+          "tag": "org",
+          "startSec": 15.16,
+          "endSec": 15.42,
+          "startFrame": 455,
+          "endFrame": 463
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 15.42,
+          "endSec": 15.72,
+          "startFrame": 463,
+          "endFrame": 472
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 15.72,
+      "endSec": 17.48,
+      "startFrame": 472,
+      "endFrame": 524,
+      "words": [
+        {
+          "word": "Chandipur,",
+          "tag": "org",
+          "startSec": 15.72,
+          "endSec": 16.22,
+          "startFrame": 472,
+          "endFrame": 487
+        },
+        {
+          "word": "Odisha,",
+          "tag": "org",
+          "startSec": 16.42,
+          "endSec": 16.8,
+          "startFrame": 493,
+          "endFrame": 504
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 16.8,
+          "endSec": 17.16,
+          "startFrame": 504,
+          "endFrame": 515
+        },
+        {
+          "word": "coordination",
+          "tag": "normal",
+          "startSec": 17.16,
+          "endSec": 17.48,
+          "startFrame": 515,
+          "endFrame": 524
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 17.48,
+      "endSec": 19.68,
+      "startFrame": 524,
+      "endFrame": 590,
+      "words": [
+        {
+          "word": "with",
+          "tag": "normal",
+          "startSec": 17.48,
+          "endSec": 18.16,
+          "startFrame": 524,
+          "endFrame": 545
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 18.16,
+          "endSec": 18.28,
+          "startFrame": 545,
+          "endFrame": 548
+        },
+        {
+          "word": "Proof",
+          "tag": "org",
+          "startSec": 18.28,
+          "endSec": 18.62,
+          "startFrame": 548,
+          "endFrame": 559
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 18.62,
+          "endSec": 18.88,
+          "startFrame": 559,
+          "endFrame": 566
+        },
+        {
+          "word": "Experimental",
+          "tag": "org",
+          "startSec": 18.88,
+          "endSec": 19.68,
+          "startFrame": 566,
+          "endFrame": 590
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 19.68,
+      "endSec": 21.14,
+      "startFrame": 590,
+      "endFrame": 634,
+      "words": [
+        {
+          "word": "Establishment.",
+          "tag": "org",
+          "startSec": 19.68,
+          "endSec": 20.32,
+          "startFrame": 590,
+          "endFrame": 610
+        },
+        {
+          "word": "The",
+          "tag": "normal",
+          "startSec": 20.68,
+          "endSec": 20.84,
+          "startFrame": 620,
+          "endFrame": 625
+        },
+        {
+          "word": "rocket",
+          "tag": "gold",
+          "startSec": 20.84,
+          "endSec": 21.14,
+          "startFrame": 625,
+          "endFrame": 634
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 21.14,
+      "endSec": 22.38,
+      "startFrame": 634,
+      "endFrame": 671,
+      "words": [
+        {
+          "word": "demonstrated",
+          "tag": "normal",
+          "startSec": 21.14,
+          "endSec": 21.72,
+          "startFrame": 634,
+          "endFrame": 652
+        },
+        {
+          "word": "its",
+          "tag": "normal",
+          "startSec": 21.72,
+          "endSec": 22.02,
+          "startFrame": 652,
+          "endFrame": 661
+        },
+        {
+          "word": "intended",
+          "tag": "normal",
+          "startSec": 22.02,
+          "endSec": 22.38,
+          "startFrame": 661,
+          "endFrame": 671
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 22.38,
+      "endSec": 23.7,
+      "startFrame": 671,
+      "endFrame": 711,
+      "words": [
+        {
+          "word": "long-range",
+          "tag": "normal",
+          "startSec": 22.38,
+          "endSec": 22.72,
+          "startFrame": 671,
+          "endFrame": 682
+        },
+        {
+          "word": "capability",
+          "tag": "normal",
+          "startSec": 22.72,
+          "endSec": 23.14,
+          "startFrame": 682,
+          "endFrame": 694
+        },
+        {
+          "word": "exceeding",
+          "tag": "normal",
+          "startSec": 23.14,
+          "endSec": 23.7,
+          "startFrame": 694,
+          "endFrame": 711
+        }
+      ]
+    },
+    {
+      "sceneId": "scene3",
+      "startSec": 23.7,
+      "endSec": 26.34,
+      "startFrame": 711,
+      "endFrame": 790,
+      "words": [
+        {
+          "word": "120",
+          "tag": "cyan",
+          "startSec": 23.7,
+          "endSec": 24.72,
+          "startFrame": 711,
+          "endFrame": 742
+        },
+        {
+          "word": "kilometres.",
+          "tag": "cyan",
+          "startSec": 24.72,
+          "endSec": 26.34,
+          "startFrame": 742,
+          "endFrame": 790
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 27.3,
+      "endSec": 28.78,
+      "startFrame": 819,
+      "endFrame": 863,
+      "words": [
+        {
+          "word": "The",
+          "tag": "normal",
+          "startSec": 27.3,
+          "endSec": 27.46,
+          "startFrame": 819,
+          "endFrame": 824
+        },
+        {
+          "word": "rocket",
+          "tag": "gold",
+          "startSec": 27.46,
+          "endSec": 27.72,
+          "startFrame": 824,
+          "endFrame": 832
+        },
+        {
+          "word": "was",
+          "tag": "normal",
+          "startSec": 27.72,
+          "endSec": 27.96,
+          "startFrame": 832,
+          "endFrame": 839
+        },
+        {
+          "word": "developed",
+          "tag": "normal",
+          "startSec": 27.96,
+          "endSec": 28.4,
+          "startFrame": 839,
+          "endFrame": 852
+        },
+        {
+          "word": "under",
+          "tag": "cyan",
+          "startSec": 28.4,
+          "endSec": 28.78,
+          "startFrame": 852,
+          "endFrame": 863
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 28.78,
+      "endSec": 30.08,
+      "startFrame": 863,
+      "endFrame": 902,
+      "words": [
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 28.78,
+          "endSec": 28.94,
+          "startFrame": 863,
+          "endFrame": 868
+        },
+        {
+          "word": "leadership",
+          "tag": "normal",
+          "startSec": 28.94,
+          "endSec": 29.3,
+          "startFrame": 868,
+          "endFrame": 879
+        },
+        {
+          "word": "of",
+          "tag": "normal",
+          "startSec": 29.3,
+          "endSec": 29.54,
+          "startFrame": 879,
+          "endFrame": 886
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 29.54,
+          "endSec": 29.7,
+          "startFrame": 886,
+          "endFrame": 891
+        },
+        {
+          "word": "Armament",
+          "tag": "org",
+          "startSec": 29.7,
+          "endSec": 30.08,
+          "startFrame": 891,
+          "endFrame": 902
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 30.08,
+      "endSec": 31.34,
+      "startFrame": 902,
+      "endFrame": 940,
+      "words": [
+        {
+          "word": "Research",
+          "tag": "org",
+          "startSec": 30.08,
+          "endSec": 30.48,
+          "startFrame": 902,
+          "endFrame": 914
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 30.48,
+          "endSec": 30.94,
+          "startFrame": 914,
+          "endFrame": 928
+        },
+        {
+          "word": "Development",
+          "tag": "org",
+          "startSec": 30.94,
+          "endSec": 31.34,
+          "startFrame": 928,
+          "endFrame": 940
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 31.34,
+      "endSec": 33.16,
+      "startFrame": 940,
+      "endFrame": 995,
+      "words": [
+        {
+          "word": "Establishment,",
+          "tag": "org",
+          "startSec": 31.34,
+          "endSec": 32.18,
+          "startFrame": 940,
+          "endFrame": 965
+        },
+        {
+          "word": "supported",
+          "tag": "normal",
+          "startSec": 32.46,
+          "endSec": 32.92,
+          "startFrame": 974,
+          "endFrame": 988
+        },
+        {
+          "word": "by",
+          "tag": "normal",
+          "startSec": 32.92,
+          "endSec": 33.16,
+          "startFrame": 988,
+          "endFrame": 995
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 33.16,
+      "endSec": 35.74,
+      "startFrame": 995,
+      "endFrame": 1072,
+      "words": [
+        {
+          "word": "specialised",
+          "tag": "normal",
+          "startSec": 33.16,
+          "endSec": 33.82,
+          "startFrame": 995,
+          "endFrame": 1015
+        },
+        {
+          "word": "DRDO",
+          "tag": "org",
+          "startSec": 34.14,
+          "endSec": 34.9,
+          "startFrame": 1024,
+          "endFrame": 1047
+        },
+        {
+          "word": "laboratories",
+          "tag": "normal",
+          "startSec": 34.9,
+          "endSec": 35.5,
+          "startFrame": 1047,
+          "endFrame": 1065
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 35.5,
+          "endSec": 35.74,
+          "startFrame": 1065,
+          "endFrame": 1072
+        }
+      ]
+    },
+    {
+      "sceneId": "scene4",
+      "startSec": 35.74,
+      "endSec": 37.06,
+      "startFrame": 1072,
+      "endFrame": 1112,
+      "words": [
+        {
+          "word": "Pune",
+          "tag": "org",
+          "startSec": 35.74,
+          "endSec": 36.04,
+          "startFrame": 1072,
+          "endFrame": 1081
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 36.04,
+          "endSec": 36.42,
+          "startFrame": 1081,
+          "endFrame": 1093
+        },
+        {
+          "word": "Hyderabad.",
+          "tag": "org",
+          "startSec": 36.42,
+          "endSec": 37.06,
+          "startFrame": 1093,
+          "endFrame": 1112
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 37.733,
+      "endSec": 40.076,
+      "startFrame": 1132,
+      "endFrame": 1202,
+      "words": [
+        {
+          "word": "The",
+          "tag": "normal",
+          "startSec": 37.733,
+          "endSec": 38.003,
+          "startFrame": 1132,
+          "endFrame": 1140
+        },
+        {
+          "word": "rocket",
+          "tag": "gold",
+          "startSec": 38.003,
+          "endSec": 38.544,
+          "startFrame": 1140,
+          "endFrame": 1156
+        },
+        {
+          "word": "measures",
+          "tag": "normal",
+          "startSec": 38.544,
+          "endSec": 39.265,
+          "startFrame": 1156,
+          "endFrame": 1178
+        },
+        {
+          "word": "4.8",
+          "tag": "cyan",
+          "startSec": 39.265,
+          "endSec": 39.535,
+          "startFrame": 1178,
+          "endFrame": 1186
+        },
+        {
+          "word": "metres",
+          "tag": "cyan",
+          "startSec": 39.535,
+          "endSec": 40.076,
+          "startFrame": 1186,
+          "endFrame": 1202
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 40.076,
+      "endSec": 42.599,
+      "startFrame": 1202,
+      "endFrame": 1278,
+      "words": [
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 40.076,
+          "endSec": 40.256,
+          "startFrame": 1202,
+          "endFrame": 1208
+        },
+        {
+          "word": "length,",
+          "tag": "normal",
+          "startSec": 40.256,
+          "endSec": 40.887,
+          "startFrame": 1208,
+          "endFrame": 1227
+        },
+        {
+          "word": "with",
+          "tag": "normal",
+          "startSec": 40.887,
+          "endSec": 41.247,
+          "startFrame": 1227,
+          "endFrame": 1237
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 41.247,
+          "endSec": 41.337,
+          "startFrame": 1237,
+          "endFrame": 1240
+        },
+        {
+          "word": "300-millimetre",
+          "tag": "cyan",
+          "startSec": 41.337,
+          "endSec": 42.599,
+          "startFrame": 1240,
+          "endFrame": 1278
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 42.599,
+      "endSec": 44.581,
+      "startFrame": 1278,
+      "endFrame": 1337,
+      "words": [
+        {
+          "word": "calibre",
+          "tag": "normal",
+          "startSec": 42.599,
+          "endSec": 43.23,
+          "startFrame": 1278,
+          "endFrame": 1297
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 43.23,
+          "endSec": 43.5,
+          "startFrame": 1297,
+          "endFrame": 1305
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 43.5,
+          "endSec": 43.59,
+          "startFrame": 1305,
+          "endFrame": 1308
+        },
+        {
+          "word": "total",
+          "tag": "normal",
+          "startSec": 43.59,
+          "endSec": 44.041,
+          "startFrame": 1308,
+          "endFrame": 1321
+        },
+        {
+          "word": "weight",
+          "tag": "normal",
+          "startSec": 44.041,
+          "endSec": 44.581,
+          "startFrame": 1321,
+          "endFrame": 1337
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 44.581,
+      "endSec": 45.933,
+      "startFrame": 1337,
+      "endFrame": 1378,
+      "words": [
+        {
+          "word": "of",
+          "tag": "normal",
+          "startSec": 44.581,
+          "endSec": 44.762,
+          "startFrame": 1337,
+          "endFrame": 1343
+        },
+        {
+          "word": "535",
+          "tag": "cyan",
+          "startSec": 44.762,
+          "endSec": 45.032,
+          "startFrame": 1343,
+          "endFrame": 1351
+        },
+        {
+          "word": "kilograms.",
+          "tag": "cyan",
+          "startSec": 45.032,
+          "endSec": 45.933,
+          "startFrame": 1351,
+          "endFrame": 1378
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 46.293,
+      "endSec": 48.925,
+      "startFrame": 1389,
+      "endFrame": 1468,
+      "words": [
+        {
+          "word": "Its",
+          "tag": "normal",
+          "startSec": 46.293,
+          "endSec": 46.565,
+          "startFrame": 1389,
+          "endFrame": 1397
+        },
+        {
+          "word": "warhead",
+          "tag": "gold",
+          "startSec": 46.565,
+          "endSec": 47.2,
+          "startFrame": 1397,
+          "endFrame": 1416
+        },
+        {
+          "word": "weighs",
+          "tag": "normal",
+          "startSec": 47.2,
+          "endSec": 47.745,
+          "startFrame": 1416,
+          "endFrame": 1432
+        },
+        {
+          "word": "110",
+          "tag": "cyan",
+          "startSec": 47.745,
+          "endSec": 48.017,
+          "startFrame": 1432,
+          "endFrame": 1441
+        },
+        {
+          "word": "kilograms,",
+          "tag": "cyan",
+          "startSec": 48.017,
+          "endSec": 48.925,
+          "startFrame": 1441,
+          "endFrame": 1468
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 48.925,
+      "endSec": 51.103,
+      "startFrame": 1468,
+      "endFrame": 1533,
+      "words": [
+        {
+          "word": "with",
+          "tag": "normal",
+          "startSec": 48.925,
+          "endSec": 49.288,
+          "startFrame": 1468,
+          "endFrame": 1479
+        },
+        {
+          "word": "an",
+          "tag": "normal",
+          "startSec": 49.288,
+          "endSec": 49.469,
+          "startFrame": 1479,
+          "endFrame": 1484
+        },
+        {
+          "word": "expected",
+          "tag": "normal",
+          "startSec": 49.469,
+          "endSec": 50.195,
+          "startFrame": 1484,
+          "endFrame": 1506
+        },
+        {
+          "word": "accuracy",
+          "tag": "gold",
+          "startSec": 50.195,
+          "endSec": 50.921,
+          "startFrame": 1506,
+          "endFrame": 1528
+        },
+        {
+          "word": "of",
+          "tag": "normal",
+          "startSec": 50.921,
+          "endSec": 51.103,
+          "startFrame": 1528,
+          "endFrame": 1533
+        }
+      ]
+    },
+    {
+      "sceneId": "scene5",
+      "startSec": 51.103,
+      "endSec": 52.373,
+      "startFrame": 1533,
+      "endFrame": 1571,
+      "words": [
+        {
+          "word": "under",
+          "tag": "cyan",
+          "startSec": 51.103,
+          "endSec": 51.556,
+          "startFrame": 1533,
+          "endFrame": 1547
+        },
+        {
+          "word": "30",
+          "tag": "cyan",
+          "startSec": 51.556,
+          "endSec": 51.738,
+          "startFrame": 1547,
+          "endFrame": 1552
+        },
+        {
+          "word": "metres.",
+          "tag": "cyan",
+          "startSec": 51.738,
+          "endSec": 52.373,
+          "startFrame": 1552,
+          "endFrame": 1571
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 53.2,
+      "endSec": 54.66,
+      "startFrame": 1596,
+      "endFrame": 1640,
+      "words": [
+        {
+          "word": "The",
+          "tag": "normal",
+          "startSec": 53.2,
+          "endSec": 53.38,
+          "startFrame": 1596,
+          "endFrame": 1601
+        },
+        {
+          "word": "system",
+          "tag": "normal",
+          "startSec": 53.38,
+          "endSec": 53.7,
+          "startFrame": 1601,
+          "endFrame": 1611
+        },
+        {
+          "word": "uses",
+          "tag": "normal",
+          "startSec": 53.7,
+          "endSec": 54.08,
+          "startFrame": 1611,
+          "endFrame": 1622
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 54.08,
+          "endSec": 54.3,
+          "startFrame": 1622,
+          "endFrame": 1629
+        },
+        {
+          "word": "Pinaka",
+          "tag": "gold",
+          "startSec": 54.3,
+          "endSec": 54.66,
+          "startFrame": 1629,
+          "endFrame": 1640
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 54.66,
+      "endSec": 55.96,
+      "startFrame": 1640,
+      "endFrame": 1679,
+      "words": [
+        {
+          "word": "Multi-Barrel",
+          "tag": "gold",
+          "startSec": 54.66,
+          "endSec": 55.02,
+          "startFrame": 1640,
+          "endFrame": 1651
+        },
+        {
+          "word": "Rocket",
+          "tag": "gold",
+          "startSec": 55.02,
+          "endSec": 55.6,
+          "startFrame": 1651,
+          "endFrame": 1668
+        },
+        {
+          "word": "Launcher,",
+          "tag": "gold",
+          "startSec": 55.6,
+          "endSec": 55.96,
+          "startFrame": 1668,
+          "endFrame": 1679
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 56.42,
+      "endSec": 57.96,
+      "startFrame": 1693,
+      "endFrame": 1739,
+      "words": [
+        {
+          "word": "named",
+          "tag": "normal",
+          "startSec": 56.42,
+          "endSec": 56.64,
+          "startFrame": 1693,
+          "endFrame": 1699
+        },
+        {
+          "word": "after",
+          "tag": "normal",
+          "startSec": 56.64,
+          "endSec": 57.08,
+          "startFrame": 1699,
+          "endFrame": 1712
+        },
+        {
+          "word": "Lord",
+          "tag": "org",
+          "startSec": 57.08,
+          "endSec": 57.26,
+          "startFrame": 1712,
+          "endFrame": 1718
+        },
+        {
+          "word": "Shiva's",
+          "tag": "org",
+          "startSec": 57.26,
+          "endSec": 57.7,
+          "startFrame": 1718,
+          "endFrame": 1731
+        },
+        {
+          "word": "divine",
+          "tag": "gold",
+          "startSec": 57.7,
+          "endSec": 57.96,
+          "startFrame": 1731,
+          "endFrame": 1739
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 57.96,
+      "endSec": 61.08,
+      "startFrame": 1739,
+      "endFrame": 1832,
+      "words": [
+        {
+          "word": "bow.",
+          "tag": "gold",
+          "startSec": 57.96,
+          "endSec": 58.94,
+          "startFrame": 1739,
+          "endFrame": 1768
+        },
+        {
+          "word": "Earlier",
+          "tag": "normal",
+          "startSec": 58.94,
+          "endSec": 59.34,
+          "startFrame": 1768,
+          "endFrame": 1780
+        },
+        {
+          "word": "trials",
+          "tag": "normal",
+          "startSec": 59.34,
+          "endSec": 59.92,
+          "startFrame": 1780,
+          "endFrame": 1798
+        },
+        {
+          "word": "included",
+          "tag": "normal",
+          "startSec": 59.92,
+          "endSec": 60.18,
+          "startFrame": 1798,
+          "endFrame": 1805
+        },
+        {
+          "word": "a",
+          "tag": "normal",
+          "startSec": 60.18,
+          "endSec": 61.08,
+          "startFrame": 1805,
+          "endFrame": 1832
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 61.08,
+      "endSec": 63.32,
+      "startFrame": 1832,
+      "endFrame": 1900,
+      "words": [
+        {
+          "word": "120-kilometre",
+          "tag": "cyan",
+          "startSec": 61.08,
+          "endSec": 61.8,
+          "startFrame": 1832,
+          "endFrame": 1854
+        },
+        {
+          "word": "flight",
+          "tag": "normal",
+          "startSec": 61.8,
+          "endSec": 62.26,
+          "startFrame": 1854,
+          "endFrame": 1868
+        },
+        {
+          "word": "test",
+          "tag": "normal",
+          "startSec": 62.26,
+          "endSec": 62.94,
+          "startFrame": 1868,
+          "endFrame": 1888
+        },
+        {
+          "word": "on",
+          "tag": "normal",
+          "startSec": 62.94,
+          "endSec": 63.32,
+          "startFrame": 1888,
+          "endFrame": 1900
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 63.32,
+      "endSec": 66.32,
+      "startFrame": 1900,
+      "endFrame": 1990,
+      "words": [
+        {
+          "word": "December",
+          "tag": "cyan",
+          "startSec": 63.32,
+          "endSec": 63.9,
+          "startFrame": 1900,
+          "endFrame": 1917
+        },
+        {
+          "word": "29,",
+          "tag": "cyan",
+          "startSec": 64.3,
+          "endSec": 65.18,
+          "startFrame": 1929,
+          "endFrame": 1955
+        },
+        {
+          "word": "2025",
+          "tag": "cyan",
+          "startSec": 65.24,
+          "endSec": 65.52,
+          "startFrame": 1957,
+          "endFrame": 1966
+        },
+        {
+          "word": "and",
+          "tag": "normal",
+          "startSec": 65.52,
+          "endSec": 65.94,
+          "startFrame": 1966,
+          "endFrame": 1978
+        },
+        {
+          "word": "validation",
+          "tag": "normal",
+          "startSec": 65.94,
+          "endSec": 66.32,
+          "startFrame": 1978,
+          "endFrame": 1990
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 66.32,
+      "endSec": 68.54,
+      "startFrame": 1990,
+      "endFrame": 2056,
+      "words": [
+        {
+          "word": "of",
+          "tag": "normal",
+          "startSec": 66.32,
+          "endSec": 66.84,
+          "startFrame": 1990,
+          "endFrame": 2005
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 66.84,
+          "endSec": 67.38,
+          "startFrame": 2005,
+          "endFrame": 2021
+        },
+        {
+          "word": "60-kilometre",
+          "tag": "cyan",
+          "startSec": 67.38,
+          "endSec": 67.74,
+          "startFrame": 2021,
+          "endFrame": 2032
+        },
+        {
+          "word": "minimum",
+          "tag": "normal",
+          "startSec": 67.74,
+          "endSec": 68.22,
+          "startFrame": 2032,
+          "endFrame": 2047
+        },
+        {
+          "word": "range",
+          "tag": "org",
+          "startSec": 68.22,
+          "endSec": 68.54,
+          "startFrame": 2047,
+          "endFrame": 2056
+        }
+      ]
+    },
+    {
+      "sceneId": "scene6",
+      "startSec": 68.54,
+      "endSec": 70.0,
+      "startFrame": 2056,
+      "endFrame": 2100,
+      "words": [
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 68.54,
+          "endSec": 68.82,
+          "startFrame": 2056,
+          "endFrame": 2065
+        },
+        {
+          "word": "July",
+          "tag": "cyan",
+          "startSec": 68.82,
+          "endSec": 69.3,
+          "startFrame": 2065,
+          "endFrame": 2079
+        },
+        {
+          "word": "2026.",
+          "tag": "cyan",
+          "startSec": 69.5,
+          "endSec": 70.0,
+          "startFrame": 2085,
+          "endFrame": 2100
+        }
+      ]
+    },
+    {
+      "sceneId": "scene7",
+      "startSec": 70.733,
+      "endSec": 73.233,
+      "startFrame": 2122,
+      "endFrame": 2197,
+      "words": [
+        {
+          "word": "Established",
+          "tag": "normal",
+          "startSec": 70.733,
+          "endSec": 71.313,
+          "startFrame": 2122,
+          "endFrame": 2139
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 71.313,
+          "endSec": 71.573,
+          "startFrame": 2139,
+          "endFrame": 2147
+        },
+        {
+          "word": "1958,",
+          "tag": "cyan",
+          "startSec": 71.573,
+          "endSec": 72.593,
+          "startFrame": 2147,
+          "endFrame": 2178
+        },
+        {
+          "word": "DRDO",
+          "tag": "org",
+          "startSec": 73.053,
+          "endSec": 73.113,
+          "startFrame": 2192,
+          "endFrame": 2193
+        },
+        {
+          "word": "is",
+          "tag": "normal",
+          "startSec": 73.113,
+          "endSec": 73.233,
+          "startFrame": 2193,
+          "endFrame": 2197
+        }
+      ]
+    },
+    {
+      "sceneId": "scene7",
+      "startSec": 73.233,
+      "endSec": 74.573,
+      "startFrame": 2197,
+      "endFrame": 2237,
+      "words": [
+        {
+          "word": "headquartered",
+          "tag": "normal",
+          "startSec": 73.233,
+          "endSec": 73.513,
+          "startFrame": 2197,
+          "endFrame": 2205
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 73.513,
+          "endSec": 73.633,
+          "startFrame": 2205,
+          "endFrame": 2209
+        },
+        {
+          "word": "New",
+          "tag": "org",
+          "startSec": 73.633,
+          "endSec": 74.313,
+          "startFrame": 2209,
+          "endFrame": 2229
+        },
+        {
+          "word": "Delhi.",
+          "tag": "org",
+          "startSec": 74.313,
+          "endSec": 74.433,
+          "startFrame": 2229,
+          "endFrame": 2233
+        },
+        {
+          "word": "Its",
+          "tag": "normal",
+          "startSec": 74.433,
+          "endSec": 74.573,
+          "startFrame": 2233,
+          "endFrame": 2237
+        }
+      ]
+    },
+    {
+      "sceneId": "scene7",
+      "startSec": 74.573,
+      "endSec": 77.173,
+      "startFrame": 2237,
+      "endFrame": 2315,
+      "words": [
+        {
+          "word": "motto,",
+          "tag": "normal",
+          "startSec": 74.573,
+          "endSec": 75.593,
+          "startFrame": 2237,
+          "endFrame": 2268
+        },
+        {
+          "word": "Balasya",
+          "tag": "gold",
+          "startSec": 75.593,
+          "endSec": 76.113,
+          "startFrame": 2268,
+          "endFrame": 2283
+        },
+        {
+          "word": "Mulam",
+          "tag": "gold",
+          "startSec": 76.413,
+          "endSec": 76.793,
+          "startFrame": 2292,
+          "endFrame": 2304
+        },
+        {
+          "word": "Vigyanam,",
+          "tag": "gold",
+          "startSec": 76.793,
+          "endSec": 77.173,
+          "startFrame": 2304,
+          "endFrame": 2315
+        }
+      ]
+    },
+    {
+      "sceneId": "scene7",
+      "startSec": 77.173,
+      "endSec": 78.873,
+      "startFrame": 2315,
+      "endFrame": 2366,
+      "words": [
+        {
+          "word": "highlights",
+          "tag": "normal",
+          "startSec": 77.173,
+          "endSec": 77.673,
+          "startFrame": 2315,
+          "endFrame": 2330
+        },
+        {
+          "word": "the",
+          "tag": "normal",
+          "startSec": 77.893,
+          "endSec": 78.153,
+          "startFrame": 2337,
+          "endFrame": 2345
+        },
+        {
+          "word": "importance",
+          "tag": "normal",
+          "startSec": 78.153,
+          "endSec": 78.453,
+          "startFrame": 2345,
+          "endFrame": 2354
+        },
+        {
+          "word": "of",
+          "tag": "normal",
+          "startSec": 78.453,
+          "endSec": 78.873,
+          "startFrame": 2354,
+          "endFrame": 2366
+        }
+      ]
+    },
+    {
+      "sceneId": "scene7",
+      "startSec": 78.873,
+      "endSec": 80.353,
+      "startFrame": 2366,
+      "endFrame": 2411,
+      "words": [
+        {
+          "word": "science",
+          "tag": "normal",
+          "startSec": 78.873,
+          "endSec": 79.153,
+          "startFrame": 2366,
+          "endFrame": 2375
+        },
+        {
+          "word": "in",
+          "tag": "normal",
+          "startSec": 79.153,
+          "endSec": 79.453,
+          "startFrame": 2375,
+          "endFrame": 2384
+        },
+        {
+          "word": "building",
+          "tag": "normal",
+          "startSec": 79.453,
+          "endSec": 79.733,
+          "startFrame": 2384,
+          "endFrame": 2392
+        },
+        {
+          "word": "strength.",
+          "tag": "normal",
+          "startSec": 79.733,
+          "endSec": 80.353,
+          "startFrame": 2392,
+          "endFrame": 2411
+        }
+      ]
+    },
+    {
+      "sceneId": "scene8",
+      "startSec": 81.067,
+      "endSec": 82.087,
+      "startFrame": 2432,
+      "endFrame": 2463,
+      "words": [
+        {
+          "word": "Follow",
+          "tag": "normal",
+          "startSec": 81.067,
+          "endSec": 81.287,
+          "startFrame": 2432,
+          "endFrame": 2439
+        },
+        {
+          "word": "CareersCloud",
+          "tag": "org",
+          "startSec": 81.287,
+          "endSec": 81.707,
+          "startFrame": 2439,
+          "endFrame": 2451
+        },
+        {
+          "word": "for",
+          "tag": "normal",
+          "startSec": 81.707,
+          "endSec": 81.867,
+          "startFrame": 2451,
+          "endFrame": 2456
+        },
+        {
+          "word": "more",
+          "tag": "normal",
+          "startSec": 81.867,
+          "endSec": 82.087,
+          "startFrame": 2456,
+          "endFrame": 2463
+        }
+      ]
+    },
+    {
+      "sceneId": "scene8",
+      "startSec": 82.087,
+      "endSec": 83.007,
+      "startFrame": 2463,
+      "endFrame": 2490,
+      "words": [
+        {
+          "word": "current",
+          "tag": "normal",
+          "startSec": 82.087,
+          "endSec": 82.327,
+          "startFrame": 2463,
+          "endFrame": 2470
+        },
+        {
+          "word": "affairs.",
+          "tag": "normal",
+          "startSec": 82.327,
+          "endSec": 83.007,
+          "startFrame": 2470,
+          "endFrame": 2490
+        }
+      ]
+    }
+  ]
+}

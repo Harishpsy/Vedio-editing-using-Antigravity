@@ -15,31 +15,36 @@ A universal, topic-agnostic workflow for producing broadcast-quality 9:16 (`1080
   - Use **strictly equal left and right margins: `left: 116px`, `right: 116px`** (centered **`848px` content column** inside `1080×1920`).
   - Prevents content from expanding or getting cropped on tall smartphones (`19.5:9` / `20:9`) when posted to Instagram Reels.
   - Background photographs, atmospheric vignettes, and full-bleed horizontal photo bands still extend **100% edge-to-edge** (`0 → 1080px`).
-- **Clean Headerless Content Frames (Scenes 02 to N−1):**
-  - **Do NOT** place a persistent top-right `BrandLogo` overlay across content frames.
+- **Clean Headerless Content Frames (Scenes 02 to N−1 — STRICT):**
+  - **NEVER** place a persistent top-right `BrandLogo` overlay across content frames (even if an older/pasted prompt template mentions `"top-right corner logo throughout"` — honor this headerless standard by default unless the user explicitly asks to keep it after previewing!).
   - **Do NOT** place a top-left pill badge (`BroadcastTag`) on content frames.
   - Always import `BrandLogo` from `src/components/BrandLogo.tsx` (never hardcode logo paths or substitute plain text) and display it **prominently centered** only on:
-    - **Intro (Scene 01):** `height={156}` (`variant="dark"` on dark backgrounds, `"light"` on light backgrounds).
-    - **Outro (Final Scene):** `height={172}` above the closing CTA card.
+    - **Intro (Scene 01):** `height={148–160}` (`variant="dark"` on dark backgrounds, `"light"` on light backgrounds).
+    - **Outro (Final Scene):** `height={176–192}` above the closing CTA card.
 - **Topic-First Enlarged Intro (Scene 01):**
   - **Do NOT** use generic `"CURRENT AFFAIRS EXPLAINED"` text.
   - Display the **exact video topic headline**:
     - Concise Cyan eyebrow label (source, ministry, agency, organizer, or date; `~32px`, `900`, tracked).
     - Bold 2-line topic title (White `~66px` + Golden Yellow `~44px`, sized to fit cleanly inside `848px` with zero orphan wrap).
   - Follow with an enlarged hero visual card (primary metric/score/date/portrait + optional contextual map) and a tall dual authentic subject photo strip (`~350px` tall).
-- **Full-Canvas Vertical Expansion (`top: 108–130px` → `~1420px`):**
-  - Reclaim the freed top header area and space above the lowered subtitles to **scale up cards, maps, circular gauges (`~294px`), leaderboard/comparison rows, full-width photo bands (`~395px` each), photo strips (`350–365px`), and mobile-first bold typography (`30–68px`)**.
-  - Maintain balanced vertical rhythm with zero cramped containers, zero overlapping elements, and comfortable breathing room above subtitles.
+- **Full-Canvas Vertical Expansion (`top: 112px → ~1345–1385px`) & Zero Dead Space:**
+  - Reclaim the freed top header area and space above the lowered subtitles to **scale up cards, maps, 3D WebGL stages (`720–800px`), circular gauges (`~294px`), leaderboard/comparison rows, full-width photo bands (`415–620px`), and card padding**.
+  - **Target `contentBottom` strictly in `1345–1390px`** (`100–145px` clean breathing room above `top: 1490px` subtitles). **Never leave `> 160px` of empty dark gap** between the lowest card/grid and the subtitle pill!
+  - **Enlarged Mobile-First Typography Scale (Mandatory):**
+    - Eyebrow / kicker labels: **`24–28px`** (`800–900`)
+    - Main scene headlines: **`54–70px`** (`900`)
+    - Primary card values / hero metrics: **`35–54px`** (`900`)
+    - Card body labels / descriptions: **`20–27px`** (`700–800`)
+    - Avoid cramped containers, overlapping elements, and tiny sub-`18px` body text.
 - **Branded Outro (Final Scene):**
-  - Cinematic topic backdrop + centered `BrandLogo` (`height={172}`) + concise topic summary pill + bold CTA card:
-    - `FOLLOW CAREERSCLOUD` (`54px` Gold)
+  - Cinematic topic backdrop + centered `BrandLogo` (`height={186}`) + expanded hero photo/visual card (`~480–520px`) + bold CTA card:
+    - `FOLLOW CAREERSCLOUD` (`58–60px` Gold)
     - `FOR MORE CURRENT AFFAIRS` (`40px` White)
-  - Include a subtle compact bookmark cue directly below the CTA card (`Bookmark` icon + `SAVE FOR EXAM REVISION`) to boost Instagram Saves & Shares.
-- **Dedicated Instagram Cover Thumbnail (`<Still>`):**
-  - Always register a companion `<Still>` composition (`1080×1920`) and export `output/<topic>/thumbnail.png`.
-  - Frame the primary headline, hero metric/visual, and official `BrandLogo` inside the **center `1080×1080` (`1:1`) and `1080×1350` (`4:5`) profile-grid safe zone** so the feed crop stays crisp and centered.
-- **Lowered Progressive Word-by-Word Subtitles (`top: 1490px`):**
-  - Position `ProgressiveSubtitles` at **`top: 1490px`** (`left: 116px`, `right: 116px`, `maxWidth: 848px`), centered horizontally in a dark smoked-glass pill (`rgba(10, 12, 16, 0.90)`, `borderRadius: 22`, `padding: 16px 24px`, `fontSize: 34px`, bold).
+  - Include a subtle compact bookmark cue directly below the CTA card (`Bookmark` icon + `SAVE FOR EXAM REVISION`, `26px`) to boost Instagram Saves & Shares.
+- **Optional Cover Thumbnail (`<Still>`):**
+  - Generate a companion `1080×1920` cover thumbnail (`output/<topic>/thumbnail.png`) **only when explicitly requested by the user** (do not force-render an unrequested thumbnail during preview reviews).
+- **Lowered Progressive Word-by-Word Subtitles (`top: 1490px`, `37px` bold):**
+  - Position `ProgressiveSubtitles` at **`top: 1490px`** (`left: 116px`, `right: 116px`, `maxWidth: 848px`), centered horizontally in a dark smoked-glass pill (`rgba(10, 12, 16, 0.92)`, `borderRadius: 22`, `padding: 16px 28px`, **`fontSize: 37px`**, bold).
   - Keeps subtitles cleanly below all expanded scene cards and leaves `~345px` clear at the bottom above Instagram's caption bar.
   - Never display the full narration sentence at once; reveal words progressively strictly as spoken (`frame >= word.startFrame`), tuning chunk length/padding so short closing CTAs fit cleanly on **one centered line**.
   - **5-Color Keyword Highlighting** (highlight exam-relevant terms only, never every word):
@@ -151,7 +156,9 @@ Select a **distinct, content-matched color palette per scene** and use **lighter
 ## Final Quality Checklist
 - [ ] Every fact, date, name, score, ranking, and Static GK item preserved accurately
 - [ ] Strictly equal **`116px / 116px`** symmetric Instagram edge-crop safe margins on every frame
-- [ ] Clean headerless content frames (no persistent top-right logo overlay, no top-left pill badges)
+- [ ] Clean headerless content frames (NO persistent top-right logo overlay on Scenes `2..N-1`, NO top-left pill badges; centered `BrandLogo` on Intro & Outro only)
+- [ ] Enlarged mobile-first typography (`24–28px` kickers, `54–70px` titles, `35–54px` metrics, `20–27px` body, **`37px`** subtitles)
+- [ ] Full-canvas vertical expansion (`contentBottom` in `1345–1390px`, zero `> 160px` dead dark gap above `top: 1490px` subtitles)
 - [ ] Enlarged Topic Intro (exact video topic headline, not `"CURRENT AFFAIRS EXPLAINED"`) with centered `BrandLogo` (`~156px`)
 - [ ] Branded Outro with centered `BrandLogo` (`~172px`), `FOLLOW CAREERSCLOUD / FOR MORE CURRENT AFFAIRS`, and `SAVE FOR EXAM REVISION` bookmark cue
 - [ ] Dedicated `1080×1920` cover thumbnail (`thumbnail.png`) framed inside the center `1:1` / `4:5` Instagram grid safe zone
